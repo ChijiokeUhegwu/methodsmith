@@ -1,0 +1,279 @@
+# Registry of known bioinformatics reference databases and version detection rules.
+# Community contributions can add entries following this schema.
+
+databases:
+  - name: AMRFinderPlus
+    category: amr
+    aliases:
+      - amrfinder
+      - amrfinderplus
+      - amrfinder_db
+    explicit_fields:
+      - amrfinder_db_version
+      - amrfinderplus_db_version
+    path_fields:
+      - amrfinder_db
+      - amrfinderplus_db
+    path_patterns:
+      - "(?P<version>20\\d{2}-\\d{2}-\\d{2}(?:\\.\\d+)?)"
+      - "(?P<version>20\\d{6})"
+    probe_patterns:
+      - "(?i)(?:amrfinder[^\\n]*database\\s+version|database\\s+version)\\s*[:=]\\s*(?P<version>20\\d{2}-\\d{2}-\\d{2}(?:\\.\\d+)?)"
+      - "(?i)amrfinder[^\\n]*(?:db|database)[^\\n]*?(?P<version>20\\d{2}-\\d{2}-\\d{2}(?:\\.\\d+)?)"
+    how_to_check: "Run 'amrfinder --database_version' (or 'amrfinder -u' log) and supply the output in hints."
+
+  - name: CARD
+    category: amr
+    aliases:
+      - card
+      - rgi
+      - card_db
+      - rgi_db
+    explicit_fields:
+      - card_version
+      - rgi_db_version
+    path_fields:
+      - card_db
+      - rgi_db
+      - card_json
+    path_patterns:
+      - "(?i)card[-_]?v?(?P<version>\\d+\\.\\d+\\.\\d+)"
+      - "(?P<version>20\\d{6})"
+    probe_patterns:
+      - "(?i)(?:local_database|card(?:\\s+database)?\\s+version)\\s*[:=]?\\s*v?(?P<version>\\d+\\.\\d+\\.\\d+)"
+      - "(?i)rgi[^\\n]*database[^\\n]*?v?(?P<version>\\d+\\.\\d+\\.\\d+)"
+    how_to_check: "Run 'rgi database --version' and supply the output in hints."
+
+  - name: ResFinder
+    category: amr
+    aliases:
+      - resfinder
+      - resfinder_db
+      - pointfinder
+    explicit_fields:
+      - resfinder_db_version
+      - resfinder_version
+    path_fields:
+      - resfinder_db
+      - pointfinder_db
+    path_patterns:
+      - "(?i)resfinder[_-]?v?(?P<version>\\d+\\.\\d+(?:\\.\\d+)?)"
+      - "(?P<version>20\\d{6})"
+    probe_patterns:
+      - "(?i)resfinder[^\\n]*(?:db|database)[^\\n]*?v?(?P<version>\\d+\\.\\d+(?:\\.\\d+)?)"
+    how_to_check: "Supply the ResFinder database release tag or commit date."
+
+  - name: Kraken2
+    category: taxonomy
+    aliases:
+      - kraken2
+      - kraken
+      - k2_
+    explicit_fields:
+      - kraken2_db_version
+      - kraken_db_version
+    path_fields:
+      - kraken2_db
+      - kraken_db
+      - kraken2_database
+    path_patterns:
+      - "(?P<version>20\\d{2}-?\\d{2}-?\\d{2})"
+      - "(?i)k2_[a-z0-9_]+_(?P<version>20\\d{6})"
+    probe_patterns:
+      - "(?i)kraken2?[^\\n]*(?:db|database|build)[^\\n]*?(?P<version>20\\d{2}-?\\d{2}-?\\d{2})"
+      - "(?i)k2_[a-z0-9_]+_(?P<version>20\\d{6})"
+    how_to_check: "Supply the Kraken2 index build date (for example k2_standard_20240112) or kraken2-inspect header."
+
+  - name: Bracken
+    category: taxonomy
+    aliases:
+      - bracken
+      - bracken_db
+    explicit_fields:
+      - bracken_db_version
+    path_fields:
+      - bracken_db
+    path_patterns:
+      - "(?P<version>20\\d{2}-?\\d{2}-?\\d{2})"
+    probe_patterns:
+      - "(?i)bracken[^\\n]*(?:db|database)[^\\n]*?(?P<version>20\\d{2}-?\\d{2}-?\\d{2})"
+    how_to_check: "Supply the Bracken/Kraken2 database build date and k-mer read length."
+
+  - name: GTDB-Tk
+    category: taxonomy
+    aliases:
+      - gtdbtk
+      - gtdb-tk
+      - gtdb
+    explicit_fields:
+      - gtdbtk_db_version
+      - gtdb_release
+    path_fields:
+      - gtdbtk_db
+      - gtdbtk_data_path
+      - gtdb_db
+    path_patterns:
+      - "(?i)(?:release|r)(?P<version>\\d{3}(?:\\.\\d+)?)"
+      - "(?P<version>20\\d{6})"
+    probe_patterns:
+      - "(?i)gtdb(?:-?tk)?[^\\n]*(?:reference data version|release)\\s*[:=]?\\s*(?P<version>r?\\d{3}(?:\\.\\d+)?)"
+    how_to_check: "Run 'gtdbtk check_install' or supply the GTDB release number (for example r220)."
+
+  - name: SILVA
+    category: taxonomy
+    aliases:
+      - silva
+      - silva_db
+    explicit_fields:
+      - silva_version
+      - silva_db_version
+    path_fields:
+      - silva_db
+      - silva_fasta
+    path_patterns:
+      - "(?i)silva[_-]?(?:nr99[_-]?)?v?(?P<version>\\d{3}(?:\\.\\d+)?)"
+      - "(?i)release[_-]?(?P<version>\\d{3}(?:\\.\\d+)?)"
+    probe_patterns:
+      - "(?i)silva[^\\n]*(?:release|version)\\s*[:=]?\\s*v?(?P<version>\\d{3}(?:\\.\\d+)?)"
+    how_to_check: "Supply the SILVA release number (for example 138.1)."
+
+  - name: NCBI Taxonomy
+    category: taxonomy
+    aliases:
+      - taxdump
+      - ncbi_taxonomy
+      - ncbi_taxdump
+    explicit_fields:
+      - taxonomy_version
+      - taxdump_version
+    path_fields:
+      - taxdump
+      - ncbi_taxonomy
+      - taxonomy_db
+    path_patterns:
+      - "(?P<version>20\\d{2}-?\\d{2}-?\\d{2})"
+    probe_patterns:
+      - "(?i)(?:ncbi\\s+)?tax(?:onomy|dump)[^\\n]*(?:date|version)\\s*[:=]?\\s*(?P<version>20\\d{2}-?\\d{2}-?\\d{2})"
+    how_to_check: "Supply the download date of the NCBI taxdump archive (YYYY-MM-DD)."
+
+  - name: Bakta
+    category: annotation
+    aliases:
+      - bakta
+      - bakta_db
+    explicit_fields:
+      - bakta_db_version
+    path_fields:
+      - bakta_db
+    path_patterns:
+      - "(?i)bakta[_-]?(?:db)?[_-]?v?(?P<version>\\d+\\.\\d+(?:\\.\\d+)?)"
+      - "(?P<version>20\\d{6})"
+    probe_patterns:
+      - "(?i)bakta[^\\n]*database\\s*[:=]?\\s*v?(?P<version>\\d+\\.\\d+(?:\\.\\d+)?)"
+      - "(?i)type:\\s*(?:full|light),\\s*version:\\s*v?(?P<version>\\d+\\.\\d+(?:\\.\\d+)?)"
+    how_to_check: "Check 'bakta_db list' or the version.json file inside the Bakta DB directory."
+
+  - name: eggNOG-mapper
+    category: annotation
+    aliases:
+      - eggnog
+      - eggnog_db
+      - eggnogmapper
+    explicit_fields:
+      - eggnog_db_version
+    path_fields:
+      - eggnog_db
+      - eggnog_data_dir
+    path_patterns:
+      - "(?i)eggnog[_-]?(?:db)?[_-]?v?(?P<version>\\d+\\.\\d+(?:\\.\\d+)?)"
+    probe_patterns:
+      - "(?i)eggnog[^\\n]*(?:db|database)[^\\n]*?v?(?P<version>\\d+\\.\\d+(?:\\.\\d+)?)"
+    how_to_check: "Supply the eggNOG database release (for example 5.0.2)."
+
+  - name: BUSCO
+    category: annotation
+    aliases:
+      - busco
+      - busco_db
+      - busco_lineages
+    explicit_fields:
+      - busco_db_version
+      - busco_lineage
+    path_fields:
+      - busco_db
+      - busco_lineages_path
+    path_patterns:
+      - "(?i)(?P<version>[a-z0-9_]+_odb\\d+)"
+      - "(?i)(?P<version>odb\\d+)"
+    probe_patterns:
+      - "(?i)busco[^\\n]*(?:dataset|lineage|creation date)\\s*[:=]?\\s*(?P<version>[a-z0-9_]+_odb\\d+|20\\d{2}-\\d{2}-\\d{2})"
+    how_to_check: "Supply the OrthoDB release and lineage dataset name (for example bacteria_odb10)."
+
+  - name: GENCODE
+    category: reference
+    aliases:
+      - gencode
+    explicit_fields:
+      - gencode_version
+      - gencode_release
+    path_fields:
+      - gencode_gtf
+      - gencode_fasta
+    path_patterns:
+      - "(?i)gencode\\.(?P<version>v\\d+|M\\d+)"
+      - "(?i)release[_-]?(?P<version>\\d+)"
+    probe_patterns:
+      - "(?i)gencode[^\\n]*(?:release|version)\\s*[:=]?\\s*(?P<version>v?\\d+|M\\d+)"
+    how_to_check: "Supply the GENCODE release number (for example v45)."
+
+  - name: Ensembl
+    category: reference
+    aliases:
+      - ensembl
+      - ensembl_db
+    explicit_fields:
+      - ensembl_version
+      - ensembl_release
+      - genome_build
+    path_fields:
+      - ensembl_gtf
+      - ensembl_fasta
+      - ensembl_db
+    path_patterns:
+      - "(?i)release-(?P<version>\\d{2,3})"
+      - "(?i)(?P<version>GRCh\\d+(?:\\.p\\d+)?|GRCm\\d+(?:\\.p\\d+)?)"
+    probe_patterns:
+      - "(?i)ensembl[^\\n]*(?:release|version)\\s*[:=]?\\s*(?P<version>\\d{2,3})"
+    how_to_check: "Supply the Ensembl release number and genome assembly (for example release-112, GRCh38)."
+
+  - name: UniRef
+    category: annotation
+    aliases:
+      - uniref
+      - uniref90
+      - uniref50
+    explicit_fields:
+      - uniref_version
+    path_fields:
+      - uniref_db
+    path_patterns:
+      - "(?P<version>20\\d{2}_\\d{2})"
+      - "(?P<version>20\\d{6})"
+    probe_patterns:
+      - "(?i)uniref[^\\n]*(?:release|version)\\s*[:=]?\\s*(?P<version>20\\d{2}_\\d{2}|20\\d{6})"
+    how_to_check: "Supply the UniProt/UniRef release identifier (for example 2024_01)."
+
+  - name: Pfam
+    category: annotation
+    aliases:
+      - pfam
+      - pfam_db
+    explicit_fields:
+      - pfam_version
+    path_fields:
+      - pfam_db
+    path_patterns:
+      - "(?i)pfam[_-]?v?(?P<version>\\d+\\.\\d+)"
+    probe_patterns:
+      - "(?i)pfam[^\\n]*(?:release|version)\\s*[:=]?\\s*v?(?P<version>\\d+\\.\\d+)"
+    how_to_check: "Supply the Pfam release number (for example 36.0)."
