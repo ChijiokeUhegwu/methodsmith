@@ -1,0 +1,9 @@
+name: nf-core-fetchngs-benchmark
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - bioconda::sra-tools=3.2.1
+  - bioconda::fastq-dl=4.0.1
+  - conda-forge::pigz=2.8
+  - conda-forge::curl=8.14.1

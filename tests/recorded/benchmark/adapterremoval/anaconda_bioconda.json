@@ -1,0 +1,2714 @@
+{
+  "name": "adapterremoval",
+  "id": "5aaa9279e586bb11eac5a2c4",
+  "package_types": [
+    "conda"
+  ],
+  "summary": "The AdapterRemoval v2 tool for merging and clipping reads.",
+  "description": "",
+  "home": "https://github.com/MikkelSchubert/adapterremoval",
+  "public": true,
+  "access": "public",
+  "owner": {
+    "company": "",
+    "location": "",
+    "login": "bioconda",
+    "name": "bioconda",
+    "url": "",
+    "description": "Bioconda is a distribution of bioinformatics software realized as a channel for the versatile Conda package manager.",
+    "created_at": "2015-09-11 22:59:20.880000+00:00",
+    "user_type": "org"
+  },
+  "full_name": "bioconda/adapterremoval",
+  "url": "http://api.anaconda.org/packages/bioconda/adapterremoval",
+  "html_url": "http://anaconda.org/bioconda/adapterremoval",
+  "versions": [
+    "2.2.2",
+    "2.3.0",
+    "2.3.1",
+    "2.3.2",
+    "2.3.3",
+    "2.3.4",
+    "3.0.1",
+    "3.0.2"
+  ],
+  "latest_version": "3.0.2",
+  "platforms": {
+    "linux-64": "3.0.2",
+    "osx-64": "3.0.2",
+    "linux-aarch64": "3.0.2",
+    "osx-arm64": "3.0.2"
+  },
+  "conda_platforms": [
+    "linux-64",
+    "linux-aarch64",
+    "osx-64",
+    "osx-arm64"
+  ],
+  "revision": 37,
+  "license": "GPL-3.0-or-later",
+  "license_url": null,
+  "dev_url": "https://github.com/MikkelSchubert/adapterremoval",
+  "doc_url": "https://adapterremoval.readthedocs.io/en/stable",
+  "source_git_url": null,
+  "source_git_tag": null,
+  "app_entry": {},
+  "app_type": {},
+  "app_summary": {},
+  "builds": [
+    "pl5321h3271c66_0",
+    "pl5321hdfe93d6_0",
+    "pl5321h6dccd9a_0",
+    "hf20b948_1",
+    "pl5321h6dccd9a_3",
+    "pl5321h19e8d03_1",
+    "pl5321h9884daa_2",
+    "pl5321hf9a8d21_3",
+    "pl5321haf24da9_1",
+    "pl5321hb6cdc16_2",
+    "pl5321h34b0063_1",
+    "2",
+    "pl5321h9884daa_3",
+    "h96824bc_3",
+    "pl5321hb6cdc16_1",
+    "pl5321h10beee3_0",
+    "pl5321hd23cd16_0",
+    "hf3e9acd_0",
+    "h7555bd1_0",
+    "pl5321hf9a8d21_0",
+    "pl5321h3f0cd99_1",
+    "pl5321h6dccd9a_1",
+    "he4cf2ce_3",
+    "h33c0355_1",
+    "pl5321h10beee3_2",
+    "pl5321h19e8d03_2",
+    "pl5321h639dec6_2",
+    "pl5321haf24da9_2",
+    "pl5321h19e8d03_0",
+    "pl5321h6dccd9a_2",
+    "pl5321h487323c_0",
+    "hb2591ed_1",
+    "hb2591ed_0",
+    "hb7ba0dd_0",
+    "pl5321h0f5e619_0",
+    "h21aa3a5_4",
+    "hb7ba0dd_1",
+    "pl5321h3f0cd99_2"
+  ],
+  "ndownloads": 197879,
+  "releases": [
+    {
+      "version": "2.2.2",
+      "distributions": [],
+      "full_name": "bioconda/adapterremoval/2.2.2"
+    },
+    {
+      "version": "2.3.0",
+      "distributions": [],
+      "full_name": "bioconda/adapterremoval/2.3.0"
+    },
+    {
+      "version": "2.3.1",
+      "distributions": [],
+      "full_name": "bioconda/adapterremoval/2.3.1"
+    },
+    {
+      "version": "2.3.2",
+      "distributions": [],
+      "full_name": "bioconda/adapterremoval/2.3.2"
+    },
+    {
+      "version": "2.3.3",
+      "distributions": [],
+      "full_name": "bioconda/adapterremoval/2.3.3"
+    },
+    {
+      "version": "2.3.4",
+      "distributions": [],
+      "full_name": "bioconda/adapterremoval/2.3.4"
+    },
+    {
+      "version": "3.0.1",
+      "distributions": [],
+      "full_name": "bioconda/adapterremoval/3.0.1"
+    },
+    {
+      "version": "3.0.2",
+      "distributions": [],
+      "full_name": "bioconda/adapterremoval/3.0.2"
+    }
+  ],
+  "watchers": 1,
+  "upvoted": 0,
+  "created_at": "2018-03-15 15:34:17.079000+00:00",
+  "modified_at": "2026-08-23 21:28:07.264000+00:00",
+  "files": [
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bzip2",
+            "specs": [
+              [
+                "==",
+                "1.0"
+              ]
+            ]
+          },
+          {
+            "name": "libgcc",
+            "specs": []
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                "==",
+                "1.2.11"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/adapterremoval-2.2.2-2.tar.bz2",
+      "attrs": {
+        "build_number": 2,
+        "license": "GPL3",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "bzip2 1.0*",
+          "libgcc",
+          "zlib 1.2.11*"
+        ],
+        "build": "2",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2018-03-15 15:36:34.010000+00:00",
+      "md5": "e7860f2044a34f7e586f07ecfdba9be3",
+      "sha256": "",
+      "size": 512472,
+      "full_name": "bioconda/adapterremoval/2.2.2/linux-64/adapterremoval-2.2.2-2.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/adapterremoval-2.2.2-2.tar.bz2",
+      "type": "conda",
+      "version": "2.2.2",
+      "ndownloads": 878,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bzip2",
+            "specs": [
+              [
+                ">=",
+                "1.0.6,<2.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "libstdcxx-ng",
+            "specs": [
+              [
+                ">=",
+                "4.9"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/adapterremoval-2.2.2-h21aa3a5_4.tar.bz2",
+      "attrs": {
+        "build_number": 4,
+        "license": "GPL3",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "bzip2 >=1.0.6,<2.0a0",
+          "libstdcxx-ng >=4.9",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h21aa3a5_4",
+        "timestamp": 1532423708805,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2018-07-24 09:16:24.789000+00:00",
+      "md5": "b2c7016dd1d9b0f9b6bdc474b95251e6",
+      "sha256": "",
+      "size": 516030,
+      "full_name": "bioconda/adapterremoval/2.2.2/linux-64/adapterremoval-2.2.2-h21aa3a5_4.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/adapterremoval-2.2.2-h21aa3a5_4.tar.bz2",
+      "type": "conda",
+      "version": "2.2.2",
+      "ndownloads": 1647,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bzip2",
+            "specs": [
+              [
+                "==",
+                "1.0"
+              ]
+            ]
+          },
+          {
+            "name": "libgcc",
+            "specs": []
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                "==",
+                "1.2.11"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/adapterremoval-2.2.2-2.tar.bz2",
+      "attrs": {
+        "build_number": 2,
+        "license": "GPL3",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "bzip2 1.0*",
+          "libgcc",
+          "zlib 1.2.11*"
+        ],
+        "build": "2",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2018-03-15 15:34:17.956000+00:00",
+      "md5": "eff19d55986ac91db99f4dcde12c4583",
+      "sha256": "",
+      "size": 493422,
+      "full_name": "bioconda/adapterremoval/2.2.2/osx-64/adapterremoval-2.2.2-2.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/adapterremoval-2.2.2-2.tar.bz2",
+      "type": "conda",
+      "version": "2.2.2",
+      "ndownloads": 433,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bzip2",
+            "specs": [
+              [
+                ">=",
+                "1.0.6,<2.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "4.9"
+              ]
+            ]
+          },
+          {
+            "name": "libstdcxx-ng",
+            "specs": [
+              [
+                ">=",
+                "4.9"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/adapterremoval-2.2.2-h96824bc_3.tar.bz2",
+      "attrs": {
+        "build_number": 3,
+        "license": "GPL3",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "bzip2 >=1.0.6,<2.0a0",
+          "libgcc-ng >=4.9",
+          "libstdcxx-ng >=4.9",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h96824bc_3",
+        "timestamp": 1529986820583,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2018-06-26 04:21:36.297000+00:00",
+      "md5": "73af7c78b5f064ff313c1ce14854ec13",
+      "sha256": "",
+      "size": 510534,
+      "full_name": "bioconda/adapterremoval/2.2.2/linux-64/adapterremoval-2.2.2-h96824bc_3.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/adapterremoval-2.2.2-h96824bc_3.tar.bz2",
+      "type": "conda",
+      "version": "2.2.2",
+      "ndownloads": 758,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bzip2",
+            "specs": [
+              [
+                ">=",
+                "1.0.6,<2.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/adapterremoval-2.2.2-he4cf2ce_3.tar.bz2",
+      "attrs": {
+        "build_number": 3,
+        "license": "GPL3",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "bzip2 >=1.0.6,<2.0a0",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "he4cf2ce_3",
+        "timestamp": 1529972510533,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2018-06-26 00:22:00.232000+00:00",
+      "md5": "733c06ddfa16ff05c5d093a6a21e652a",
+      "sha256": "",
+      "size": 492357,
+      "full_name": "bioconda/adapterremoval/2.2.2/osx-64/adapterremoval-2.2.2-he4cf2ce_3.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/adapterremoval-2.2.2-he4cf2ce_3.tar.bz2",
+      "type": "conda",
+      "version": "2.2.2",
+      "ndownloads": 4615,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bzip2",
+            "specs": [
+              [
+                ">=",
+                "1.0.6,<2.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/adapterremoval-2.2.2-h21aa3a5_4.tar.bz2",
+      "attrs": {
+        "build_number": 4,
+        "license": "GPL3",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "bzip2 >=1.0.6,<2.0a0",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h21aa3a5_4",
+        "timestamp": 1532423620587,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2018-07-24 09:13:51.279000+00:00",
+      "md5": "bc7deb000fe3539f8a4d1bbdb03a61c2",
+      "sha256": "",
+      "size": 492766,
+      "full_name": "bioconda/adapterremoval/2.2.2/osx-64/adapterremoval-2.2.2-h21aa3a5_4.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/adapterremoval-2.2.2-h21aa3a5_4.tar.bz2",
+      "type": "conda",
+      "version": "2.2.2",
+      "ndownloads": 236,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bzip2",
+            "specs": [
+              [
+                ">=",
+                "1.0.6,<2.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "7.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "libstdcxx-ng",
+            "specs": [
+              [
+                ">=",
+                "7.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/adapterremoval-2.3.0-hf3e9acd_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL3",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "bzip2 >=1.0.6,<2.0a0",
+          "libgcc-ng >=7.3.0",
+          "libstdcxx-ng >=7.3.0",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "hf3e9acd_0",
+        "timestamp": 1560284113458,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2019-06-12 17:57:41.602000+00:00",
+      "md5": "f8b7a0d46ef14c509f0cad71d88f94e1",
+      "sha256": "",
+      "size": 539290,
+      "full_name": "bioconda/adapterremoval/2.3.0/linux-64/adapterremoval-2.3.0-hf3e9acd_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/adapterremoval-2.3.0-hf3e9acd_0.tar.bz2",
+      "type": "conda",
+      "version": "2.3.0",
+      "ndownloads": 711,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bzip2",
+            "specs": [
+              [
+                ">=",
+                "1.0.6,<2.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "libcxx",
+            "specs": [
+              [
+                ">=",
+                "4.0.1"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/adapterremoval-2.3.0-h7555bd1_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL3",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "bzip2 >=1.0.6,<2.0a0",
+          "libcxx >=4.0.1",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h7555bd1_0",
+        "timestamp": 1560284883787,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2019-06-12 17:57:44.272000+00:00",
+      "md5": "5273013709592abe3cdb11559478444b",
+      "sha256": "",
+      "size": 526000,
+      "full_name": "bioconda/adapterremoval/2.3.0/osx-64/adapterremoval-2.3.0-h7555bd1_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/adapterremoval-2.3.0-h7555bd1_0.tar.bz2",
+      "type": "conda",
+      "version": "2.3.0",
+      "ndownloads": 4360,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bzip2",
+            "specs": [
+              [
+                ">=",
+                "1.0.6,<2.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "libcxx",
+            "specs": [
+              [
+                ">=",
+                "4.0.1"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/adapterremoval-2.3.1-h7555bd1_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL3",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "bzip2 >=1.0.6,<2.0a0",
+          "libcxx >=4.0.1",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h7555bd1_0",
+        "timestamp": 1561315898756,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2019-06-23 18:51:59.594000+00:00",
+      "md5": "a86ab13b0ed395e9584c2f673824301a",
+      "sha256": "",
+      "size": 508894,
+      "full_name": "bioconda/adapterremoval/2.3.1/osx-64/adapterremoval-2.3.1-h7555bd1_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/adapterremoval-2.3.1-h7555bd1_0.tar.bz2",
+      "type": "conda",
+      "version": "2.3.1",
+      "ndownloads": 1067,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bzip2",
+            "specs": [
+              [
+                ">=",
+                "1.0.6,<2.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "7.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "libstdcxx-ng",
+            "specs": [
+              [
+                ">=",
+                "7.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/adapterremoval-2.3.1-hf3e9acd_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL3",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "bzip2 >=1.0.6,<2.0a0",
+          "libgcc-ng >=7.3.0",
+          "libstdcxx-ng >=7.3.0",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "hf3e9acd_0",
+        "timestamp": 1561316018540,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2019-06-23 18:55:30.239000+00:00",
+      "md5": "d0dee65e0e97efcc9ffd0205e3a5f94c",
+      "sha256": "",
+      "size": 548371,
+      "full_name": "bioconda/adapterremoval/2.3.1/linux-64/adapterremoval-2.3.1-hf3e9acd_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/adapterremoval-2.3.1-hf3e9acd_0.tar.bz2",
+      "type": "conda",
+      "version": "2.3.1",
+      "ndownloads": 9468,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bzip2",
+            "specs": [
+              [
+                ">=",
+                "1.0.8,<2.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "libcxx",
+            "specs": [
+              [
+                ">=",
+                "9.0.1"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/adapterremoval-2.3.1-hb2591ed_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "GPL3",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "bzip2 >=1.0.8,<2.0a0",
+          "libcxx >=9.0.1",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "hb2591ed_1",
+        "timestamp": 1598003674365,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2020-08-21 09:55:03.965000+00:00",
+      "md5": "bc8a73a94a1827c5a3e1b3c8ef37af15",
+      "sha256": "",
+      "size": 498681,
+      "full_name": "bioconda/adapterremoval/2.3.1/osx-64/adapterremoval-2.3.1-hb2591ed_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/adapterremoval-2.3.1-hb2591ed_1.tar.bz2",
+      "type": "conda",
+      "version": "2.3.1",
+      "ndownloads": 3593,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bzip2",
+            "specs": [
+              [
+                ">=",
+                "1.0.8,<2.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "7.5.0"
+              ]
+            ]
+          },
+          {
+            "name": "libstdcxx-ng",
+            "specs": [
+              [
+                ">=",
+                "7.5.0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/adapterremoval-2.3.1-hb7ba0dd_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "GPL3",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "bzip2 >=1.0.8,<2.0a0",
+          "libgcc-ng >=7.5.0",
+          "libstdcxx-ng >=7.5.0",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "hb7ba0dd_1",
+        "timestamp": 1598004746591,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2020-08-21 10:15:01.824000+00:00",
+      "md5": "60dc84ca2861d7983b1a936ca1dfc467",
+      "sha256": "",
+      "size": 528641,
+      "full_name": "bioconda/adapterremoval/2.3.1/linux-64/adapterremoval-2.3.1-hb7ba0dd_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/adapterremoval-2.3.1-hb7ba0dd_1.tar.bz2",
+      "type": "conda",
+      "version": "2.3.1",
+      "ndownloads": 6799,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bzip2",
+            "specs": [
+              [
+                ">=",
+                "1.0.8,<2.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "7.5.0"
+              ]
+            ]
+          },
+          {
+            "name": "libstdcxx-ng",
+            "specs": [
+              [
+                ">=",
+                "7.5.0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/adapterremoval-2.3.2-hb7ba0dd_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL3",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "bzip2 >=1.0.8,<2.0a0",
+          "libgcc-ng >=7.5.0",
+          "libstdcxx-ng >=7.5.0",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "hb7ba0dd_0",
+        "timestamp": 1615983724584,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2021-03-17 15:21:26.857000+00:00",
+      "md5": "44a091dfaa832e294f9449f6c8aa9c05",
+      "sha256": "",
+      "size": 540745,
+      "full_name": "bioconda/adapterremoval/2.3.2/linux-64/adapterremoval-2.3.2-hb7ba0dd_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/adapterremoval-2.3.2-hb7ba0dd_0.tar.bz2",
+      "type": "conda",
+      "version": "2.3.2",
+      "ndownloads": 690,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bzip2",
+            "specs": [
+              [
+                ">=",
+                "1.0.8,<2.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "libcxx",
+            "specs": [
+              [
+                ">=",
+                "9.0.1"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/adapterremoval-2.3.2-hb2591ed_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL3",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "bzip2 >=1.0.8,<2.0a0",
+          "libcxx >=9.0.1",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "hb2591ed_0",
+        "timestamp": 1615984452191,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2021-03-17 15:21:29.226000+00:00",
+      "md5": "2e727bcd5a04b63eff3cffe5012d7574",
+      "sha256": "",
+      "size": 501997,
+      "full_name": "bioconda/adapterremoval/2.3.2/osx-64/adapterremoval-2.3.2-hb2591ed_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/adapterremoval-2.3.2-hb2591ed_0.tar.bz2",
+      "type": "conda",
+      "version": "2.3.2",
+      "ndownloads": 167,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bzip2",
+            "specs": [
+              [
+                ">=",
+                "1.0.8,<2.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "libcxx",
+            "specs": [
+              [
+                ">=",
+                "11.1.0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/adapterremoval-2.3.2-hf20b948_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "GPL3",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "bzip2 >=1.0.8,<2.0a0",
+          "libcxx >=11.1.0",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "hf20b948_1",
+        "timestamp": 1616625451311,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2021-03-24 22:38:06.256000+00:00",
+      "md5": "c1da9be122ceaae1c7607bb5d64eb93b",
+      "sha256": "",
+      "size": 511770,
+      "full_name": "bioconda/adapterremoval/2.3.2/osx-64/adapterremoval-2.3.2-hf20b948_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/adapterremoval-2.3.2-hf20b948_1.tar.bz2",
+      "type": "conda",
+      "version": "2.3.2",
+      "ndownloads": 923,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bzip2",
+            "specs": [
+              [
+                ">=",
+                "1.0.8,<2.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "9.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "libstdcxx-ng",
+            "specs": [
+              [
+                ">=",
+                "9.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/adapterremoval-2.3.2-h33c0355_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "GPL3",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "bzip2 >=1.0.8,<2.0a0",
+          "libgcc-ng >=9.3.0",
+          "libstdcxx-ng >=9.3.0",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h33c0355_1",
+        "timestamp": 1616840020630,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2021-03-27 10:16:31.075000+00:00",
+      "md5": "9ac0063579d581eabbecccc0add43103",
+      "sha256": "",
+      "size": 540542,
+      "full_name": "bioconda/adapterremoval/2.3.2/linux-64/adapterremoval-2.3.2-h33c0355_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/adapterremoval-2.3.2-h33c0355_1.tar.bz2",
+      "type": "conda",
+      "version": "2.3.2",
+      "ndownloads": 2631,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bzip2",
+            "specs": [
+              [
+                ">=",
+                "1.0.8,<2.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "10.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "libstdcxx-ng",
+            "specs": [
+              [
+                ">=",
+                "10.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "libzlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "perl",
+            "specs": [
+              [
+                ">=",
+                "5.32.1,<5.33.0a0 *_perl5"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/adapterremoval-2.3.2-pl5321h19e8d03_2.tar.bz2",
+      "attrs": {
+        "build_number": 2,
+        "license": "GPL3",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "bzip2 >=1.0.8,<2.0a0",
+          "libgcc-ng >=10.3.0",
+          "libstdcxx-ng >=10.3.0",
+          "libzlib >=1.2.11,<1.3.0a0",
+          "perl >=5.32.1,<5.33.0a0 *_perl5",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "pl5321h19e8d03_2",
+        "timestamp": 1645600050177,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2022-02-23 07:12:55.531000+00:00",
+      "md5": "639eb73e3759389e8f57b0d98a62b9c5",
+      "sha256": "",
+      "size": 529312,
+      "full_name": "bioconda/adapterremoval/2.3.2/linux-64/adapterremoval-2.3.2-pl5321h19e8d03_2.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/adapterremoval-2.3.2-pl5321h19e8d03_2.tar.bz2",
+      "type": "conda",
+      "version": "2.3.2",
+      "ndownloads": 2203,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bzip2",
+            "specs": [
+              [
+                ">=",
+                "1.0.8,<2.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "libcxx",
+            "specs": [
+              [
+                ">=",
+                "12.0.1"
+              ]
+            ]
+          },
+          {
+            "name": "libzlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "perl",
+            "specs": [
+              [
+                ">=",
+                "5.32.1,<5.33.0a0 *_perl5"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/adapterremoval-2.3.2-pl5321h10beee3_2.tar.bz2",
+      "attrs": {
+        "build_number": 2,
+        "license": "GPL3",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "bzip2 >=1.0.8,<2.0a0",
+          "libcxx >=12.0.1",
+          "libzlib >=1.2.11,<1.3.0a0",
+          "perl >=5.32.1,<5.33.0a0 *_perl5",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "pl5321h10beee3_2",
+        "timestamp": 1645621158207,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2022-02-23 13:00:17.120000+00:00",
+      "md5": "7fce2882e7bd8ffc50c288fa17c7f418",
+      "sha256": "",
+      "size": 505710,
+      "full_name": "bioconda/adapterremoval/2.3.2/osx-64/adapterremoval-2.3.2-pl5321h10beee3_2.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/adapterremoval-2.3.2-pl5321h10beee3_2.tar.bz2",
+      "type": "conda",
+      "version": "2.3.2",
+      "ndownloads": 2432,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bzip2",
+            "specs": [
+              [
+                ">=",
+                "1.0.8,<2.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "10.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "libstdcxx-ng",
+            "specs": [
+              [
+                ">=",
+                "10.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "libzlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "perl",
+            "specs": [
+              [
+                ">=",
+                "5.32.1,<5.33.0a0 *_perl5"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/adapterremoval-2.3.3-pl5321h19e8d03_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL3",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "bzip2 >=1.0.8,<2.0a0",
+          "libgcc-ng >=10.3.0",
+          "libstdcxx-ng >=10.3.0",
+          "libzlib >=1.2.11,<1.3.0a0",
+          "perl >=5.32.1,<5.33.0a0 *_perl5",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "pl5321h19e8d03_0",
+        "timestamp": 1650015323506,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2022-04-15 19:21:05.047000+00:00",
+      "md5": "2bc68089a63ddc6b97720c3805636dc1",
+      "sha256": "",
+      "size": 530326,
+      "full_name": "bioconda/adapterremoval/2.3.3/linux-64/adapterremoval-2.3.3-pl5321h19e8d03_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/adapterremoval-2.3.3-pl5321h19e8d03_0.tar.bz2",
+      "type": "conda",
+      "version": "2.3.3",
+      "ndownloads": 1893,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bzip2",
+            "specs": [
+              [
+                ">=",
+                "1.0.8,<2.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "libcxx",
+            "specs": [
+              [
+                ">=",
+                "12.0.1"
+              ]
+            ]
+          },
+          {
+            "name": "libzlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "perl",
+            "specs": [
+              [
+                ">=",
+                "5.32.1,<5.33.0a0 *_perl5"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/adapterremoval-2.3.3-pl5321h10beee3_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL3",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "bzip2 >=1.0.8,<2.0a0",
+          "libcxx >=12.0.1",
+          "libzlib >=1.2.11,<1.3.0a0",
+          "perl >=5.32.1,<5.33.0a0 *_perl5",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "pl5321h10beee3_0",
+        "timestamp": 1650016284530,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2022-04-15 19:21:12.535000+00:00",
+      "md5": "ab297fd09993e9c4b227c02439ada88d",
+      "sha256": "",
+      "size": 511474,
+      "full_name": "bioconda/adapterremoval/2.3.3/osx-64/adapterremoval-2.3.3-pl5321h10beee3_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/adapterremoval-2.3.3-pl5321h10beee3_0.tar.bz2",
+      "type": "conda",
+      "version": "2.3.3",
+      "ndownloads": 876,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "osx-64/adapterremoval-2.3.3-pl5321h34b0063_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "GPL3",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "bzip2 >=1.0.8,<2.0a0",
+          "libcxx >=14.0.6",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "perl >=5.32.1,<5.33.0a0 *_perl5",
+          "zlib >=1.2.13,<1.3.0a0"
+        ],
+        "build": "pl5321h34b0063_1",
+        "timestamp": 1683818505474,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2023-05-11 15:22:16.962000+00:00",
+      "md5": "e1b90b914755a7393966df3136eac976",
+      "sha256": "",
+      "size": 513330,
+      "full_name": "bioconda/adapterremoval/2.3.3/osx-64/adapterremoval-2.3.3-pl5321h34b0063_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/adapterremoval-2.3.3-pl5321h34b0063_1.tar.bz2",
+      "type": "conda",
+      "version": "2.3.3",
+      "ndownloads": 90,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "linux-64/adapterremoval-2.3.3-pl5321h19e8d03_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "GPL3",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "bzip2 >=1.0.8,<2.0a0",
+          "libgcc-ng >=12",
+          "libstdcxx-ng >=12",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "perl >=5.32.1,<5.33.0a0 *_perl5",
+          "zlib >=1.2.13,<1.3.0a0"
+        ],
+        "build": "pl5321h19e8d03_1",
+        "timestamp": 1683908257630,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2023-05-12 16:19:06.835000+00:00",
+      "md5": "38bcaf315c6da6f90db1b1d5b0a3eb2b",
+      "sha256": "",
+      "size": 540118,
+      "full_name": "bioconda/adapterremoval/2.3.3/linux-64/adapterremoval-2.3.3-pl5321h19e8d03_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/adapterremoval-2.3.3-pl5321h19e8d03_1.tar.bz2",
+      "type": "conda",
+      "version": "2.3.3",
+      "ndownloads": 286,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "linux-64/adapterremoval-2.3.3-pl5321h6dccd9a_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "GPL3",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "bzip2 >=1.0.8,<2.0a0",
+          "libgcc-ng >=12",
+          "libstdcxx-ng >=12",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "perl >=5.32.1,<5.33.0a0 *_perl5",
+          "zlib"
+        ],
+        "build": "pl5321h6dccd9a_1",
+        "timestamp": 1684107822276,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2023-05-14 23:45:10.024000+00:00",
+      "md5": "4717822b0c8da8a51cf1606bcb522988",
+      "sha256": "",
+      "size": 541294,
+      "full_name": "bioconda/adapterremoval/2.3.3/linux-64/adapterremoval-2.3.3-pl5321h6dccd9a_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/adapterremoval-2.3.3-pl5321h6dccd9a_1.tar.bz2",
+      "type": "conda",
+      "version": "2.3.3",
+      "ndownloads": 295,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "linux-64/adapterremoval-2.3.3-pl5321h6dccd9a_2.tar.bz2",
+      "attrs": {
+        "build_number": 2,
+        "license": "GPL3",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "bzip2 >=1.0.8,<2.0a0",
+          "libgcc-ng >=12",
+          "libstdcxx-ng >=12",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "perl >=5.32.1,<5.33.0a0 *_perl5",
+          "zlib"
+        ],
+        "build": "pl5321h6dccd9a_2",
+        "timestamp": 1684186656343,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2023-05-15 21:39:14.114000+00:00",
+      "md5": "406badf77e01e3a1d2c86416152811f4",
+      "sha256": "",
+      "size": 523421,
+      "full_name": "bioconda/adapterremoval/2.3.3/linux-64/adapterremoval-2.3.3-pl5321h6dccd9a_2.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/adapterremoval-2.3.3-pl5321h6dccd9a_2.tar.bz2",
+      "type": "conda",
+      "version": "2.3.3",
+      "ndownloads": 64644,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "osx-64/adapterremoval-2.3.3-pl5321h9884daa_2.tar.bz2",
+      "attrs": {
+        "build_number": 2,
+        "license": "GPL3",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "bzip2 >=1.0.8,<2.0a0",
+          "libcxx >=15.0.7",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "perl >=5.32.1,<5.33.0a0 *_perl5",
+          "zlib"
+        ],
+        "build": "pl5321h9884daa_2",
+        "timestamp": 1684247834287,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2023-05-16 14:37:44.958000+00:00",
+      "md5": "604d6dafc8a97a968facb1291ce81165",
+      "sha256": "",
+      "size": 513311,
+      "full_name": "bioconda/adapterremoval/2.3.3/osx-64/adapterremoval-2.3.3-pl5321h9884daa_2.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/adapterremoval-2.3.3-pl5321h9884daa_2.tar.bz2",
+      "type": "conda",
+      "version": "2.3.3",
+      "ndownloads": 754,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-aarch64/adapterremoval-2.3.3-pl5321hf9a8d21_3.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "aarch64",
+        "target-triplet": "aarch64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-aarch64",
+        "arch": "aarch64",
+        "build": "pl5321hf9a8d21_3",
+        "build_number": 3,
+        "depends": [
+          "bzip2 >=1.0.8,<2.0a0",
+          "libgcc-ng >=12",
+          "libstdcxx-ng >=12",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "perl >=5.32.1,<5.33.0a0 *_perl5",
+          "zlib"
+        ],
+        "license": "GPL3",
+        "platform": "linux",
+        "timestamp": 1711646264582
+      },
+      "upload_time": "2024-03-29 16:31:21.534000+00:00",
+      "md5": "dd28b4b1e721aed7aa825208fc97286d",
+      "sha256": "a11b7562d211d4fea181d160f8834e4c74719f3dbf59c8665b612533b3f8f5e8",
+      "size": 532702,
+      "full_name": "bioconda/adapterremoval/2.3.3/linux-aarch64/adapterremoval-2.3.3-pl5321hf9a8d21_3.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-aarch64/adapterremoval-2.3.3-pl5321hf9a8d21_3.tar.bz2",
+      "type": "conda",
+      "version": "2.3.3",
+      "ndownloads": 88,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/adapterremoval-2.3.3-pl5321h6dccd9a_3.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "pl5321h6dccd9a_3",
+        "build_number": 3,
+        "depends": [
+          "bzip2 >=1.0.8,<2.0a0",
+          "libgcc-ng >=12",
+          "libstdcxx-ng >=12",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "perl >=5.32.1,<5.33.0a0 *_perl5",
+          "zlib"
+        ],
+        "license": "GPL3",
+        "platform": "linux",
+        "timestamp": 1711646680083
+      },
+      "upload_time": "2024-03-29 16:34:18.994000+00:00",
+      "md5": "4fc828480c8577fd1eb9148f7f834eeb",
+      "sha256": "81af73cc49858777fd34bd6cdde977759ee5b13c85def4741e1dff53ffcc5ebe",
+      "size": 526492,
+      "full_name": "bioconda/adapterremoval/2.3.3/linux-64/adapterremoval-2.3.3-pl5321h6dccd9a_3.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/adapterremoval-2.3.3-pl5321h6dccd9a_3.tar.bz2",
+      "type": "conda",
+      "version": "2.3.3",
+      "ndownloads": 76619,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-64/adapterremoval-2.3.3-pl5321h9884daa_3.tar.bz2",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "build": "pl5321h9884daa_3",
+        "build_number": 3,
+        "depends": [
+          "bzip2 >=1.0.8,<2.0a0",
+          "libcxx >=14",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "perl >=5.32.1,<5.33.0a0 *_perl5",
+          "zlib"
+        ],
+        "license": "GPL3",
+        "platform": "osx",
+        "timestamp": 1711647849950
+      },
+      "upload_time": "2024-03-29 16:37:55.123000+00:00",
+      "md5": "c395d9f49eede4854bae147c0c85604a",
+      "sha256": "42e2fcf9e95d7133beb4feef35c92591bcccc2333127c22f95bfa49e364dbbf4",
+      "size": 517010,
+      "full_name": "bioconda/adapterremoval/2.3.3/osx-64/adapterremoval-2.3.3-pl5321h9884daa_3.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/adapterremoval-2.3.3-pl5321h9884daa_3.tar.bz2",
+      "type": "conda",
+      "version": "2.3.3",
+      "ndownloads": 1114,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-aarch64/adapterremoval-2.3.4-pl5321hf9a8d21_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "aarch64",
+        "target-triplet": "aarch64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-aarch64",
+        "arch": "aarch64",
+        "build": "pl5321hf9a8d21_0",
+        "build_number": 0,
+        "depends": [
+          "bzip2 >=1.0.8,<2.0a0",
+          "libgcc-ng >=12",
+          "libstdcxx-ng >=12",
+          "libzlib >=1.2.13,<2.0a0",
+          "perl >=5.32.1,<5.33.0a0 *_perl5",
+          "zlib"
+        ],
+        "license": "GPL3",
+        "platform": "linux",
+        "timestamp": 1724516330708
+      },
+      "upload_time": "2024-08-25 03:22:49.751000+00:00",
+      "md5": "51bcf44db9072614306274f921157e9c",
+      "sha256": "9d277b128315360b3de11534177be6a32080d82276a56fa27bc1f7ed42acab9b",
+      "size": 530672,
+      "full_name": "bioconda/adapterremoval/2.3.4/linux-aarch64/adapterremoval-2.3.4-pl5321hf9a8d21_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-aarch64/adapterremoval-2.3.4-pl5321hf9a8d21_0.tar.bz2",
+      "type": "conda",
+      "version": "2.3.4",
+      "ndownloads": 176,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/adapterremoval-2.3.4-pl5321h6dccd9a_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "pl5321h6dccd9a_0",
+        "build_number": 0,
+        "depends": [
+          "bzip2 >=1.0.8,<2.0a0",
+          "libgcc-ng >=12",
+          "libstdcxx-ng >=12",
+          "libzlib >=1.2.13,<2.0a0",
+          "perl >=5.32.1,<5.33.0a0 *_perl5",
+          "zlib"
+        ],
+        "license": "GPL3",
+        "platform": "linux",
+        "timestamp": 1724516715941
+      },
+      "upload_time": "2024-08-25 03:23:30.047000+00:00",
+      "md5": "46295c24fb766dd0a862af6b0e4f82b5",
+      "sha256": "a13c28a97f98396ad96fc8b2893a577140cf11c7806701c576772e5beb46a30b",
+      "size": 563858,
+      "full_name": "bioconda/adapterremoval/2.3.4/linux-64/adapterremoval-2.3.4-pl5321h6dccd9a_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/adapterremoval-2.3.4-pl5321h6dccd9a_0.tar.bz2",
+      "type": "conda",
+      "version": "2.3.4",
+      "ndownloads": 1784,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-64/adapterremoval-2.3.4-pl5321h487323c_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "build": "pl5321h487323c_0",
+        "build_number": 0,
+        "depends": [
+          "bzip2 >=1.0.8,<2.0a0",
+          "libcxx >=16",
+          "libzlib >=1.2.13,<2.0a0",
+          "perl >=5.32.1,<5.33.0a0 *_perl5",
+          "zlib"
+        ],
+        "license": "GPL3",
+        "platform": "osx",
+        "timestamp": 1724517471391
+      },
+      "upload_time": "2024-08-25 03:24:39.345000+00:00",
+      "md5": "69036d8a2b50c16467ba18e3638f751e",
+      "sha256": "5f95a143662b33c06c6fdda1829e3a2fb80fbec2946bc88ec1926fb1670f9021",
+      "size": 510292,
+      "full_name": "bioconda/adapterremoval/2.3.4/osx-64/adapterremoval-2.3.4-pl5321h487323c_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/adapterremoval-2.3.4-pl5321h487323c_0.tar.bz2",
+      "type": "conda",
+      "version": "2.3.4",
+      "ndownloads": 411,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-64/adapterremoval-2.3.4-pl5321hb6cdc16_1.tar.bz2",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "build": "pl5321hb6cdc16_1",
+        "build_number": 1,
+        "depends": [
+          "bzip2 >=1.0.8,<2.0a0",
+          "libcxx >=18",
+          "libzlib >=1.3.1,<2.0a0",
+          "perl >=5.32.1,<5.33.0a0 *_perl5",
+          "zlib"
+        ],
+        "license": "GPL3",
+        "platform": "osx",
+        "timestamp": 1733956684644
+      },
+      "upload_time": "2024-12-11 22:38:59.643000+00:00",
+      "md5": "3f416e88c9a455b23e36877dceddcd70",
+      "sha256": "976af2ed10a94a1eac67d75e917caeb939948b3f19337418eea1545932e52e5e",
+      "size": 509910,
+      "full_name": "bioconda/adapterremoval/2.3.4/osx-64/adapterremoval-2.3.4-pl5321hb6cdc16_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/adapterremoval-2.3.4-pl5321hb6cdc16_1.tar.bz2",
+      "type": "conda",
+      "version": "2.3.4",
+      "ndownloads": 527,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/adapterremoval-2.3.4-pl5321haf24da9_1.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "pl5321haf24da9_1",
+        "build_number": 1,
+        "depends": [
+          "bzip2 >=1.0.8,<2.0a0",
+          "libgcc >=13",
+          "libstdcxx >=13",
+          "libzlib >=1.3.1,<2.0a0",
+          "perl >=5.32.1,<5.33.0a0 *_perl5",
+          "zlib"
+        ],
+        "license": "GPL3",
+        "platform": "linux",
+        "timestamp": 1733958190620
+      },
+      "upload_time": "2024-12-11 23:04:01.409000+00:00",
+      "md5": "a60c76d36016dad40c513ad5b40d5cc6",
+      "sha256": "c073d098a4f67cd8b8ea958f84bd3e36d59b6fd9903053dcf246cb2ccd8a841a",
+      "size": 553060,
+      "full_name": "bioconda/adapterremoval/2.3.4/linux-64/adapterremoval-2.3.4-pl5321haf24da9_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/adapterremoval-2.3.4-pl5321haf24da9_1.tar.bz2",
+      "type": "conda",
+      "version": "2.3.4",
+      "ndownloads": 690,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-aarch64/adapterremoval-2.3.4-pl5321h3f0cd99_1.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "aarch64",
+        "target-triplet": "aarch64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-aarch64",
+        "arch": "aarch64",
+        "build": "pl5321h3f0cd99_1",
+        "build_number": 1,
+        "depends": [
+          "bzip2 >=1.0.8,<2.0a0",
+          "libgcc >=13",
+          "libstdcxx >=13",
+          "libzlib >=1.3.1,<2.0a0",
+          "perl >=5.32.1,<5.33.0a0 *_perl5",
+          "zlib"
+        ],
+        "license": "GPL3",
+        "platform": "linux",
+        "timestamp": 1734017409084
+      },
+      "upload_time": "2024-12-12 15:30:56.146000+00:00",
+      "md5": "0830d524da49ec71bc78ee67cd297daf",
+      "sha256": "ebbbd170500b626636034124a0ec4494b16003ae21517dba5f3712a07a04457a",
+      "size": 517631,
+      "full_name": "bioconda/adapterremoval/2.3.4/linux-aarch64/adapterremoval-2.3.4-pl5321h3f0cd99_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-aarch64/adapterremoval-2.3.4-pl5321h3f0cd99_1.tar.bz2",
+      "type": "conda",
+      "version": "2.3.4",
+      "ndownloads": 132,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-aarch64/adapterremoval-2.3.4-pl5321h3f0cd99_2.conda",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "aarch64",
+        "target-triplet": "aarch64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-aarch64",
+        "arch": "aarch64",
+        "build": "pl5321h3f0cd99_2",
+        "build_number": 2,
+        "depends": [
+          "bzip2 >=1.0.8,<2.0a0",
+          "libgcc >=13",
+          "libstdcxx >=13",
+          "libzlib >=1.3.1,<2.0a0",
+          "perl >=5.32.1,<5.33.0a0 *_perl5"
+        ],
+        "license": "GPL-3.0-or-later",
+        "license_family": "GPL3",
+        "platform": "linux",
+        "timestamp": 1757368329923
+      },
+      "upload_time": "2025-09-08 22:21:21.844000+00:00",
+      "md5": "ab4d93d87c0f57c339866ccf08fcabca",
+      "sha256": "93907c79d52a755ec81c877e956be0d7e954153e1b30d7be2ca67ede82c5ba50",
+      "size": 479393,
+      "full_name": "bioconda/adapterremoval/2.3.4/linux-aarch64/adapterremoval-2.3.4-pl5321h3f0cd99_2.conda",
+      "download_url": "//conda.anaconda.org/bioconda/linux-aarch64/adapterremoval-2.3.4-pl5321h3f0cd99_2.conda",
+      "type": "conda",
+      "version": "2.3.4",
+      "ndownloads": 200,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/adapterremoval-2.3.4-pl5321haf24da9_2.conda",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "pl5321haf24da9_2",
+        "build_number": 2,
+        "depends": [
+          "bzip2 >=1.0.8,<2.0a0",
+          "libgcc >=13",
+          "libstdcxx >=13",
+          "libzlib >=1.3.1,<2.0a0",
+          "perl >=5.32.1,<5.33.0a0 *_perl5"
+        ],
+        "license": "GPL-3.0-or-later",
+        "license_family": "GPL3",
+        "platform": "linux",
+        "timestamp": 1757368563763
+      },
+      "upload_time": "2025-09-08 22:21:49.303000+00:00",
+      "md5": "386edb5bae7741841d88115fb01dbe83",
+      "sha256": "5a6858b39bd59c6f50d30ed9c835b908f0374ccc7e2cd9350735fbc6a25511ea",
+      "size": 491542,
+      "full_name": "bioconda/adapterremoval/2.3.4/linux-64/adapterremoval-2.3.4-pl5321haf24da9_2.conda",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/adapterremoval-2.3.4-pl5321haf24da9_2.conda",
+      "type": "conda",
+      "version": "2.3.4",
+      "ndownloads": 2179,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-64/adapterremoval-2.3.4-pl5321hb6cdc16_2.conda",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "build": "pl5321hb6cdc16_2",
+        "build_number": 2,
+        "depends": [
+          "bzip2 >=1.0.8,<2.0a0",
+          "libcxx >=18",
+          "libzlib >=1.3.1,<2.0a0",
+          "perl >=5.32.1,<5.33.0a0 *_perl5"
+        ],
+        "license": "GPL-3.0-or-later",
+        "license_family": "GPL3",
+        "platform": "osx",
+        "timestamp": 1757369365206
+      },
+      "upload_time": "2025-09-08 22:25:22.874000+00:00",
+      "md5": "08d0123ce4af20021bd7ee9fb2d4cfed",
+      "sha256": "08b4f2781fc93c457dc3d371aa2e2107002bdd0d368f00d323c47fd3399218ce",
+      "size": 443454,
+      "full_name": "bioconda/adapterremoval/2.3.4/osx-64/adapterremoval-2.3.4-pl5321hb6cdc16_2.conda",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/adapterremoval-2.3.4-pl5321hb6cdc16_2.conda",
+      "type": "conda",
+      "version": "2.3.4",
+      "ndownloads": 190,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-arm64/adapterremoval-2.3.4-pl5321h639dec6_2.conda",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "arm64",
+        "target-triplet": "arm64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-arm64",
+        "arch": "arm64",
+        "build": "pl5321h639dec6_2",
+        "build_number": 2,
+        "depends": [
+          "bzip2 >=1.0.8,<2.0a0",
+          "libcxx >=18",
+          "libzlib >=1.3.1,<2.0a0",
+          "perl >=5.32.1,<5.33.0a0 *_perl5"
+        ],
+        "license": "GPL-3.0-or-later",
+        "license_family": "GPL3",
+        "platform": "osx",
+        "timestamp": 1757368371616
+      },
+      "upload_time": "2025-09-08 22:30:07.705000+00:00",
+      "md5": "c5231c7ee65d4f88c10d221a50f64484",
+      "sha256": "825ffd59942057285fc9c68212e4b9d58f4215009dd90432515d11462f1b425c",
+      "size": 438686,
+      "full_name": "bioconda/adapterremoval/2.3.4/osx-arm64/adapterremoval-2.3.4-pl5321h639dec6_2.conda",
+      "download_url": "//conda.anaconda.org/bioconda/osx-arm64/adapterremoval-2.3.4-pl5321h639dec6_2.conda",
+      "type": "conda",
+      "version": "2.3.4",
+      "ndownloads": 202,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-aarch64/adapterremoval-3.0.1-pl5321hd23cd16_0.conda",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "aarch64",
+        "target-triplet": "aarch64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-aarch64",
+        "arch": "aarch64",
+        "build": "pl5321hd23cd16_0",
+        "build_number": 0,
+        "depends": [
+          "bzip2 >=1.0.8,<2.0a0",
+          "isa-l >=2.32.1,<3.0a0",
+          "libdeflate >=1.25,<1.26.0a0",
+          "libgcc >=14",
+          "libstdcxx >=14",
+          "libzlib >=1.3.2,<2.0a0",
+          "perl >=5.32.1,<5.33.0a0 *_perl5"
+        ],
+        "license": "GPL-3.0-or-later",
+        "license_family": "GPL3",
+        "platform": "linux",
+        "timestamp": 1785037080842
+      },
+      "upload_time": "2026-07-26 04:11:27.792000+00:00",
+      "md5": "1b71e15b35f4123d6a9ed5cba5a78e76",
+      "sha256": "ea7db7c7d2deaed63aed0e49f9cf2b7dc1c011becd9fb80ffd8d10dc655b06c2",
+      "size": 744000,
+      "full_name": "bioconda/adapterremoval/3.0.1/linux-aarch64/adapterremoval-3.0.1-pl5321hd23cd16_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/linux-aarch64/adapterremoval-3.0.1-pl5321hd23cd16_0.conda",
+      "type": "conda",
+      "version": "3.0.1",
+      "ndownloads": 67,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/adapterremoval-3.0.1-pl5321h0f5e619_0.conda",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "pl5321h0f5e619_0",
+        "build_number": 0,
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "bzip2 >=1.0.8,<2.0a0",
+          "isa-l >=2.32.1,<3.0a0",
+          "libdeflate >=1.25,<1.26.0a0",
+          "libgcc >=14",
+          "libstdcxx >=14",
+          "libzlib >=1.3.2,<2.0a0",
+          "perl >=5.32.1,<5.33.0a0 *_perl5"
+        ],
+        "license": "GPL-3.0-or-later",
+        "license_family": "GPL3",
+        "platform": "linux",
+        "timestamp": 1785037341021
+      },
+      "upload_time": "2026-07-26 04:11:57.113000+00:00",
+      "md5": "a339b2e86d768c639814f3e84c491942",
+      "sha256": "a7682fd4be5403920481404b1d9d1cdcf5d31f3680210386422eb781aafe8031",
+      "size": 788612,
+      "full_name": "bioconda/adapterremoval/3.0.1/linux-64/adapterremoval-3.0.1-pl5321h0f5e619_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/adapterremoval-3.0.1-pl5321h0f5e619_0.conda",
+      "type": "conda",
+      "version": "3.0.1",
+      "ndownloads": 214,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-arm64/adapterremoval-3.0.1-pl5321hdfe93d6_0.conda",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "arm64",
+        "target-triplet": "arm64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-arm64",
+        "arch": "arm64",
+        "build": "pl5321hdfe93d6_0",
+        "build_number": 0,
+        "depends": [
+          "__osx >=11.0",
+          "bzip2 >=1.0.8,<2.0a0",
+          "isa-l >=2.31.1,<3.0a0",
+          "libcxx >=19",
+          "libdeflate >=1.25,<1.26.0a0",
+          "libzlib >=1.3.2,<2.0a0",
+          "perl >=5.32.1,<5.33.0a0 *_perl5"
+        ],
+        "license": "GPL-3.0-or-later",
+        "license_family": "GPL3",
+        "platform": "osx",
+        "timestamp": 1785037742429
+      },
+      "upload_time": "2026-07-26 04:15:17.469000+00:00",
+      "md5": "613898af8d64291f0884106a191db765",
+      "sha256": "a1fc23d56f5a9f00a614f4792d787e7510563037a3b3ca28f502efc0c6eda932",
+      "size": 664432,
+      "full_name": "bioconda/adapterremoval/3.0.1/osx-arm64/adapterremoval-3.0.1-pl5321hdfe93d6_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/osx-arm64/adapterremoval-3.0.1-pl5321hdfe93d6_0.conda",
+      "type": "conda",
+      "version": "3.0.1",
+      "ndownloads": 60,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-64/adapterremoval-3.0.1-pl5321h3271c66_0.conda",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "build": "pl5321h3271c66_0",
+        "build_number": 0,
+        "depends": [
+          "__osx >=10.13",
+          "bzip2 >=1.0.8,<2.0a0",
+          "isa-l >=2.32.1,<3.0a0",
+          "libcxx >=19",
+          "libdeflate >=1.25,<1.26.0a0",
+          "libzlib >=1.3.2,<2.0a0",
+          "perl >=5.32.1,<5.33.0a0 *_perl5"
+        ],
+        "license": "GPL-3.0-or-later",
+        "license_family": "GPL3",
+        "platform": "osx",
+        "timestamp": 1785038728849
+      },
+      "upload_time": "2026-07-26 04:16:14.536000+00:00",
+      "md5": "fcc609cd70dbf939a63793d0dd43dbef",
+      "sha256": "67b39c04f6530d9d97bd6f5f76f5940562f31811cc1875f6711b9b4d32233a9e",
+      "size": 698150,
+      "full_name": "bioconda/adapterremoval/3.0.1/osx-64/adapterremoval-3.0.1-pl5321h3271c66_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/adapterremoval-3.0.1-pl5321h3271c66_0.conda",
+      "type": "conda",
+      "version": "3.0.1",
+      "ndownloads": 80,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-aarch64/adapterremoval-3.0.2-pl5321hd23cd16_0.conda",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "aarch64",
+        "target-triplet": "aarch64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-aarch64",
+        "arch": "aarch64",
+        "build": "pl5321hd23cd16_0",
+        "build_number": 0,
+        "depends": [
+          "bzip2 >=1.0.8,<2.0a0",
+          "isa-l >=2.32.1,<3.0a0",
+          "libdeflate >=1.25,<1.26.0a0",
+          "libgcc >=14",
+          "libstdcxx >=14",
+          "libzlib >=1.3.2,<2.0a0",
+          "perl >=5.32.1,<5.33.0a0 *_perl5"
+        ],
+        "license": "GPL-3.0-or-later",
+        "license_family": "GPL3",
+        "platform": "linux",
+        "timestamp": 1787368331460
+      },
+      "upload_time": "2026-08-23 21:25:32.773000+00:00",
+      "md5": "8cf6a99cbaff6e05f1bd9c9f4c21b691",
+      "sha256": "9942d912bd1d80aac25e393fcd3a43b22d5824099f98e58d964a96daf93de7fd",
+      "size": 745496,
+      "full_name": "bioconda/adapterremoval/3.0.2/linux-aarch64/adapterremoval-3.0.2-pl5321hd23cd16_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/linux-aarch64/adapterremoval-3.0.2-pl5321hd23cd16_0.conda",
+      "type": "conda",
+      "version": "3.0.2",
+      "ndownloads": 64,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/adapterremoval-3.0.2-pl5321h0f5e619_0.conda",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "pl5321h0f5e619_0",
+        "build_number": 0,
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "bzip2 >=1.0.8,<2.0a0",
+          "isa-l >=2.32.1,<3.0a0",
+          "libdeflate >=1.25,<1.26.0a0",
+          "libgcc >=14",
+          "libstdcxx >=14",
+          "libzlib >=1.3.2,<2.0a0",
+          "perl >=5.32.1,<5.33.0a0 *_perl5"
+        ],
+        "license": "GPL-3.0-or-later",
+        "license_family": "GPL3",
+        "platform": "linux",
+        "timestamp": 1787368670072
+      },
+      "upload_time": "2026-08-23 21:25:39.098000+00:00",
+      "md5": "cf87b45d16cde78c5a1b1bc4d5031567",
+      "sha256": "694e5f27b90280b3c77f3b295ddf4ed3ef32bbb6a1d137d9129c2483b3698840",
+      "size": 788815,
+      "full_name": "bioconda/adapterremoval/3.0.2/linux-64/adapterremoval-3.0.2-pl5321h0f5e619_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/adapterremoval-3.0.2-pl5321h0f5e619_0.conda",
+      "type": "conda",
+      "version": "3.0.2",
+      "ndownloads": 516,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-arm64/adapterremoval-3.0.2-pl5321hdfe93d6_0.conda",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "arm64",
+        "target-triplet": "arm64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-arm64",
+        "arch": "arm64",
+        "build": "pl5321hdfe93d6_0",
+        "build_number": 0,
+        "depends": [
+          "__osx >=11.0",
+          "bzip2 >=1.0.8,<2.0a0",
+          "isa-l >=2.31.1,<3.0a0",
+          "libcxx >=19",
+          "libdeflate >=1.25,<1.26.0a0",
+          "libzlib >=1.3.2,<2.0a0",
+          "perl >=5.32.1,<5.33.0a0 *_perl5"
+        ],
+        "license": "GPL-3.0-or-later",
+        "license_family": "GPL3",
+        "platform": "osx",
+        "timestamp": 1787368141660
+      },
+      "upload_time": "2026-08-23 21:25:46.559000+00:00",
+      "md5": "e0d2d92e550bf13deb5ebbb946b64a1d",
+      "sha256": "166ed9f5864724c15511c00520493564c03a21f097d37df196cd2e8defa1d523",
+      "size": 665882,
+      "full_name": "bioconda/adapterremoval/3.0.2/osx-arm64/adapterremoval-3.0.2-pl5321hdfe93d6_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/osx-arm64/adapterremoval-3.0.2-pl5321hdfe93d6_0.conda",
+      "type": "conda",
+      "version": "3.0.2",
+      "ndownloads": 63,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-64/adapterremoval-3.0.2-pl5321h3271c66_0.conda",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "build": "pl5321h3271c66_0",
+        "build_number": 0,
+        "depends": [
+          "__osx >=10.13",
+          "bzip2 >=1.0.8,<2.0a0",
+          "isa-l >=2.32.1,<3.0a0",
+          "libcxx >=19",
+          "libdeflate >=1.25,<1.26.0a0",
+          "libzlib >=1.3.2,<2.0a0",
+          "perl >=5.32.1,<5.33.0a0 *_perl5"
+        ],
+        "license": "GPL-3.0-or-later",
+        "license_family": "GPL3",
+        "platform": "osx",
+        "timestamp": 1787369933110
+      },
+      "upload_time": "2026-08-23 21:28:06.842000+00:00",
+      "md5": "0d941cd4e0b9abc50cb50c7793fe43f7",
+      "sha256": "6a49750b043cbe9a188aa7f893fb5a3249018084603fe6e2d2d6ec5b1180abc4",
+      "size": 699770,
+      "full_name": "bioconda/adapterremoval/3.0.2/osx-64/adapterremoval-3.0.2-pl5321h3271c66_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/adapterremoval-3.0.2-pl5321h3271c66_0.conda",
+      "type": "conda",
+      "version": "3.0.2",
+      "ndownloads": 61,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    }
+  ]
+}

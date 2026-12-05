@@ -1,0 +1,1337 @@
+{
+  "name": "clustalo",
+  "id": "581f6fcfbf2f820efe3299a8",
+  "package_types": [
+    "conda"
+  ],
+  "summary": "Latest version of Clustal: a multiple sequence alignment program for DNA or proteins",
+  "description": "",
+  "home": "http://www.clustal.org/omega/",
+  "public": true,
+  "access": "public",
+  "owner": {
+    "company": "",
+    "location": "",
+    "login": "bioconda",
+    "name": "bioconda",
+    "url": "",
+    "description": "Bioconda is a distribution of bioinformatics software realized as a channel for the versatile Conda package manager.",
+    "created_at": "2015-09-11 22:59:20.880000+00:00",
+    "user_type": "org"
+  },
+  "full_name": "bioconda/clustalo",
+  "url": "http://api.anaconda.org/packages/bioconda/clustalo",
+  "html_url": "http://anaconda.org/bioconda/clustalo",
+  "versions": [
+    "1.2.3",
+    "1.2.4"
+  ],
+  "latest_version": "1.2.4",
+  "platforms": {
+    "linux-64": "1.2.4",
+    "osx-64": "1.2.4",
+    "linux-aarch64": "1.2.4",
+    "osx-arm64": "1.2.4"
+  },
+  "conda_platforms": [
+    "linux-64",
+    "linux-aarch64",
+    "osx-64",
+    "osx-arm64"
+  ],
+  "revision": 13,
+  "license": "GPLv2",
+  "license_url": null,
+  "dev_url": null,
+  "doc_url": null,
+  "source_git_url": null,
+  "source_git_tag": null,
+  "app_entry": {},
+  "app_type": {},
+  "app_summary": {},
+  "builds": [
+    "he1b5a44_3",
+    "hdbdd923_7",
+    "h80f0ee0_9",
+    "0",
+    "1",
+    "h9722bc1_5",
+    "h1b792b2_4",
+    "h5eaf441_10",
+    "h5eaf441_9",
+    "hb19a6fa_6",
+    "h7133b54_7",
+    "h87f3376_6",
+    "h503566f_9",
+    "h87f3376_5",
+    "hdbdd923_8",
+    "h589c0e0_4",
+    "h7021222_8",
+    "haef7865_10",
+    "h7133b54_8",
+    "h80f0ee0_10",
+    "h503566f_10",
+    "h4a8c4bd_3",
+    "hfc679d8_2"
+  ],
+  "ndownloads": 421367,
+  "releases": [
+    {
+      "version": "1.2.3",
+      "distributions": [],
+      "full_name": "bioconda/clustalo/1.2.3"
+    },
+    {
+      "version": "1.2.4",
+      "distributions": [],
+      "full_name": "bioconda/clustalo/1.2.4"
+    }
+  ],
+  "watchers": 1,
+  "upvoted": 0,
+  "created_at": "2016-11-06 18:00:47.817000+00:00",
+  "modified_at": "2025-09-26 05:35:49.563000+00:00",
+  "files": [
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "specs": [],
+            "name": "argtable2"
+          },
+          {
+            "specs": [],
+            "name": "libgcc"
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/clustalo-1.2.4-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPLv2",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "argtable2",
+          "libgcc"
+        ],
+        "build": "0",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2017-10-23 14:00:17.695000+00:00",
+      "md5": "3f897893cb921af529c2c3759dc515e2",
+      "sha256": "",
+      "size": 877928,
+      "full_name": "bioconda/clustalo/1.2.4/linux-64/clustalo-1.2.4-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/clustalo-1.2.4-0.tar.bz2",
+      "type": "conda",
+      "version": "1.2.4",
+      "ndownloads": 1493,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "argtable2",
+            "specs": []
+          },
+          {
+            "name": "libgcc",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/clustalo-1.2.4-1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "GPLv2",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "argtable2",
+          "libgcc"
+        ],
+        "build": "1",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2018-03-02 23:18:43.612000+00:00",
+      "md5": "2036d5fb0a94a42f143b728d6981ac01",
+      "sha256": "",
+      "size": 657594,
+      "full_name": "bioconda/clustalo/1.2.4/linux-64/clustalo-1.2.4-1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/clustalo-1.2.4-1.tar.bz2",
+      "type": "conda",
+      "version": "1.2.4",
+      "ndownloads": 1193,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "argtable2",
+            "specs": []
+          },
+          {
+            "name": "libgcc",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/clustalo-1.2.4-1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "GPLv2",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "argtable2",
+          "libgcc"
+        ],
+        "build": "1",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2018-03-03 00:12:53.189000+00:00",
+      "md5": "4af3278b1ed35d0244cef4f07cdf784b",
+      "sha256": "",
+      "size": 337453,
+      "full_name": "bioconda/clustalo/1.2.4/osx-64/clustalo-1.2.4-1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/clustalo-1.2.4-1.tar.bz2",
+      "type": "conda",
+      "version": "1.2.4",
+      "ndownloads": 207,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "argtable2",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/clustalo-1.2.4-hfc679d8_2.tar.bz2",
+      "attrs": {
+        "build_number": 2,
+        "license": "GPLv2",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "argtable2"
+        ],
+        "build": "hfc679d8_2",
+        "timestamp": 1530818587315,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2018-07-05 19:23:15.860000+00:00",
+      "md5": "e252e0a6854731558d53129170d21be0",
+      "sha256": "",
+      "size": 326657,
+      "full_name": "bioconda/clustalo/1.2.4/osx-64/clustalo-1.2.4-hfc679d8_2.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/clustalo-1.2.4-hfc679d8_2.tar.bz2",
+      "type": "conda",
+      "version": "1.2.4",
+      "ndownloads": 4324,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": []
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/clustalo-1.2.3-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPLv2",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [],
+        "build": "0",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2016-11-06 18:00:48.341000+00:00",
+      "md5": "c107fb16b8c5613ec497d47d399bd301",
+      "sha256": "",
+      "size": 1804125,
+      "full_name": "bioconda/clustalo/1.2.3/linux-64/clustalo-1.2.3-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/clustalo-1.2.3-0.tar.bz2",
+      "type": "conda",
+      "version": "1.2.3",
+      "ndownloads": 15127,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": []
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/clustalo-1.2.3-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPLv2",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [],
+        "build": "0",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2016-11-07 02:18:21.402000+00:00",
+      "md5": "c7d7c165e51d0e9035b174c597a07d58",
+      "sha256": "",
+      "size": 599364,
+      "full_name": "bioconda/clustalo/1.2.3/osx-64/clustalo-1.2.3-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/clustalo-1.2.3-0.tar.bz2",
+      "type": "conda",
+      "version": "1.2.3",
+      "ndownloads": 5133,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "argtable2",
+            "specs": []
+          },
+          {
+            "name": "llvm",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/clustalo-1.2.4-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPLv2",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "argtable2",
+          "llvm"
+        ],
+        "build": "0",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2017-10-24 00:26:23.355000+00:00",
+      "md5": "a9f24567fa0713e702705c87998e2523",
+      "sha256": "",
+      "size": 330806,
+      "full_name": "bioconda/clustalo/1.2.4/osx-64/clustalo-1.2.4-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/clustalo-1.2.4-0.tar.bz2",
+      "type": "conda",
+      "version": "1.2.4",
+      "ndownloads": 224,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "argtable2",
+            "specs": []
+          },
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "4.9"
+              ]
+            ]
+          },
+          {
+            "name": "libstdcxx-ng",
+            "specs": [
+              [
+                ">=",
+                "4.9"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/clustalo-1.2.4-hfc679d8_2.tar.bz2",
+      "attrs": {
+        "build_number": 2,
+        "license": "GPLv2",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "argtable2",
+          "libgcc-ng >=4.9",
+          "libstdcxx-ng >=4.9"
+        ],
+        "build": "hfc679d8_2",
+        "timestamp": 1530816047246,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2018-07-05 18:42:03.299000+00:00",
+      "md5": "2199e0f8c98ff5a1fb404ad66f1ac1fd",
+      "sha256": "",
+      "size": 318323,
+      "full_name": "bioconda/clustalo/1.2.4/linux-64/clustalo-1.2.4-hfc679d8_2.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/clustalo-1.2.4-hfc679d8_2.tar.bz2",
+      "type": "conda",
+      "version": "1.2.4",
+      "ndownloads": 4226,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "argtable2",
+            "specs": []
+          },
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "7.5.0"
+              ]
+            ]
+          },
+          {
+            "name": "libstdcxx-ng",
+            "specs": [
+              [
+                ">=",
+                "7.5.0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/clustalo-1.2.4-he1b5a44_3.tar.bz2",
+      "attrs": {
+        "build_number": 3,
+        "license": "GPLv2",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "argtable2",
+          "libgcc-ng >=7.5.0",
+          "libstdcxx-ng >=7.5.0"
+        ],
+        "build": "he1b5a44_3",
+        "timestamp": 1593753906743,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2020-07-03 05:27:19.565000+00:00",
+      "md5": "a2ddce6c9331f242fcd61972d99ffd27",
+      "sha256": "",
+      "size": 326066,
+      "full_name": "bioconda/clustalo/1.2.4/linux-64/clustalo-1.2.4-he1b5a44_3.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/clustalo-1.2.4-he1b5a44_3.tar.bz2",
+      "type": "conda",
+      "version": "1.2.4",
+      "ndownloads": 4113,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "argtable2",
+            "specs": []
+          },
+          {
+            "name": "libcxx",
+            "specs": [
+              [
+                ">=",
+                "9.0.1"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/clustalo-1.2.4-h4a8c4bd_3.tar.bz2",
+      "attrs": {
+        "build_number": 3,
+        "license": "GPLv2",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "argtable2",
+          "libcxx >=9.0.1"
+        ],
+        "build": "h4a8c4bd_3",
+        "timestamp": 1593774131722,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2020-07-03 11:02:37.153000+00:00",
+      "md5": "4d0786108d74915a92e15c2322ba5a24",
+      "sha256": "",
+      "size": 324805,
+      "full_name": "bioconda/clustalo/1.2.4/osx-64/clustalo-1.2.4-h4a8c4bd_3.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/clustalo-1.2.4-h4a8c4bd_3.tar.bz2",
+      "type": "conda",
+      "version": "1.2.4",
+      "ndownloads": 670,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "argtable2",
+            "specs": []
+          },
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "9.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "libstdcxx-ng",
+            "specs": [
+              [
+                ">=",
+                "9.3.0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/clustalo-1.2.4-h1b792b2_4.tar.bz2",
+      "attrs": {
+        "build_number": 4,
+        "license": "GPLv2",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "argtable2",
+          "libgcc-ng >=9.3.0",
+          "libstdcxx-ng >=9.3.0"
+        ],
+        "build": "h1b792b2_4",
+        "timestamp": 1616657272339,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2021-03-25 07:30:28.856000+00:00",
+      "md5": "7ab7f0c6d971aa85026f05cd4b674ade",
+      "sha256": "",
+      "size": 320801,
+      "full_name": "bioconda/clustalo/1.2.4/linux-64/clustalo-1.2.4-h1b792b2_4.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/clustalo-1.2.4-h1b792b2_4.tar.bz2",
+      "type": "conda",
+      "version": "1.2.4",
+      "ndownloads": 4638,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "argtable2",
+            "specs": []
+          },
+          {
+            "name": "libcxx",
+            "specs": [
+              [
+                ">=",
+                "11.1.0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/clustalo-1.2.4-h589c0e0_4.tar.bz2",
+      "attrs": {
+        "build_number": 4,
+        "license": "GPLv2",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "argtable2",
+          "libcxx >=11.1.0"
+        ],
+        "build": "h589c0e0_4",
+        "timestamp": 1616663867100,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2021-03-25 09:18:18.536000+00:00",
+      "md5": "eee086e573cbac11642ab0b18dab121f",
+      "sha256": "",
+      "size": 328700,
+      "full_name": "bioconda/clustalo/1.2.4/osx-64/clustalo-1.2.4-h589c0e0_4.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/clustalo-1.2.4-h589c0e0_4.tar.bz2",
+      "type": "conda",
+      "version": "1.2.4",
+      "ndownloads": 541,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "argtable2",
+            "specs": []
+          },
+          {
+            "name": "libcxx",
+            "specs": [
+              [
+                ">=",
+                "12.0.1"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/clustalo-1.2.4-h9722bc1_5.tar.bz2",
+      "attrs": {
+        "build_number": 5,
+        "license": "GPLv2",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "argtable2",
+          "libcxx >=12.0.1"
+        ],
+        "build": "h9722bc1_5",
+        "timestamp": 1645471820145,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2022-02-21 19:31:04.882000+00:00",
+      "md5": "1c91c9437cdb96ba064310591267a544",
+      "sha256": "",
+      "size": 338784,
+      "full_name": "bioconda/clustalo/1.2.4/osx-64/clustalo-1.2.4-h9722bc1_5.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/clustalo-1.2.4-h9722bc1_5.tar.bz2",
+      "type": "conda",
+      "version": "1.2.4",
+      "ndownloads": 1950,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "argtable2",
+            "specs": []
+          },
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "10.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "libstdcxx-ng",
+            "specs": [
+              [
+                ">=",
+                "10.3.0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/clustalo-1.2.4-h87f3376_5.tar.bz2",
+      "attrs": {
+        "build_number": 5,
+        "license": "GPLv2",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "argtable2",
+          "libgcc-ng >=10.3.0",
+          "libstdcxx-ng >=10.3.0"
+        ],
+        "build": "h87f3376_5",
+        "timestamp": 1645477839307,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2022-02-21 21:15:45.097000+00:00",
+      "md5": "93a93599e75ffe11a5bf25403876be9d",
+      "sha256": "",
+      "size": 314421,
+      "full_name": "bioconda/clustalo/1.2.4/linux-64/clustalo-1.2.4-h87f3376_5.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/clustalo-1.2.4-h87f3376_5.tar.bz2",
+      "type": "conda",
+      "version": "1.2.4",
+      "ndownloads": 35649,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "linux-64/clustalo-1.2.4-h87f3376_6.tar.bz2",
+      "attrs": {
+        "build_number": 6,
+        "license": "GPLv2",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "argtable2",
+          "libgcc-ng >=12",
+          "libstdcxx-ng >=12"
+        ],
+        "build": "h87f3376_6",
+        "timestamp": 1683967592663,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2023-05-13 08:48:04.897000+00:00",
+      "md5": "afcc18074fbd4b5bf67312f84e0bf16d",
+      "sha256": "",
+      "size": 315703,
+      "full_name": "bioconda/clustalo/1.2.4/linux-64/clustalo-1.2.4-h87f3376_6.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/clustalo-1.2.4-h87f3376_6.tar.bz2",
+      "type": "conda",
+      "version": "1.2.4",
+      "ndownloads": 427,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "osx-64/clustalo-1.2.4-hb19a6fa_6.tar.bz2",
+      "attrs": {
+        "build_number": 6,
+        "license": "GPLv2",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "argtable2",
+          "libcxx >=14.0.6"
+        ],
+        "build": "hb19a6fa_6",
+        "timestamp": 1684090511062,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2023-05-14 18:55:38.258000+00:00",
+      "md5": "9e02702abc8e90905bd509de71d04374",
+      "sha256": "",
+      "size": 341679,
+      "full_name": "bioconda/clustalo/1.2.4/osx-64/clustalo-1.2.4-hb19a6fa_6.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/clustalo-1.2.4-hb19a6fa_6.tar.bz2",
+      "type": "conda",
+      "version": "1.2.4",
+      "ndownloads": 379,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "linux-64/clustalo-1.2.4-hdbdd923_7.tar.bz2",
+      "attrs": {
+        "build_number": 7,
+        "license": "GPLv2",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "argtable2",
+          "libgcc-ng >=12",
+          "libstdcxx-ng >=12"
+        ],
+        "build": "hdbdd923_7",
+        "timestamp": 1684185596828,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2023-05-15 21:21:22.918000+00:00",
+      "md5": "24fd3aaebe5ab116cb8fbddd34d62e39",
+      "sha256": "",
+      "size": 322373,
+      "full_name": "bioconda/clustalo/1.2.4/linux-64/clustalo-1.2.4-hdbdd923_7.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/clustalo-1.2.4-hdbdd923_7.tar.bz2",
+      "type": "conda",
+      "version": "1.2.4",
+      "ndownloads": 50668,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "osx-64/clustalo-1.2.4-h7133b54_7.tar.bz2",
+      "attrs": {
+        "build_number": 7,
+        "license": "GPLv2",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "argtable2",
+          "libcxx >=15.0.7"
+        ],
+        "build": "h7133b54_7",
+        "timestamp": 1684192191067,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2023-05-15 23:10:18.282000+00:00",
+      "md5": "c40b4c5ad306935b1a770d46f6ad3a60",
+      "sha256": "",
+      "size": 339616,
+      "full_name": "bioconda/clustalo/1.2.4/osx-64/clustalo-1.2.4-h7133b54_7.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/clustalo-1.2.4-h7133b54_7.tar.bz2",
+      "type": "conda",
+      "version": "1.2.4",
+      "ndownloads": 2204,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-aarch64/clustalo-1.2.4-h7021222_8.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "aarch64",
+        "target-triplet": "aarch64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-aarch64",
+        "arch": "aarch64",
+        "build": "h7021222_8",
+        "build_number": 8,
+        "depends": [
+          "argtable2",
+          "libgcc-ng >=12",
+          "libstdcxx-ng >=12"
+        ],
+        "license": "GPLv2",
+        "platform": "linux",
+        "timestamp": 1714545052659
+      },
+      "upload_time": "2024-05-01 16:14:31.479000+00:00",
+      "md5": "4430674c6b2953a91b2d64e1ac047fdb",
+      "sha256": "cf9a12a9e43b80826193b931045a326a6a228e9d05f49b0b645ab6c07b036979",
+      "size": 343764,
+      "full_name": "bioconda/clustalo/1.2.4/linux-aarch64/clustalo-1.2.4-h7021222_8.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-aarch64/clustalo-1.2.4-h7021222_8.tar.bz2",
+      "type": "conda",
+      "version": "1.2.4",
+      "ndownloads": 115,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/clustalo-1.2.4-hdbdd923_8.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "hdbdd923_8",
+        "build_number": 8,
+        "depends": [
+          "argtable2",
+          "libgcc-ng >=12",
+          "libstdcxx-ng >=12"
+        ],
+        "license": "GPLv2",
+        "platform": "linux",
+        "timestamp": 1714545498052
+      },
+      "upload_time": "2024-05-01 16:15:24.917000+00:00",
+      "md5": "9baa8c81d5ca18a5336fe748bfa8e7a9",
+      "sha256": "8871229b9e28c2b1d285c87df75bf743dd4932907954141886297ae0030d8c4b",
+      "size": 347816,
+      "full_name": "bioconda/clustalo/1.2.4/linux-64/clustalo-1.2.4-hdbdd923_8.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/clustalo-1.2.4-hdbdd923_8.tar.bz2",
+      "type": "conda",
+      "version": "1.2.4",
+      "ndownloads": 37255,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-64/clustalo-1.2.4-h7133b54_8.tar.bz2",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "build": "h7133b54_8",
+        "build_number": 8,
+        "depends": [
+          "argtable2",
+          "libcxx >=14"
+        ],
+        "license": "GPLv2",
+        "platform": "osx",
+        "timestamp": 1714546693899
+      },
+      "upload_time": "2024-05-01 16:17:39.027000+00:00",
+      "md5": "cb5f47a0f971ecca37aea71f0b9acc5e",
+      "sha256": "bd77bc07cc0b65e59075720467ac945612fe3572ea570e979c20600045aa4169",
+      "size": 365219,
+      "full_name": "bioconda/clustalo/1.2.4/osx-64/clustalo-1.2.4-h7133b54_8.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/clustalo-1.2.4-h7133b54_8.tar.bz2",
+      "type": "conda",
+      "version": "1.2.4",
+      "ndownloads": 1878,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-aarch64/clustalo-1.2.4-h80f0ee0_9.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "aarch64",
+        "target-triplet": "aarch64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-aarch64",
+        "arch": "aarch64",
+        "build": "h80f0ee0_9",
+        "build_number": 9,
+        "depends": [
+          "argtable2",
+          "libgcc >=13",
+          "libstdcxx >=13"
+        ],
+        "license": "GPLv2",
+        "platform": "linux",
+        "timestamp": 1733975798772
+      },
+      "upload_time": "2024-12-12 03:57:17.440000+00:00",
+      "md5": "590073e829abe2e31762745ee6c3af70",
+      "sha256": "8c4be23c784a9fe961857ef83797cf6aeb7aabf3c9a80a8357359360ec99c75c",
+      "size": 345503,
+      "full_name": "bioconda/clustalo/1.2.4/linux-aarch64/clustalo-1.2.4-h80f0ee0_9.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-aarch64/clustalo-1.2.4-h80f0ee0_9.tar.bz2",
+      "type": "conda",
+      "version": "1.2.4",
+      "ndownloads": 553,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-64/clustalo-1.2.4-h5eaf441_9.tar.bz2",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "build": "h5eaf441_9",
+        "build_number": 9,
+        "depends": [
+          "argtable2",
+          "libcxx >=18"
+        ],
+        "license": "GPLv2",
+        "platform": "osx",
+        "timestamp": 1733989523929
+      },
+      "upload_time": "2024-12-12 07:46:09.369000+00:00",
+      "md5": "25873d609fe624de1f2096c6027471ca",
+      "sha256": "c85497b71d7da4eabdf6a91179725a97b0034dbe0f0fb458bb1f412d3dba4987",
+      "size": 360381,
+      "full_name": "bioconda/clustalo/1.2.4/osx-64/clustalo-1.2.4-h5eaf441_9.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/clustalo-1.2.4-h5eaf441_9.tar.bz2",
+      "type": "conda",
+      "version": "1.2.4",
+      "ndownloads": 2214,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/clustalo-1.2.4-h503566f_9.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "h503566f_9",
+        "build_number": 9,
+        "depends": [
+          "argtable2",
+          "libgcc >=13",
+          "libstdcxx >=13"
+        ],
+        "license": "GPLv2",
+        "platform": "linux",
+        "timestamp": 1734124488133
+      },
+      "upload_time": "2024-12-13 21:16:01.386000+00:00",
+      "md5": "bc7f1f95b0a5b3cc5ea6ae9db2e9ce67",
+      "sha256": "c2c36f656bd2425df6563d21278228f46020634a459cedccd6edad0a6b470afb",
+      "size": 349306,
+      "full_name": "bioconda/clustalo/1.2.4/linux-64/clustalo-1.2.4-h503566f_9.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/clustalo-1.2.4-h503566f_9.tar.bz2",
+      "type": "conda",
+      "version": "1.2.4",
+      "ndownloads": 59784,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-aarch64/clustalo-1.2.4-h80f0ee0_10.conda",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "aarch64",
+        "target-triplet": "aarch64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-aarch64",
+        "arch": "aarch64",
+        "build": "h80f0ee0_10",
+        "build_number": 10,
+        "depends": [
+          "argtable2",
+          "libgcc >=13",
+          "libstdcxx >=13"
+        ],
+        "license": "GPL-2.0-or-later",
+        "license_family": "GPL",
+        "platform": "linux",
+        "timestamp": 1758863173291
+      },
+      "upload_time": "2025-09-26 05:32:36.483000+00:00",
+      "md5": "d49c5b522be51c3a4e3b9e70af18084a",
+      "sha256": "a5000f8202d0edbc4c0a7b3d75d9a068f12c50c8de24538a58f6d4a81b86ccc5",
+      "size": 296920,
+      "full_name": "bioconda/clustalo/1.2.4/linux-aarch64/clustalo-1.2.4-h80f0ee0_10.conda",
+      "download_url": "//conda.anaconda.org/bioconda/linux-aarch64/clustalo-1.2.4-h80f0ee0_10.conda",
+      "type": "conda",
+      "version": "1.2.4",
+      "ndownloads": 2788,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/clustalo-1.2.4-h503566f_10.conda",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "h503566f_10",
+        "build_number": 10,
+        "depends": [
+          "argtable2",
+          "libgcc >=13",
+          "libstdcxx >=13"
+        ],
+        "license": "GPL-2.0-or-later",
+        "license_family": "GPL",
+        "platform": "linux",
+        "timestamp": 1758863698264
+      },
+      "upload_time": "2025-09-26 05:32:56.466000+00:00",
+      "md5": "c418f68c70b876a5d6f0463b42226aa3",
+      "sha256": "30fd59e21c866ffe8ed22d2099a645d6df0956b3138ed4fa836a6e2b55a93644",
+      "size": 218961,
+      "full_name": "bioconda/clustalo/1.2.4/linux-64/clustalo-1.2.4-h503566f_10.conda",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/clustalo-1.2.4-h503566f_10.conda",
+      "type": "conda",
+      "version": "1.2.4",
+      "ndownloads": 174722,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-64/clustalo-1.2.4-h5eaf441_10.conda",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "build": "h5eaf441_10",
+        "build_number": 10,
+        "depends": [
+          "argtable2",
+          "libcxx >=18"
+        ],
+        "license": "GPL-2.0-or-later",
+        "license_family": "GPL",
+        "platform": "osx",
+        "timestamp": 1758864463160
+      },
+      "upload_time": "2025-09-26 05:34:45.290000+00:00",
+      "md5": "78d846c2ab32e37b6ee89913b64a2147",
+      "sha256": "91e4a8abb0f95da4b30d7c72437efa03eaaa4b590f9697c167aca056387005a7",
+      "size": 299485,
+      "full_name": "bioconda/clustalo/1.2.4/osx-64/clustalo-1.2.4-h5eaf441_10.conda",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/clustalo-1.2.4-h5eaf441_10.conda",
+      "type": "conda",
+      "version": "1.2.4",
+      "ndownloads": 4551,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-arm64/clustalo-1.2.4-haef7865_10.conda",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "arm64",
+        "target-triplet": "arm64-any-darwin",
+        "has_prefix": true,
+        "subdir": "osx-arm64",
+        "arch": "arm64",
+        "build": "haef7865_10",
+        "build_number": 10,
+        "depends": [
+          "libcxx >=18"
+        ],
+        "license": "GPL-2.0-or-later",
+        "license_family": "GPL",
+        "platform": "osx",
+        "timestamp": 1758863180634
+      },
+      "upload_time": "2025-09-26 05:35:48.877000+00:00",
+      "md5": "43e0d49fbeacfe1432a0a60c7bf4fb79",
+      "sha256": "a7d51a72432477bcf4694bda298ffdc578d00849e21b0395703fa3bbef994cc8",
+      "size": 2304625,
+      "full_name": "bioconda/clustalo/1.2.4/osx-arm64/clustalo-1.2.4-haef7865_10.conda",
+      "download_url": "//conda.anaconda.org/bioconda/osx-arm64/clustalo-1.2.4-haef7865_10.conda",
+      "type": "conda",
+      "version": "1.2.4",
+      "ndownloads": 4347,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    }
+  ]
+}

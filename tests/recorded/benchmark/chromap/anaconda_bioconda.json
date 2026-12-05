@@ -1,0 +1,3594 @@
+{
+  "name": "chromap",
+  "id": "60ce739c5f0624224a770304",
+  "package_types": [
+    "conda"
+  ],
+  "summary": "Fast alignment and preprocessing of chromatin profiles",
+  "description": "",
+  "home": "https://github.com/haowenz/chromap",
+  "public": true,
+  "access": "public",
+  "owner": {
+    "company": "",
+    "location": "",
+    "login": "bioconda",
+    "name": "bioconda",
+    "url": "",
+    "description": "Bioconda is a distribution of bioinformatics software realized as a channel for the versatile Conda package manager.",
+    "created_at": "2015-09-11 22:59:20.880000+00:00",
+    "user_type": "org"
+  },
+  "full_name": "bioconda/chromap",
+  "url": "http://api.anaconda.org/packages/bioconda/chromap",
+  "html_url": "http://anaconda.org/bioconda/chromap",
+  "versions": [
+    "0.1",
+    "0.1.2",
+    "0.1.3",
+    "0.1.4",
+    "0.1.5",
+    "0.1.6",
+    "0.2.0",
+    "0.2.1",
+    "0.2.2",
+    "0.2.3",
+    "0.2.4",
+    "0.2.5",
+    "0.2.6",
+    "0.2.7",
+    "0.3.0",
+    "0.3.1",
+    "0.3.2"
+  ],
+  "latest_version": "0.3.2",
+  "platforms": {
+    "linux-64": "0.3.2",
+    "osx-64": "0.3.2",
+    "linux-aarch64": "0.3.2",
+    "osx-arm64": "0.3.2"
+  },
+  "conda_platforms": [
+    "linux-64",
+    "linux-aarch64",
+    "osx-64",
+    "osx-arm64"
+  ],
+  "revision": 60,
+  "license": "MIT",
+  "license_url": null,
+  "dev_url": null,
+  "doc_url": "https://zhanghaowen.com/chromap/",
+  "source_git_url": null,
+  "source_git_tag": null,
+  "app_entry": {},
+  "app_type": {},
+  "app_summary": {},
+  "builds": [
+    "hdcf5f25_0",
+    "h7f4e536_1",
+    "h7f4e536_0",
+    "hf7ba07b_2",
+    "h08ad1d3_0",
+    "h158e17b_0",
+    "hdcf5f25_2",
+    "h9a82719_0",
+    "h1e84f2d_1",
+    "h7709014_1",
+    "hdcf5f25_1",
+    "h87af4ef_0",
+    "h63051a7_0",
+    "hff517d7_0",
+    "hf7ba07b_0",
+    "h63051a7_1",
+    "h1e84f2d_0",
+    "h7709014_0",
+    "h077b44d_1",
+    "he136a0b_0",
+    "ha276ee6_1",
+    "hd03093a_1",
+    "ha276ee6_0",
+    "he136a0b_1",
+    "h158e17b_1",
+    "h077b44d_0",
+    "hd03093a_0"
+  ],
+  "ndownloads": 99154,
+  "releases": [
+    {
+      "version": "0.1",
+      "distributions": [],
+      "full_name": "bioconda/chromap/0.1"
+    },
+    {
+      "version": "0.1.2",
+      "distributions": [],
+      "full_name": "bioconda/chromap/0.1.2"
+    },
+    {
+      "version": "0.1.3",
+      "distributions": [],
+      "full_name": "bioconda/chromap/0.1.3"
+    },
+    {
+      "version": "0.1.4",
+      "distributions": [],
+      "full_name": "bioconda/chromap/0.1.4"
+    },
+    {
+      "version": "0.1.5",
+      "distributions": [],
+      "full_name": "bioconda/chromap/0.1.5"
+    },
+    {
+      "version": "0.1.6",
+      "distributions": [],
+      "full_name": "bioconda/chromap/0.1.6"
+    },
+    {
+      "version": "0.2.0",
+      "distributions": [],
+      "full_name": "bioconda/chromap/0.2.0"
+    },
+    {
+      "version": "0.2.1",
+      "distributions": [],
+      "full_name": "bioconda/chromap/0.2.1"
+    },
+    {
+      "version": "0.2.2",
+      "distributions": [],
+      "full_name": "bioconda/chromap/0.2.2"
+    },
+    {
+      "version": "0.2.3",
+      "distributions": [],
+      "full_name": "bioconda/chromap/0.2.3"
+    },
+    {
+      "version": "0.2.4",
+      "distributions": [],
+      "full_name": "bioconda/chromap/0.2.4"
+    },
+    {
+      "version": "0.2.5",
+      "distributions": [],
+      "full_name": "bioconda/chromap/0.2.5"
+    },
+    {
+      "version": "0.2.6",
+      "distributions": [],
+      "full_name": "bioconda/chromap/0.2.6"
+    },
+    {
+      "version": "0.2.7",
+      "distributions": [],
+      "full_name": "bioconda/chromap/0.2.7"
+    },
+    {
+      "version": "0.3.0",
+      "distributions": [],
+      "full_name": "bioconda/chromap/0.3.0"
+    },
+    {
+      "version": "0.3.1",
+      "distributions": [],
+      "full_name": "bioconda/chromap/0.3.1"
+    },
+    {
+      "version": "0.3.2",
+      "distributions": [],
+      "full_name": "bioconda/chromap/0.3.2"
+    }
+  ],
+  "watchers": 1,
+  "upvoted": 0,
+  "created_at": "2021-06-19 22:45:48.430000+00:00",
+  "modified_at": "2025-08-31 00:29:17.379000+00:00",
+  "files": [
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "_openmp_mutex",
+            "specs": [
+              [
+                ">=",
+                "4.5"
+              ]
+            ]
+          },
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "9.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "libstdcxx-ng",
+            "specs": [
+              [
+                ">=",
+                "9.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/chromap-0.1-h9a82719_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL-3.0",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "_openmp_mutex >=4.5",
+          "libgcc-ng >=9.3.0",
+          "libstdcxx-ng >=9.3.0",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h9a82719_0",
+        "timestamp": 1624141844888,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2021-06-19 22:45:49.411000+00:00",
+      "md5": "9eac5e0d5d50b53ec23ef05ea996b2ed",
+      "sha256": "",
+      "size": 518042,
+      "full_name": "bioconda/chromap/0.1/linux-64/chromap-0.1-h9a82719_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/chromap-0.1-h9a82719_0.tar.bz2",
+      "type": "conda",
+      "version": "0.1",
+      "ndownloads": 3337,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "_openmp_mutex",
+            "specs": [
+              [
+                ">=",
+                "4.5"
+              ]
+            ]
+          },
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "9.4.0"
+              ]
+            ]
+          },
+          {
+            "name": "libstdcxx-ng",
+            "specs": [
+              [
+                ">=",
+                "9.4.0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/chromap-0.1.2-h9a82719_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL-3.0",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "_openmp_mutex >=4.5",
+          "libgcc-ng >=9.4.0",
+          "libstdcxx-ng >=9.4.0",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h9a82719_0",
+        "timestamp": 1632173376433,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2021-09-21 17:12:05.891000+00:00",
+      "md5": "ddc86c588f0a19b769fb988d60589ccf",
+      "sha256": "",
+      "size": 519167,
+      "full_name": "bioconda/chromap/0.1.2/linux-64/chromap-0.1.2-h9a82719_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/chromap-0.1.2-h9a82719_0.tar.bz2",
+      "type": "conda",
+      "version": "0.1.2",
+      "ndownloads": 3472,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libcxx",
+            "specs": [
+              [
+                ">=",
+                "11.1.0"
+              ]
+            ]
+          },
+          {
+            "name": "libzlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "llvm-openmp",
+            "specs": [
+              [
+                ">=",
+                "12.0.1"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/chromap-0.1.3-h87af4ef_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL-3.0",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "libcxx >=11.1.0",
+          "libzlib >=1.2.11,<1.3.0a0",
+          "llvm-openmp >=12.0.1",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h87af4ef_0",
+        "timestamp": 1636473708712,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2021-11-09 16:02:35.414000+00:00",
+      "md5": "7d53ff1d02378e4711f3b7da756e1100",
+      "sha256": "",
+      "size": 517723,
+      "full_name": "bioconda/chromap/0.1.3/osx-64/chromap-0.1.3-h87af4ef_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/chromap-0.1.3-h87af4ef_0.tar.bz2",
+      "type": "conda",
+      "version": "0.1.3",
+      "ndownloads": 2890,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "_openmp_mutex",
+            "specs": [
+              [
+                ">=",
+                "4.5"
+              ]
+            ]
+          },
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "9.4.0"
+              ]
+            ]
+          },
+          {
+            "name": "libstdcxx-ng",
+            "specs": [
+              [
+                ">=",
+                "9.4.0"
+              ]
+            ]
+          },
+          {
+            "name": "libzlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/chromap-0.1.3-h9a82719_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL-3.0",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "_openmp_mutex >=4.5",
+          "libgcc-ng >=9.4.0",
+          "libstdcxx-ng >=9.4.0",
+          "libzlib >=1.2.11,<1.3.0a0",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h9a82719_0",
+        "timestamp": 1636473573463,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2021-11-09 16:04:17.425000+00:00",
+      "md5": "8a96735fc2414b3b05a01dfa708083a5",
+      "sha256": "",
+      "size": 519114,
+      "full_name": "bioconda/chromap/0.1.3/linux-64/chromap-0.1.3-h9a82719_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/chromap-0.1.3-h9a82719_0.tar.bz2",
+      "type": "conda",
+      "version": "0.1.3",
+      "ndownloads": 368,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "_openmp_mutex",
+            "specs": [
+              [
+                ">=",
+                "4.5"
+              ]
+            ]
+          },
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "9.4.0"
+              ]
+            ]
+          },
+          {
+            "name": "libstdcxx-ng",
+            "specs": [
+              [
+                ">=",
+                "9.4.0"
+              ]
+            ]
+          },
+          {
+            "name": "libzlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/chromap-0.1.4-h9a82719_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL-3.0",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "_openmp_mutex >=4.5",
+          "libgcc-ng >=9.4.0",
+          "libstdcxx-ng >=9.4.0",
+          "libzlib >=1.2.11,<1.3.0a0",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h9a82719_0",
+        "timestamp": 1640081821792,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2021-12-21 10:22:14.874000+00:00",
+      "md5": "0f5378d6fe1fdab1258f62bb815c00a3",
+      "sha256": "",
+      "size": 517280,
+      "full_name": "bioconda/chromap/0.1.4/linux-64/chromap-0.1.4-h9a82719_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/chromap-0.1.4-h9a82719_0.tar.bz2",
+      "type": "conda",
+      "version": "0.1.4",
+      "ndownloads": 3019,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libcxx",
+            "specs": [
+              [
+                ">=",
+                "11.1.0"
+              ]
+            ]
+          },
+          {
+            "name": "libzlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "llvm-openmp",
+            "specs": [
+              [
+                ">=",
+                "12.0.1"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/chromap-0.1.5-h87af4ef_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL-3.0",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "libcxx >=11.1.0",
+          "libzlib >=1.2.11,<1.3.0a0",
+          "llvm-openmp >=12.0.1",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h87af4ef_0",
+        "timestamp": 1642448940756,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2022-01-17 19:49:48.428000+00:00",
+      "md5": "b8e0e26c568c8cfcc988c1f0db393a17",
+      "sha256": "",
+      "size": 483754,
+      "full_name": "bioconda/chromap/0.1.5/osx-64/chromap-0.1.5-h87af4ef_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/chromap-0.1.5-h87af4ef_0.tar.bz2",
+      "type": "conda",
+      "version": "0.1.5",
+      "ndownloads": 2736,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "_openmp_mutex",
+            "specs": [
+              [
+                ">=",
+                "4.5"
+              ]
+            ]
+          },
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "9.4.0"
+              ]
+            ]
+          },
+          {
+            "name": "libstdcxx-ng",
+            "specs": [
+              [
+                ">=",
+                "9.4.0"
+              ]
+            ]
+          },
+          {
+            "name": "libzlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/chromap-0.1.5-h9a82719_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL-3.0",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "_openmp_mutex >=4.5",
+          "libgcc-ng >=9.4.0",
+          "libstdcxx-ng >=9.4.0",
+          "libzlib >=1.2.11,<1.3.0a0",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h9a82719_0",
+        "timestamp": 1642448917558,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2022-01-17 19:53:28.377000+00:00",
+      "md5": "1a2c0aa649b713073b564530a587919d",
+      "sha256": "",
+      "size": 509640,
+      "full_name": "bioconda/chromap/0.1.5/linux-64/chromap-0.1.5-h9a82719_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/chromap-0.1.5-h9a82719_0.tar.bz2",
+      "type": "conda",
+      "version": "0.1.5",
+      "ndownloads": 384,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "_openmp_mutex",
+            "specs": [
+              [
+                ">=",
+                "4.5"
+              ]
+            ]
+          },
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "9.4.0"
+              ]
+            ]
+          },
+          {
+            "name": "libstdcxx-ng",
+            "specs": [
+              [
+                ">=",
+                "9.4.0"
+              ]
+            ]
+          },
+          {
+            "name": "libzlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/chromap-0.1.6-h9a82719_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL-3.0",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "_openmp_mutex >=4.5",
+          "libgcc-ng >=9.4.0",
+          "libstdcxx-ng >=9.4.0",
+          "libzlib >=1.2.11,<1.3.0a0",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h9a82719_0",
+        "timestamp": 1644859618160,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2022-02-14 17:31:40.891000+00:00",
+      "md5": "e6258f71411c16dd72949b27eea14b48",
+      "sha256": "",
+      "size": 508077,
+      "full_name": "bioconda/chromap/0.1.6/linux-64/chromap-0.1.6-h9a82719_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/chromap-0.1.6-h9a82719_0.tar.bz2",
+      "type": "conda",
+      "version": "0.1.6",
+      "ndownloads": 328,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libcxx",
+            "specs": [
+              [
+                ">=",
+                "11.1.0"
+              ]
+            ]
+          },
+          {
+            "name": "libzlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "llvm-openmp",
+            "specs": [
+              [
+                ">=",
+                "11.1.0"
+              ]
+            ]
+          },
+          {
+            "name": "llvm-openmp",
+            "specs": [
+              [
+                ">=",
+                "13.0.1"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/chromap-0.1.6-hff517d7_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL-3.0",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "libcxx >=11.1.0",
+          "libzlib >=1.2.11,<1.3.0a0",
+          "llvm-openmp >=11.1.0",
+          "llvm-openmp >=13.0.1",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "hff517d7_0",
+        "timestamp": 1644859865084,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2022-02-14 17:31:54.455000+00:00",
+      "md5": "2590a803f84f9faf3ce0e7f48a4cd2a6",
+      "sha256": "",
+      "size": 484046,
+      "full_name": "bioconda/chromap/0.1.6/osx-64/chromap-0.1.6-hff517d7_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/chromap-0.1.6-hff517d7_0.tar.bz2",
+      "type": "conda",
+      "version": "0.1.6",
+      "ndownloads": 2677,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libcxx",
+            "specs": [
+              [
+                ">=",
+                "12.0.1"
+              ]
+            ]
+          },
+          {
+            "name": "libzlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "llvm-openmp",
+            "specs": [
+              [
+                ">=",
+                "12.0.1"
+              ]
+            ]
+          },
+          {
+            "name": "llvm-openmp",
+            "specs": [
+              [
+                ">=",
+                "13.0.1"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/chromap-0.1.6-ha276ee6_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "GPL-3.0",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "libcxx >=12.0.1",
+          "libzlib >=1.2.11,<1.3.0a0",
+          "llvm-openmp >=12.0.1",
+          "llvm-openmp >=13.0.1",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "ha276ee6_1",
+        "timestamp": 1645480939873,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2022-02-21 22:03:09.285000+00:00",
+      "md5": "5ef2adcc91bda082a429f3859dcb9543",
+      "sha256": "",
+      "size": 473917,
+      "full_name": "bioconda/chromap/0.1.6/osx-64/chromap-0.1.6-ha276ee6_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/chromap-0.1.6-ha276ee6_1.tar.bz2",
+      "type": "conda",
+      "version": "0.1.6",
+      "ndownloads": 110,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "_openmp_mutex",
+            "specs": [
+              [
+                ">=",
+                "4.5"
+              ]
+            ]
+          },
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "10.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "libstdcxx-ng",
+            "specs": [
+              [
+                ">=",
+                "10.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "libzlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/chromap-0.1.6-hd03093a_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "GPL-3.0",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "_openmp_mutex >=4.5",
+          "libgcc-ng >=10.3.0",
+          "libstdcxx-ng >=10.3.0",
+          "libzlib >=1.2.11,<1.3.0a0",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "hd03093a_1",
+        "timestamp": 1645564652220,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2022-02-22 21:21:15.808000+00:00",
+      "md5": "78c357d7b8d97d7df609871cc1d0fd4e",
+      "sha256": "",
+      "size": 496261,
+      "full_name": "bioconda/chromap/0.1.6/linux-64/chromap-0.1.6-hd03093a_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/chromap-0.1.6-hd03093a_1.tar.bz2",
+      "type": "conda",
+      "version": "0.1.6",
+      "ndownloads": 449,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libcxx",
+            "specs": [
+              [
+                ">=",
+                "12.0.1"
+              ]
+            ]
+          },
+          {
+            "name": "libzlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "llvm-openmp",
+            "specs": [
+              [
+                ">=",
+                "12.0.1"
+              ]
+            ]
+          },
+          {
+            "name": "llvm-openmp",
+            "specs": [
+              [
+                ">=",
+                "13.0.1"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/chromap-0.2.0-ha276ee6_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL-3.0",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "libcxx >=12.0.1",
+          "libzlib >=1.2.11,<1.3.0a0",
+          "llvm-openmp >=12.0.1",
+          "llvm-openmp >=13.0.1",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "ha276ee6_0",
+        "timestamp": 1645630786424,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2022-02-23 15:40:36.692000+00:00",
+      "md5": "87e3355bf35a9a3f109ee1655d01f9aa",
+      "sha256": "",
+      "size": 437708,
+      "full_name": "bioconda/chromap/0.2.0/osx-64/chromap-0.2.0-ha276ee6_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/chromap-0.2.0-ha276ee6_0.tar.bz2",
+      "type": "conda",
+      "version": "0.2.0",
+      "ndownloads": 100,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "_openmp_mutex",
+            "specs": [
+              [
+                ">=",
+                "4.5"
+              ]
+            ]
+          },
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "10.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "libstdcxx-ng",
+            "specs": [
+              [
+                ">=",
+                "10.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "libzlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/chromap-0.2.0-hd03093a_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL-3.0",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "_openmp_mutex >=4.5",
+          "libgcc-ng >=10.3.0",
+          "libstdcxx-ng >=10.3.0",
+          "libzlib >=1.2.11,<1.3.0a0",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "hd03093a_0",
+        "timestamp": 1645630776411,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2022-02-23 15:44:39.384000+00:00",
+      "md5": "3bd42af2f68f97cbc9299c564989d3f0",
+      "sha256": "",
+      "size": 486106,
+      "full_name": "bioconda/chromap/0.2.0/linux-64/chromap-0.2.0-hd03093a_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/chromap-0.2.0-hd03093a_0.tar.bz2",
+      "type": "conda",
+      "version": "0.2.0",
+      "ndownloads": 323,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "_openmp_mutex",
+            "specs": [
+              [
+                ">=",
+                "4.5"
+              ]
+            ]
+          },
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "10.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "libstdcxx-ng",
+            "specs": [
+              [
+                ">=",
+                "10.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "libzlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/chromap-0.2.0-hd03093a_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "GPL-3.0",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "_openmp_mutex >=4.5",
+          "libgcc-ng >=10.3.0",
+          "libstdcxx-ng >=10.3.0",
+          "libzlib >=1.2.11,<1.3.0a0",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "hd03093a_1",
+        "timestamp": 1645829011691,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2022-02-25 22:48:47.414000+00:00",
+      "md5": "a820447a5c23c92e2134211462c7775f",
+      "sha256": "",
+      "size": 486389,
+      "full_name": "bioconda/chromap/0.2.0/linux-64/chromap-0.2.0-hd03093a_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/chromap-0.2.0-hd03093a_1.tar.bz2",
+      "type": "conda",
+      "version": "0.2.0",
+      "ndownloads": 361,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libcxx",
+            "specs": [
+              [
+                ">=",
+                "12.0.1"
+              ]
+            ]
+          },
+          {
+            "name": "libzlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "llvm-openmp",
+            "specs": [
+              [
+                ">=",
+                "12.0.1"
+              ]
+            ]
+          },
+          {
+            "name": "llvm-openmp",
+            "specs": [
+              [
+                ">=",
+                "13.0.1"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/chromap-0.2.0-ha276ee6_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "GPL-3.0",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "libcxx >=12.0.1",
+          "libzlib >=1.2.11,<1.3.0a0",
+          "llvm-openmp >=12.0.1",
+          "llvm-openmp >=13.0.1",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "ha276ee6_1",
+        "timestamp": 1645832823618,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2022-02-25 23:48:04.712000+00:00",
+      "md5": "53b3df23f00c2f592aef6f2e42714f3c",
+      "sha256": "",
+      "size": 438152,
+      "full_name": "bioconda/chromap/0.2.0/osx-64/chromap-0.2.0-ha276ee6_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/chromap-0.2.0-ha276ee6_1.tar.bz2",
+      "type": "conda",
+      "version": "0.2.0",
+      "ndownloads": 2687,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "_openmp_mutex",
+            "specs": [
+              [
+                ">=",
+                "4.5"
+              ]
+            ]
+          },
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "10.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "libstdcxx-ng",
+            "specs": [
+              [
+                ">=",
+                "10.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "libzlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/chromap-0.2.1-hd03093a_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL-3.0",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "_openmp_mutex >=4.5",
+          "libgcc-ng >=10.3.0",
+          "libstdcxx-ng >=10.3.0",
+          "libzlib >=1.2.11,<1.3.0a0",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "hd03093a_0",
+        "timestamp": 1647895160311,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2022-03-21 23:29:42.432000+00:00",
+      "md5": "13b0fddc78a334cc147ae49b16805da6",
+      "sha256": "",
+      "size": 483370,
+      "full_name": "bioconda/chromap/0.2.1/linux-64/chromap-0.2.1-hd03093a_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/chromap-0.2.1-hd03093a_0.tar.bz2",
+      "type": "conda",
+      "version": "0.2.1",
+      "ndownloads": 613,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libcxx",
+            "specs": [
+              [
+                ">=",
+                "12.0.1"
+              ]
+            ]
+          },
+          {
+            "name": "libzlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "llvm-openmp",
+            "specs": [
+              [
+                ">=",
+                "12.0.1"
+              ]
+            ]
+          },
+          {
+            "name": "llvm-openmp",
+            "specs": [
+              [
+                ">=",
+                "13.0.1"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/chromap-0.2.1-ha276ee6_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL-3.0",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "libcxx >=12.0.1",
+          "libzlib >=1.2.11,<1.3.0a0",
+          "llvm-openmp >=12.0.1",
+          "llvm-openmp >=13.0.1",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "ha276ee6_0",
+        "timestamp": 1647896437322,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2022-03-21 23:29:48.761000+00:00",
+      "md5": "9d5bbdbc1da398d931d8c433b62067b6",
+      "sha256": "",
+      "size": 436348,
+      "full_name": "bioconda/chromap/0.2.1/osx-64/chromap-0.2.1-ha276ee6_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/chromap-0.2.1-ha276ee6_0.tar.bz2",
+      "type": "conda",
+      "version": "0.2.1",
+      "ndownloads": 2649,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "_openmp_mutex",
+            "specs": [
+              [
+                ">=",
+                "4.5"
+              ]
+            ]
+          },
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "10.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "libstdcxx-ng",
+            "specs": [
+              [
+                ">=",
+                "10.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "libzlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/chromap-0.2.2-hd03093a_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL-3.0",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "_openmp_mutex >=4.5",
+          "libgcc-ng >=10.3.0",
+          "libstdcxx-ng >=10.3.0",
+          "libzlib >=1.2.11,<1.3.0a0",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "hd03093a_0",
+        "timestamp": 1650039738950,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2022-04-15 19:06:10.427000+00:00",
+      "md5": "aef204d937e3070d1d825a3dd4bb6352",
+      "sha256": "",
+      "size": 485039,
+      "full_name": "bioconda/chromap/0.2.2/linux-64/chromap-0.2.2-hd03093a_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/chromap-0.2.2-hd03093a_0.tar.bz2",
+      "type": "conda",
+      "version": "0.2.2",
+      "ndownloads": 345,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libcxx",
+            "specs": [
+              [
+                ">=",
+                "12.0.1"
+              ]
+            ]
+          },
+          {
+            "name": "libzlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "llvm-openmp",
+            "specs": [
+              [
+                ">=",
+                "12.0.1"
+              ]
+            ]
+          },
+          {
+            "name": "llvm-openmp",
+            "specs": [
+              [
+                ">=",
+                "13.0.1"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/chromap-0.2.2-ha276ee6_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL-3.0",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "libcxx >=12.0.1",
+          "libzlib >=1.2.11,<1.3.0a0",
+          "llvm-openmp >=12.0.1",
+          "llvm-openmp >=13.0.1",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "ha276ee6_0",
+        "timestamp": 1650040922789,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2022-04-15 19:06:16.466000+00:00",
+      "md5": "d6e6f4e429c64fc0ae452dd885686c46",
+      "sha256": "",
+      "size": 438557,
+      "full_name": "bioconda/chromap/0.2.2/osx-64/chromap-0.2.2-ha276ee6_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/chromap-0.2.2-ha276ee6_0.tar.bz2",
+      "type": "conda",
+      "version": "0.2.2",
+      "ndownloads": 2590,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "_openmp_mutex",
+            "specs": [
+              [
+                ">=",
+                "4.5"
+              ]
+            ]
+          },
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "10.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "libstdcxx-ng",
+            "specs": [
+              [
+                ">=",
+                "10.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "libzlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/chromap-0.2.3-hd03093a_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL-3.0",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "_openmp_mutex >=4.5",
+          "libgcc-ng >=10.3.0",
+          "libstdcxx-ng >=10.3.0",
+          "libzlib >=1.2.11,<1.3.0a0",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "hd03093a_0",
+        "timestamp": 1651699720398,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2022-05-08 17:24:35.509000+00:00",
+      "md5": "9ae601923e65b14b404d7a335e04451d",
+      "sha256": "",
+      "size": 487377,
+      "full_name": "bioconda/chromap/0.2.3/linux-64/chromap-0.2.3-hd03093a_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/chromap-0.2.3-hd03093a_0.tar.bz2",
+      "type": "conda",
+      "version": "0.2.3",
+      "ndownloads": 417,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libcxx",
+            "specs": [
+              [
+                ">=",
+                "12.0.1"
+              ]
+            ]
+          },
+          {
+            "name": "libzlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "llvm-openmp",
+            "specs": [
+              [
+                ">=",
+                "12.0.1"
+              ]
+            ]
+          },
+          {
+            "name": "llvm-openmp",
+            "specs": [
+              [
+                ">=",
+                "14.0.3"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/chromap-0.2.3-ha276ee6_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL-3.0",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "libcxx >=12.0.1",
+          "libzlib >=1.2.11,<1.3.0a0",
+          "llvm-openmp >=12.0.1",
+          "llvm-openmp >=14.0.3",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "ha276ee6_0",
+        "timestamp": 1651700722769,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2022-05-08 17:24:43.738000+00:00",
+      "md5": "de544bb3a83ae2e51abd48ec3c6659ce",
+      "sha256": "",
+      "size": 441478,
+      "full_name": "bioconda/chromap/0.2.3/osx-64/chromap-0.2.3-ha276ee6_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/chromap-0.2.3-ha276ee6_0.tar.bz2",
+      "type": "conda",
+      "version": "0.2.3",
+      "ndownloads": 310,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "_openmp_mutex",
+            "specs": [
+              [
+                ">=",
+                "4.5"
+              ]
+            ]
+          },
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "12"
+              ]
+            ]
+          },
+          {
+            "name": "libstdcxx-ng",
+            "specs": [
+              [
+                ">=",
+                "12"
+              ]
+            ]
+          },
+          {
+            "name": "libzlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.12,<1.3.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.12,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/chromap-0.2.3-hd03093a_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "GPL-3.0",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "_openmp_mutex >=4.5",
+          "libgcc-ng >=12",
+          "libstdcxx-ng >=12",
+          "libzlib >=1.2.12,<1.3.0a0",
+          "zlib >=1.2.12,<1.3.0a0"
+        ],
+        "build": "hd03093a_1",
+        "timestamp": 1659369649293,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2022-08-01 16:02:18.938000+00:00",
+      "md5": "b8cd31c0a0a92d69371fb52b16b3e39c",
+      "sha256": "",
+      "size": 487908,
+      "full_name": "bioconda/chromap/0.2.3/linux-64/chromap-0.2.3-hd03093a_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/chromap-0.2.3-hd03093a_1.tar.bz2",
+      "type": "conda",
+      "version": "0.2.3",
+      "ndownloads": 491,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libcxx",
+            "specs": [
+              [
+                ">=",
+                "12.0.1"
+              ]
+            ]
+          },
+          {
+            "name": "libzlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.12,<1.3.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "llvm-openmp",
+            "specs": [
+              [
+                ">=",
+                "12.0.1"
+              ]
+            ]
+          },
+          {
+            "name": "llvm-openmp",
+            "specs": [
+              [
+                ">=",
+                "14.0.4"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.12,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/chromap-0.2.3-ha276ee6_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "GPL-3.0",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "libcxx >=12.0.1",
+          "libzlib >=1.2.12,<1.3.0a0",
+          "llvm-openmp >=12.0.1",
+          "llvm-openmp >=14.0.4",
+          "zlib >=1.2.12,<1.3.0a0"
+        ],
+        "build": "ha276ee6_1",
+        "timestamp": 1662345811512,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2022-09-05 02:44:03.777000+00:00",
+      "md5": "b2b9e3dc2bf2a9617138fae9dd566afc",
+      "sha256": "",
+      "size": 426080,
+      "full_name": "bioconda/chromap/0.2.3/osx-64/chromap-0.2.3-ha276ee6_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/chromap-0.2.3-ha276ee6_1.tar.bz2",
+      "type": "conda",
+      "version": "0.2.3",
+      "ndownloads": 2349,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "linux-64/chromap-0.2.4-hd03093a_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL-3.0",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "_openmp_mutex >=4.5",
+          "libgcc-ng >=12",
+          "libstdcxx-ng >=12",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "zlib >=1.2.13,<1.3.0a0"
+        ],
+        "build": "hd03093a_0",
+        "timestamp": 1672871239062,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2023-01-05 16:38:08.903000+00:00",
+      "md5": "a5d5ee57933aa00d061a65299436a771",
+      "sha256": "",
+      "size": 480783,
+      "full_name": "bioconda/chromap/0.2.4/linux-64/chromap-0.2.4-hd03093a_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/chromap-0.2.4-hd03093a_0.tar.bz2",
+      "type": "conda",
+      "version": "0.2.4",
+      "ndownloads": 618,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "osx-64/chromap-0.2.4-h08ad1d3_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL-3.0",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "libcxx >=14.0.6",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "llvm-openmp >=14.0.6",
+          "llvm-openmp >=15.0.6",
+          "zlib >=1.2.13,<1.3.0a0"
+        ],
+        "build": "h08ad1d3_0",
+        "timestamp": 1672872508020,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2023-01-05 16:38:17.064000+00:00",
+      "md5": "218aca6fa940ed1ea5074bf72da9517e",
+      "sha256": "",
+      "size": 425626,
+      "full_name": "bioconda/chromap/0.2.4/osx-64/chromap-0.2.4-h08ad1d3_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/chromap-0.2.4-h08ad1d3_0.tar.bz2",
+      "type": "conda",
+      "version": "0.2.4",
+      "ndownloads": 356,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "linux-64/chromap-0.2.4-hd03093a_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "GPL-3.0",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "_openmp_mutex >=4.5",
+          "libgcc-ng >=12",
+          "libstdcxx-ng >=12",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "zlib >=1.2.13,<1.3.0a0"
+        ],
+        "build": "hd03093a_1",
+        "timestamp": 1683813492065,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2023-05-11 13:59:52.585000+00:00",
+      "md5": "64f5f6def6813efb48b725f2ba759ffe",
+      "sha256": "",
+      "size": 480855,
+      "full_name": "bioconda/chromap/0.2.4/linux-64/chromap-0.2.4-hd03093a_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/chromap-0.2.4-hd03093a_1.tar.bz2",
+      "type": "conda",
+      "version": "0.2.4",
+      "ndownloads": 258,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "linux-64/chromap-0.2.4-hdcf5f25_2.tar.bz2",
+      "attrs": {
+        "build_number": 2,
+        "license": "GPL-3.0",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "_openmp_mutex >=4.5",
+          "libgcc-ng >=12",
+          "libstdcxx-ng >=12",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "zlib"
+        ],
+        "build": "hdcf5f25_2",
+        "timestamp": 1684192906735,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2023-05-15 23:23:20.573000+00:00",
+      "md5": "68077c381645758fd7ca4f764a38fe46",
+      "sha256": "",
+      "size": 485544,
+      "full_name": "bioconda/chromap/0.2.4/linux-64/chromap-0.2.4-hdcf5f25_2.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/chromap-0.2.4-hdcf5f25_2.tar.bz2",
+      "type": "conda",
+      "version": "0.2.4",
+      "ndownloads": 550,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "osx-64/chromap-0.2.4-hf7ba07b_2.tar.bz2",
+      "attrs": {
+        "build_number": 2,
+        "license": "GPL-3.0",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "libcxx >=15.0.7",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "llvm-openmp >=15.0.7",
+          "llvm-openmp >=16.0.3",
+          "zlib"
+        ],
+        "build": "hf7ba07b_2",
+        "timestamp": 1684221928099,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2023-05-16 07:25:57.725000+00:00",
+      "md5": "e6f26e9bc97e0e2754b71296a499527d",
+      "sha256": "",
+      "size": 449853,
+      "full_name": "bioconda/chromap/0.2.4/osx-64/chromap-0.2.4-hf7ba07b_2.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/chromap-0.2.4-hf7ba07b_2.tar.bz2",
+      "type": "conda",
+      "version": "0.2.4",
+      "ndownloads": 1865,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "linux-64/chromap-0.2.5-hd03093a_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL-3.0",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "_openmp_mutex >=4.5",
+          "libgcc-ng >=12",
+          "libstdcxx-ng >=12",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "zlib >=1.2.13,<1.3.0a0"
+        ],
+        "build": "hd03093a_0",
+        "timestamp": 1684913051790,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2023-05-24 07:25:46.276000+00:00",
+      "md5": "5acd0071b91b5fcef31e424920207083",
+      "sha256": "",
+      "size": 483914,
+      "full_name": "bioconda/chromap/0.2.5/linux-64/chromap-0.2.5-hd03093a_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/chromap-0.2.5-hd03093a_0.tar.bz2",
+      "type": "conda",
+      "version": "0.2.5",
+      "ndownloads": 308,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "osx-64/chromap-0.2.5-h08ad1d3_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL-3.0",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "libcxx >=14.0.6",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "llvm-openmp >=14.0.6",
+          "llvm-openmp >=16.0.4",
+          "zlib >=1.2.13,<1.3.0a0"
+        ],
+        "build": "h08ad1d3_0",
+        "timestamp": 1684913519143,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2023-05-24 07:32:26.797000+00:00",
+      "md5": "167972be2582ba5143c66edbc579d953",
+      "sha256": "",
+      "size": 459672,
+      "full_name": "bioconda/chromap/0.2.5/osx-64/chromap-0.2.5-h08ad1d3_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/chromap-0.2.5-h08ad1d3_0.tar.bz2",
+      "type": "conda",
+      "version": "0.2.5",
+      "ndownloads": 144,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "linux-64/chromap-0.2.5-hdcf5f25_2.tar.bz2",
+      "attrs": {
+        "build_number": 2,
+        "license": "GPL-3.0",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "_openmp_mutex >=4.5",
+          "libgcc-ng >=12",
+          "libstdcxx-ng >=12",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "zlib"
+        ],
+        "build": "hdcf5f25_2",
+        "timestamp": 1686045353698,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2023-06-06 09:57:36.266000+00:00",
+      "md5": "ab11a233f66e02289651d98848a6db09",
+      "sha256": "",
+      "size": 488685,
+      "full_name": "bioconda/chromap/0.2.5/linux-64/chromap-0.2.5-hdcf5f25_2.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/chromap-0.2.5-hdcf5f25_2.tar.bz2",
+      "type": "conda",
+      "version": "0.2.5",
+      "ndownloads": 776,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "osx-64/chromap-0.2.5-hf7ba07b_2.tar.bz2",
+      "attrs": {
+        "build_number": 2,
+        "license": "GPL-3.0",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "libcxx >=15.0.7",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "llvm-openmp >=15.0.7",
+          "llvm-openmp >=16.0.5",
+          "zlib"
+        ],
+        "build": "hf7ba07b_2",
+        "timestamp": 1686046085102,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2023-06-06 10:08:35.271000+00:00",
+      "md5": "1393df15edd370fbf79eb4164b0e412d",
+      "sha256": "",
+      "size": 456007,
+      "full_name": "bioconda/chromap/0.2.5/osx-64/chromap-0.2.5-hf7ba07b_2.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/chromap-0.2.5-hf7ba07b_2.tar.bz2",
+      "type": "conda",
+      "version": "0.2.5",
+      "ndownloads": 1836,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/chromap-0.2.6-hdcf5f25_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": false,
+        "arch": "x86_64",
+        "build": "hdcf5f25_0",
+        "build_number": 0,
+        "depends": [
+          "_openmp_mutex >=4.5",
+          "libgcc-ng >=12",
+          "libstdcxx-ng >=12",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "platform": "linux",
+        "subdir": "linux-64",
+        "timestamp": 1707271617242
+      },
+      "upload_time": "2024-02-07 02:42:16.589000+00:00",
+      "md5": "a3ac95f0dd6dd82d6ddee1c5fffff170",
+      "sha256": "",
+      "size": 504683,
+      "full_name": "bioconda/chromap/0.2.6/linux-64/chromap-0.2.6-hdcf5f25_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/chromap-0.2.6-hdcf5f25_0.tar.bz2",
+      "type": "conda",
+      "version": "0.2.6",
+      "ndownloads": 632,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-64/chromap-0.2.6-hf7ba07b_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-darwin",
+        "has_prefix": false,
+        "arch": "x86_64",
+        "build": "hf7ba07b_0",
+        "build_number": 0,
+        "depends": [
+          "libcxx >=14",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "llvm-openmp >=15.0.7",
+          "llvm-openmp >=17.0.6",
+          "zlib"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "platform": "osx",
+        "subdir": "osx-64",
+        "timestamp": 1707273393871
+      },
+      "upload_time": "2024-02-07 02:43:55.213000+00:00",
+      "md5": "12081d6deb68f29b40e821be22425959",
+      "sha256": "",
+      "size": 457340,
+      "full_name": "bioconda/chromap/0.2.6/osx-64/chromap-0.2.6-hf7ba07b_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/chromap-0.2.6-hf7ba07b_0.tar.bz2",
+      "type": "conda",
+      "version": "0.2.6",
+      "ndownloads": 1337,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-aarch64/chromap-0.2.6-h7f4e536_1.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "aarch64",
+        "target-triplet": "aarch64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-aarch64",
+        "arch": "aarch64",
+        "build": "h7f4e536_1",
+        "build_number": 1,
+        "depends": [
+          "_openmp_mutex >=4.5",
+          "libgcc-ng >=12",
+          "libstdcxx-ng >=12",
+          "libzlib >=1.2.13,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "platform": "linux",
+        "timestamp": 1722933203390
+      },
+      "upload_time": "2024-08-07 15:27:52.452000+00:00",
+      "md5": "0f9f09d2cac5d8b812cdab459d638c0d",
+      "sha256": "72ee3dae9e24c72fef7455e2675f56bbaa0170e3b93ed94af1bac545ab4ede16",
+      "size": 530765,
+      "full_name": "bioconda/chromap/0.2.6/linux-aarch64/chromap-0.2.6-h7f4e536_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-aarch64/chromap-0.2.6-h7f4e536_1.tar.bz2",
+      "type": "conda",
+      "version": "0.2.6",
+      "ndownloads": 130,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-arm64/chromap-0.2.6-h7709014_1.tar.bz2",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "arm64",
+        "target-triplet": "arm64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-arm64",
+        "arch": "arm64",
+        "build": "h7709014_1",
+        "build_number": 1,
+        "depends": [
+          "libcxx >=16",
+          "libzlib >=1.2.13,<2.0a0",
+          "llvm-openmp >=16.0.6",
+          "llvm-openmp >=18.1.8",
+          "zlib"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "platform": "osx",
+        "timestamp": 1722933182588
+      },
+      "upload_time": "2024-08-07 15:28:51.626000+00:00",
+      "md5": "d7d1e5743045a13c342813afcba8da11",
+      "sha256": "fca7182fcf94441a2e150405d1087dcb18f3d272f177a48ec96775dcfedf35eb",
+      "size": 489728,
+      "full_name": "bioconda/chromap/0.2.6/osx-arm64/chromap-0.2.6-h7709014_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-arm64/chromap-0.2.6-h7709014_1.tar.bz2",
+      "type": "conda",
+      "version": "0.2.6",
+      "ndownloads": 89,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/chromap-0.2.6-hdcf5f25_1.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "hdcf5f25_1",
+        "build_number": 1,
+        "depends": [
+          "_openmp_mutex >=4.5",
+          "libgcc-ng >=12",
+          "libstdcxx-ng >=12",
+          "libzlib >=1.2.13,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "platform": "linux",
+        "timestamp": 1722933837576
+      },
+      "upload_time": "2024-08-07 15:28:52.365000+00:00",
+      "md5": "df30af4fa398663f010a9e3b01f4e295",
+      "sha256": "a61278f870f75225933205bca3a86d26c78b068702ecb9fea3a435215b8bbeb3",
+      "size": 559619,
+      "full_name": "bioconda/chromap/0.2.6/linux-64/chromap-0.2.6-hdcf5f25_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/chromap-0.2.6-hdcf5f25_1.tar.bz2",
+      "type": "conda",
+      "version": "0.2.6",
+      "ndownloads": 1489,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-64/chromap-0.2.6-h63051a7_1.tar.bz2",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "build": "h63051a7_1",
+        "build_number": 1,
+        "depends": [
+          "libcxx >=16",
+          "libzlib >=1.2.13,<2.0a0",
+          "llvm-openmp >=16.0.6",
+          "llvm-openmp >=18.1.8",
+          "zlib"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "platform": "osx",
+        "timestamp": 1722934738077
+      },
+      "upload_time": "2024-08-07 15:29:57.930000+00:00",
+      "md5": "8c501581dbc1502935239e7855236b38",
+      "sha256": "adf3893fa18a6efcb84d77c80731f826bca54b0a55445ae32fcd5cff47f1cbf7",
+      "size": 504265,
+      "full_name": "bioconda/chromap/0.2.6/osx-64/chromap-0.2.6-h63051a7_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/chromap-0.2.6-h63051a7_1.tar.bz2",
+      "type": "conda",
+      "version": "0.2.6",
+      "ndownloads": 109,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-aarch64/chromap-0.2.7-h7f4e536_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "aarch64",
+        "target-triplet": "aarch64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-aarch64",
+        "arch": "aarch64",
+        "build": "h7f4e536_0",
+        "build_number": 0,
+        "depends": [
+          "_openmp_mutex >=4.5",
+          "libgcc >=12",
+          "libstdcxx >=12",
+          "libzlib >=1.2.13,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "platform": "linux",
+        "timestamp": 1732317049787
+      },
+      "upload_time": "2024-11-22 23:35:57.310000+00:00",
+      "md5": "9b36a4e1936dd07ccea637e7a1fcd34a",
+      "sha256": "c2072ddd1f3ff312c58e3f925157049abe878ce5138391c179b8a6ecfb82cc91",
+      "size": 533079,
+      "full_name": "bioconda/chromap/0.2.7/linux-aarch64/chromap-0.2.7-h7f4e536_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-aarch64/chromap-0.2.7-h7f4e536_0.tar.bz2",
+      "type": "conda",
+      "version": "0.2.7",
+      "ndownloads": 111,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/chromap-0.2.7-hdcf5f25_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "hdcf5f25_0",
+        "build_number": 0,
+        "depends": [
+          "_openmp_mutex >=4.5",
+          "libgcc >=12",
+          "libstdcxx >=12",
+          "libzlib >=1.2.13,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "platform": "linux",
+        "timestamp": 1732317308744
+      },
+      "upload_time": "2024-11-22 23:36:40.119000+00:00",
+      "md5": "7faa00646bd24866b7612a8a52cb4b19",
+      "sha256": "cfb60effcd9540a27ae3ec7bab58f190ca514eaeb900ee57f89d83113538d0fb",
+      "size": 563420,
+      "full_name": "bioconda/chromap/0.2.7/linux-64/chromap-0.2.7-hdcf5f25_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/chromap-0.2.7-hdcf5f25_0.tar.bz2",
+      "type": "conda",
+      "version": "0.2.7",
+      "ndownloads": 1131,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-64/chromap-0.2.7-h63051a7_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "build": "h63051a7_0",
+        "build_number": 0,
+        "depends": [
+          "libcxx >=16",
+          "libzlib >=1.2.13,<2.0a0",
+          "llvm-openmp >=16.0.6",
+          "llvm-openmp >=19.1.4",
+          "zlib"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "platform": "osx",
+        "timestamp": 1732318219719
+      },
+      "upload_time": "2024-11-22 23:39:46.936000+00:00",
+      "md5": "b113111b3e6904ea22dec933b2d9015a",
+      "sha256": "8751e53351527a51c526cad197406d596450a68711721ffbdc9ec7e0d0900b32",
+      "size": 496953,
+      "full_name": "bioconda/chromap/0.2.7/osx-64/chromap-0.2.7-h63051a7_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/chromap-0.2.7-h63051a7_0.tar.bz2",
+      "type": "conda",
+      "version": "0.2.7",
+      "ndownloads": 147,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-arm64/chromap-0.2.7-h7709014_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "arm64",
+        "target-triplet": "arm64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-arm64",
+        "arch": "arm64",
+        "build": "h7709014_0",
+        "build_number": 0,
+        "depends": [
+          "libcxx >=16",
+          "libzlib >=1.2.13,<2.0a0",
+          "llvm-openmp >=16.0.6",
+          "llvm-openmp >=19.1.4",
+          "zlib"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "platform": "osx",
+        "timestamp": 1732316987441
+      },
+      "upload_time": "2024-11-22 23:43:24.220000+00:00",
+      "md5": "28ca51317a280ced9915365afbe7ef97",
+      "sha256": "3bef61b2e4bb206e66e23de07adacd60f87ad45036e897603a8d548af767043f",
+      "size": 479761,
+      "full_name": "bioconda/chromap/0.2.7/osx-arm64/chromap-0.2.7-h7709014_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-arm64/chromap-0.2.7-h7709014_0.tar.bz2",
+      "type": "conda",
+      "version": "0.2.7",
+      "ndownloads": 79,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-64/chromap-0.2.7-he136a0b_1.tar.bz2",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "build": "he136a0b_1",
+        "build_number": 1,
+        "depends": [
+          "libcxx >=18",
+          "libzlib >=1.3.1,<2.0a0",
+          "llvm-openmp >=18.1.8",
+          "llvm-openmp >=19.1.5",
+          "zlib"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "platform": "osx",
+        "timestamp": 1733954342875
+      },
+      "upload_time": "2024-12-11 21:59:49.892000+00:00",
+      "md5": "842b7a220eea983846186144032c1a1f",
+      "sha256": "60d78d4a39ee064b3aedfd3d05d4711e9b98d9922358b05e8e51f5d0c8fb5303",
+      "size": 507200,
+      "full_name": "bioconda/chromap/0.2.7/osx-64/chromap-0.2.7-he136a0b_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/chromap-0.2.7-he136a0b_1.tar.bz2",
+      "type": "conda",
+      "version": "0.2.7",
+      "ndownloads": 754,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-arm64/chromap-0.2.7-h158e17b_1.tar.bz2",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "arm64",
+        "target-triplet": "arm64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-arm64",
+        "arch": "arm64",
+        "build": "h158e17b_1",
+        "build_number": 1,
+        "depends": [
+          "libcxx >=18",
+          "libzlib >=1.3.1,<2.0a0",
+          "llvm-openmp >=18.1.8",
+          "llvm-openmp >=19.1.5",
+          "zlib"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "platform": "osx",
+        "timestamp": 1733964222704
+      },
+      "upload_time": "2024-12-12 00:44:04.798000+00:00",
+      "md5": "16bdb20eca3f7c932b74be89caf077d3",
+      "sha256": "3cb919b54a9e21a1e56b6c2bda31ee198a04791f65a90ab46a6ef1cf902761bc",
+      "size": 496220,
+      "full_name": "bioconda/chromap/0.2.7/osx-arm64/chromap-0.2.7-h158e17b_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-arm64/chromap-0.2.7-h158e17b_1.tar.bz2",
+      "type": "conda",
+      "version": "0.2.7",
+      "ndownloads": 87,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/chromap-0.2.7-h077b44d_1.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "h077b44d_1",
+        "build_number": 1,
+        "depends": [
+          "_openmp_mutex >=4.5",
+          "libgcc >=13",
+          "libstdcxx >=13",
+          "libzlib >=1.3.1,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "platform": "linux",
+        "timestamp": 1734060403790
+      },
+      "upload_time": "2024-12-13 03:27:29.562000+00:00",
+      "md5": "b12ea04f656a2de2bcb45391902cba56",
+      "sha256": "f58a3df576bc11ce46002f9e4819295e1f1471e41238ea709799dee8905418b6",
+      "size": 568758,
+      "full_name": "bioconda/chromap/0.2.7/linux-64/chromap-0.2.7-h077b44d_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/chromap-0.2.7-h077b44d_1.tar.bz2",
+      "type": "conda",
+      "version": "0.2.7",
+      "ndownloads": 937,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-aarch64/chromap-0.2.7-h1e84f2d_1.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "aarch64",
+        "target-triplet": "aarch64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-aarch64",
+        "arch": "aarch64",
+        "build": "h1e84f2d_1",
+        "build_number": 1,
+        "depends": [
+          "_openmp_mutex >=4.5",
+          "libgcc >=13",
+          "libstdcxx >=13",
+          "libzlib >=1.3.1,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "platform": "linux",
+        "timestamp": 1734060826288
+      },
+      "upload_time": "2024-12-13 03:34:26.768000+00:00",
+      "md5": "a346d4a3a9989068ec14b87dadec0c4c",
+      "sha256": "15a0c4fefebd186f75a390f5faff570f1df9f6801f0c334b547bb72f9acab010",
+      "size": 538695,
+      "full_name": "bioconda/chromap/0.2.7/linux-aarch64/chromap-0.2.7-h1e84f2d_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-aarch64/chromap-0.2.7-h1e84f2d_1.tar.bz2",
+      "type": "conda",
+      "version": "0.2.7",
+      "ndownloads": 119,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-aarch64/chromap-0.3.0-h1e84f2d_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "aarch64",
+        "target-triplet": "aarch64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-aarch64",
+        "arch": "aarch64",
+        "build": "h1e84f2d_0",
+        "build_number": 0,
+        "depends": [
+          "_openmp_mutex >=4.5",
+          "libgcc >=13",
+          "libstdcxx >=13",
+          "libzlib >=1.3.1,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "platform": "linux",
+        "timestamp": 1746670600556
+      },
+      "upload_time": "2025-05-08 02:47:33.243000+00:00",
+      "md5": "e767d47e5e8314b89d5c6ea61ed752a5",
+      "sha256": "ce2079e2ff6ffa2348661300047b5355454a75a5e420c6d3d9f542399a48fcc7",
+      "size": 555366,
+      "full_name": "bioconda/chromap/0.3.0/linux-aarch64/chromap-0.3.0-h1e84f2d_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-aarch64/chromap-0.3.0-h1e84f2d_0.tar.bz2",
+      "type": "conda",
+      "version": "0.3.0",
+      "ndownloads": 102,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/chromap-0.3.0-h077b44d_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "h077b44d_0",
+        "build_number": 0,
+        "depends": [
+          "_openmp_mutex >=4.5",
+          "libgcc >=13",
+          "libstdcxx >=13",
+          "libzlib >=1.3.1,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "platform": "linux",
+        "timestamp": 1746670652664
+      },
+      "upload_time": "2025-05-08 02:47:47.288000+00:00",
+      "md5": "95be932087369eac9b28c31a81f2b1ef",
+      "sha256": "e96af7c1826e98bb6b6e18b2fb1dd9d5936bcfc3d98bf51026b26b63c6969e77",
+      "size": 586816,
+      "full_name": "bioconda/chromap/0.3.0/linux-64/chromap-0.3.0-h077b44d_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/chromap-0.3.0-h077b44d_0.tar.bz2",
+      "type": "conda",
+      "version": "0.3.0",
+      "ndownloads": 254,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-64/chromap-0.3.0-he136a0b_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "build": "he136a0b_0",
+        "build_number": 0,
+        "depends": [
+          "libcxx >=18",
+          "libzlib >=1.3.1,<2.0a0",
+          "llvm-openmp >=18.1.8",
+          "llvm-openmp >=20.1.4",
+          "zlib"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "platform": "osx",
+        "timestamp": 1746671358531
+      },
+      "upload_time": "2025-05-08 02:49:25.544000+00:00",
+      "md5": "8b48c9f3446e4842cdef6cbf17aad164",
+      "sha256": "123557600e06db14e6b8e87589aacf786e80b9eae6a650615a1ef6eb5ffc96fb",
+      "size": 527465,
+      "full_name": "bioconda/chromap/0.3.0/osx-64/chromap-0.3.0-he136a0b_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/chromap-0.3.0-he136a0b_0.tar.bz2",
+      "type": "conda",
+      "version": "0.3.0",
+      "ndownloads": 528,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-arm64/chromap-0.3.0-h158e17b_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "arm64",
+        "target-triplet": "arm64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-arm64",
+        "arch": "arm64",
+        "build": "h158e17b_0",
+        "build_number": 0,
+        "depends": [
+          "libcxx >=18",
+          "libzlib >=1.3.1,<2.0a0",
+          "llvm-openmp >=18.1.8",
+          "llvm-openmp >=20.1.4",
+          "zlib"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "platform": "osx",
+        "timestamp": 1746670702934
+      },
+      "upload_time": "2025-05-08 03:05:00.388000+00:00",
+      "md5": "f7dcb379eedf251b8c319462f1b8c8cb",
+      "sha256": "e1c8a393f22ddca25519090851de3eb05c641f88408063e8cd8b14c9d54606ba",
+      "size": 515548,
+      "full_name": "bioconda/chromap/0.3.0/osx-arm64/chromap-0.3.0-h158e17b_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-arm64/chromap-0.3.0-h158e17b_0.tar.bz2",
+      "type": "conda",
+      "version": "0.3.0",
+      "ndownloads": 69,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-aarch64/chromap-0.3.1-h1e84f2d_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "aarch64",
+        "target-triplet": "aarch64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-aarch64",
+        "arch": "aarch64",
+        "build": "h1e84f2d_0",
+        "build_number": 0,
+        "depends": [
+          "_openmp_mutex >=4.5",
+          "libgcc >=13",
+          "libstdcxx >=13",
+          "libzlib >=1.3.1,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "platform": "linux",
+        "timestamp": 1750190824279
+      },
+      "upload_time": "2025-06-17 20:26:47.293000+00:00",
+      "md5": "65ca379a9a76c7e3162b532ab0e0495a",
+      "sha256": "9f0c2a9d81e961b80eb61e441e34e00faafeb58615cc6c26588a84827fc3f665",
+      "size": 561492,
+      "full_name": "bioconda/chromap/0.3.1/linux-aarch64/chromap-0.3.1-h1e84f2d_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-aarch64/chromap-0.3.1-h1e84f2d_0.tar.bz2",
+      "type": "conda",
+      "version": "0.3.1",
+      "ndownloads": 112,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/chromap-0.3.1-h077b44d_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "h077b44d_0",
+        "build_number": 0,
+        "depends": [
+          "_openmp_mutex >=4.5",
+          "libgcc >=13",
+          "libstdcxx >=13",
+          "libzlib >=1.3.1,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "platform": "linux",
+        "timestamp": 1750190944041
+      },
+      "upload_time": "2025-06-17 20:27:02.125000+00:00",
+      "md5": "8599927606d4a22769c9bdf0de124834",
+      "sha256": "7273589e444953abb223f909d577edf306e95cc6c440054b6d9b6525b3257aec",
+      "size": 591551,
+      "full_name": "bioconda/chromap/0.3.1/linux-64/chromap-0.3.1-h077b44d_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/chromap-0.3.1-h077b44d_0.tar.bz2",
+      "type": "conda",
+      "version": "0.3.1",
+      "ndownloads": 340,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-64/chromap-0.3.1-he136a0b_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "build": "he136a0b_0",
+        "build_number": 0,
+        "depends": [
+          "libcxx >=18",
+          "libzlib >=1.3.1,<2.0a0",
+          "llvm-openmp >=18.1.8",
+          "llvm-openmp >=20.1.7",
+          "zlib"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "platform": "osx",
+        "timestamp": 1750191697820
+      },
+      "upload_time": "2025-06-17 20:28:54.524000+00:00",
+      "md5": "5d36a8402a8a4418355c208c584552ec",
+      "sha256": "5216309dd2782706fa87b880061a7f26707c0ce4a5a999c973f1da522dbfdd61",
+      "size": 531216,
+      "full_name": "bioconda/chromap/0.3.1/osx-64/chromap-0.3.1-he136a0b_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/chromap-0.3.1-he136a0b_0.tar.bz2",
+      "type": "conda",
+      "version": "0.3.1",
+      "ndownloads": 519,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-arm64/chromap-0.3.1-h158e17b_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "arm64",
+        "target-triplet": "arm64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-arm64",
+        "arch": "arm64",
+        "build": "h158e17b_0",
+        "build_number": 0,
+        "depends": [
+          "libcxx >=18",
+          "libzlib >=1.3.1,<2.0a0",
+          "llvm-openmp >=18.1.8",
+          "llvm-openmp >=20.1.7",
+          "zlib"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "platform": "osx",
+        "timestamp": 1750191505384
+      },
+      "upload_time": "2025-06-17 20:57:09.028000+00:00",
+      "md5": "44f4ea7353e0e07616d2142d4cf834d0",
+      "sha256": "e39f853850d410ee47f4daebd2d9870da201a61f0dba4aa3b75b33be2e118da5",
+      "size": 519292,
+      "full_name": "bioconda/chromap/0.3.1/osx-arm64/chromap-0.3.1-h158e17b_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-arm64/chromap-0.3.1-h158e17b_0.tar.bz2",
+      "type": "conda",
+      "version": "0.3.1",
+      "ndownloads": 75,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-aarch64/chromap-0.3.2-h1e84f2d_0.conda",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "aarch64",
+        "target-triplet": "aarch64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-aarch64",
+        "arch": "aarch64",
+        "build": "h1e84f2d_0",
+        "build_number": 0,
+        "depends": [
+          "_openmp_mutex >=4.5",
+          "libgcc >=13",
+          "libstdcxx >=13",
+          "libzlib >=1.3.1,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "platform": "linux",
+        "timestamp": 1756527151313
+      },
+      "upload_time": "2025-08-30 16:02:08.321000+00:00",
+      "md5": "f7a74858e8496849631a6e789e2ac6bd",
+      "sha256": "f88cfa6aacbe967485ab716c3a6291df18d9280e36adb5e4299e95d44669738a",
+      "size": 477286,
+      "full_name": "bioconda/chromap/0.3.2/linux-aarch64/chromap-0.3.2-h1e84f2d_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/linux-aarch64/chromap-0.3.2-h1e84f2d_0.conda",
+      "type": "conda",
+      "version": "0.3.2",
+      "ndownloads": 285,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/chromap-0.3.2-h077b44d_0.conda",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "h077b44d_0",
+        "build_number": 0,
+        "depends": [
+          "_openmp_mutex >=4.5",
+          "libgcc >=13",
+          "libstdcxx >=13",
+          "libzlib >=1.3.1,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "platform": "linux",
+        "timestamp": 1756527324720
+      },
+      "upload_time": "2025-08-30 16:02:12.875000+00:00",
+      "md5": "d7034fc6b068d18ed48163db8967a4e0",
+      "sha256": "1fd5ddb2784ac0ab7c74b37c0192fdf76ba5661e9590eed295b44ac710e285ef",
+      "size": 511147,
+      "full_name": "bioconda/chromap/0.3.2/linux-64/chromap-0.3.2-h077b44d_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/chromap-0.3.2-h077b44d_0.conda",
+      "type": "conda",
+      "version": "0.3.2",
+      "ndownloads": 49563,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-64/chromap-0.3.2-he136a0b_0.conda",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "build": "he136a0b_0",
+        "build_number": 0,
+        "depends": [
+          "libcxx >=18",
+          "libzlib >=1.3.1,<2.0a0",
+          "llvm-openmp >=18.1.8",
+          "llvm-openmp >=20.1.8",
+          "zlib"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "platform": "osx",
+        "timestamp": 1756528067792
+      },
+      "upload_time": "2025-08-30 16:05:59.338000+00:00",
+      "md5": "1ea6d35bde8443dfeb36fcb13fe3f091",
+      "sha256": "0f3d6c98f3b40b8c8a50a543775733d97c53cb1d4d6ad244a98fb100c81c2fcc",
+      "size": 456122,
+      "full_name": "bioconda/chromap/0.3.2/osx-64/chromap-0.3.2-he136a0b_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/chromap-0.3.2-he136a0b_0.conda",
+      "type": "conda",
+      "version": "0.3.2",
+      "ndownloads": 164,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-arm64/chromap-0.3.2-h158e17b_0.conda",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "arm64",
+        "target-triplet": "arm64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-arm64",
+        "arch": "arm64",
+        "build": "h158e17b_0",
+        "build_number": 0,
+        "depends": [
+          "libcxx >=18",
+          "libzlib >=1.3.1,<2.0a0",
+          "llvm-openmp >=18.1.8",
+          "llvm-openmp >=20.1.8",
+          "zlib"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "platform": "osx",
+        "timestamp": 1756600139179
+      },
+      "upload_time": "2025-08-31 00:29:16.589000+00:00",
+      "md5": "21ad5f8542d2133fc61c46e60221d79e",
+      "sha256": "2f29aa8474394e83d30dafe975dbebb802625d94f0f73c1a640501df79be6a6a",
+      "size": 423412,
+      "full_name": "bioconda/chromap/0.3.2/osx-arm64/chromap-0.3.2-h158e17b_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/osx-arm64/chromap-0.3.2-h158e17b_0.conda",
+      "type": "conda",
+      "version": "0.3.2",
+      "ndownloads": 278,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1836 @@
+{
+  "name": "pigz",
+  "id": "5965eebcad9ab369b7a27070",
+  "package_types": [
+    "conda"
+  ],
+  "summary": "Parallel implementation of gzip",
+  "description": "pigz, which stands for parallel implementation of gzip, is a fully functional\nreplacement for gzip that exploits multiple processors and multiple cores\nto the hilt when compressing data.",
+  "home": "https://zlib.net/pigz/",
+  "public": true,
+  "access": "public",
+  "owner": {
+    "company": "",
+    "location": "",
+    "login": "conda-forge",
+    "name": "conda-forge",
+    "url": "",
+    "description": "A community-led collection of recipes, build infrastructure, and distributions for the conda package manager.",
+    "created_at": "2015-04-11 10:15:08.727000+00:00",
+    "user_type": "org"
+  },
+  "full_name": "conda-forge/pigz",
+  "url": "http://api.anaconda.org/packages/conda-forge/pigz",
+  "html_url": "http://anaconda.org/conda-forge/pigz",
+  "versions": [
+    "2.3.4",
+    "2.5",
+    "2.6",
+    "2.8"
+  ],
+  "latest_version": "2.8",
+  "platforms": {
+    "osx-arm64": "2.8",
+    "linux-aarch64": "2.8",
+    "win-64": "2.8",
+    "osx-64": "2.8",
+    "linux-ppc64le": "2.8",
+    "linux-64": "2.8",
+    "win-32": "2.3.4"
+  },
+  "conda_platforms": [
+    "linux-64",
+    "linux-aarch64",
+    "linux-ppc64le",
+    "osx-64",
+    "osx-arm64",
+    "win-32",
+    "win-64"
+  ],
+  "revision": 81,
+  "license": "Zlib",
+  "license_url": null,
+  "dev_url": null,
+  "doc_url": "https://zlib.net/pigz/pigz.pdf",
+  "source_git_url": null,
+  "source_git_tag": null,
+  "app_entry": {},
+  "app_type": {},
+  "app_summary": {},
+  "builds": [
+    "hfab5511_2",
+    "haaf19a9_0",
+    "h58db7d2_1",
+    "h6b53678_1",
+    "h194ca79_1",
+    "h421ea60_2",
+    "h0aa47d9_1",
+    "h380d223_2",
+    "h4b92bb4_1",
+    "h005e9e7_2",
+    "vc9_0",
+    "h091b4b1_0",
+    "hec57b15_2",
+    "h93a6450_1",
+    "hbbe82c9_1",
+    "h2797004_0",
+    "hd4bbf49_0",
+    "hd4bbf49_1",
+    "h92b6c6a_0",
+    "h2797004_1",
+    "hc4a20ef_1",
+    "h02b3545_1",
+    "hf507151_1",
+    "h194ca79_0",
+    "vc14_0",
+    "h5dbffcc_0",
+    "h4b92bb4_0",
+    "hadc24fc_1",
+    "h1abf092_2",
+    "hed695b0_1",
+    "h27826a3_0",
+    "0"
+  ],
+  "ndownloads": 2330013,
+  "releases": [
+    {
+      "version": "2.3.4",
+      "distributions": [],
+      "full_name": "conda-forge/pigz/2.3.4"
+    },
+    {
+      "version": "2.5",
+      "distributions": [],
+      "full_name": "conda-forge/pigz/2.5"
+    },
+    {
+      "version": "2.6",
+      "distributions": [],
+      "full_name": "conda-forge/pigz/2.6"
+    },
+    {
+      "version": "2.8",
+      "distributions": [],
+      "full_name": "conda-forge/pigz/2.8"
+    }
+  ],
+  "watchers": 1,
+  "upvoted": 0,
+  "created_at": "2021-01-25 04:23:55.506000+00:00",
+  "modified_at": "2025-12-01 03:41:02.242000+00:00",
+  "files": [
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "specs": [
+              [
+                "==",
+                "14"
+              ]
+            ],
+            "name": "vc"
+          },
+          {
+            "specs": [
+              [
+                "==",
+                "1.2."
+              ]
+            ],
+            "name": "zlib"
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "win-32/pigz-2.3.4-vc14_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "features": "vc14",
+        "license": "zlib",
+        "has_prefix": false,
+        "license_family": "other",
+        "machine": "x86",
+        "platform": "win",
+        "depends": [
+          "vc 14",
+          "zlib 1.2.*"
+        ],
+        "subdir": "win-32",
+        "arch": "x86",
+        "operatingsystem": "win32",
+        "target-triplet": "x86-any-win32",
+        "build": "vc14_0"
+      },
+      "upload_time": "2017-07-12 10:08:14.189000+00:00",
+      "md5": "556fcabcc3f5f585cde27e8bcf9b3598",
+      "sha256": "",
+      "size": 185300,
+      "full_name": "conda-forge/pigz/2.3.4/win-32/pigz-2.3.4-vc14_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/conda-forge/win-32/pigz-2.3.4-vc14_0.tar.bz2",
+      "type": "conda",
+      "version": "2.3.4",
+      "ndownloads": 5169,
+      "owner": "conda-forge",
+      "labels": [
+        "main",
+        "cf201901",
+        "cf202003"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "vc",
+            "specs": [
+              [
+                "==",
+                "9"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                "==",
+                "1.2."
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "win-32/pigz-2.3.4-vc9_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "features": "vc9",
+        "license": "zlib",
+        "has_prefix": false,
+        "license_family": "other",
+        "machine": "x86",
+        "platform": "win",
+        "depends": [
+          "vc 9",
+          "zlib 1.2.*"
+        ],
+        "subdir": "win-32",
+        "arch": "x86",
+        "operatingsystem": "win32",
+        "target-triplet": "x86-any-win32",
+        "build": "vc9_0"
+      },
+      "upload_time": "2017-07-12 10:04:20.401000+00:00",
+      "md5": "5ce6b193f95a5629d1e5e4fb5dbe6e7e",
+      "sha256": "",
+      "size": 185336,
+      "full_name": "conda-forge/pigz/2.3.4/win-32/pigz-2.3.4-vc9_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/conda-forge/win-32/pigz-2.3.4-vc9_0.tar.bz2",
+      "type": "conda",
+      "version": "2.3.4",
+      "ndownloads": 5095,
+      "owner": "conda-forge",
+      "labels": [
+        "main",
+        "cf201901",
+        "cf202003"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "vc",
+            "specs": [
+              [
+                "==",
+                "9"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                "==",
+                "1.2."
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "win-64/pigz-2.3.4-vc9_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "features": "vc9",
+        "license": "zlib",
+        "has_prefix": false,
+        "license_family": "other",
+        "machine": "x86_64",
+        "platform": "win",
+        "depends": [
+          "vc 9",
+          "zlib 1.2.*"
+        ],
+        "subdir": "win-64",
+        "arch": "x86_64",
+        "operatingsystem": "win32",
+        "target-triplet": "x86_64-any-win32",
+        "build": "vc9_0"
+      },
+      "upload_time": "2017-07-12 10:05:28.363000+00:00",
+      "md5": "130669b7d03be4a8781692d16a8ef61c",
+      "sha256": "",
+      "size": 213886,
+      "full_name": "conda-forge/pigz/2.3.4/win-64/pigz-2.3.4-vc9_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/conda-forge/win-64/pigz-2.3.4-vc9_0.tar.bz2",
+      "type": "conda",
+      "version": "2.3.4",
+      "ndownloads": 7033,
+      "owner": "conda-forge",
+      "labels": [
+        "main",
+        "cf201901",
+        "cf202003"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "vc",
+            "specs": [
+              [
+                "==",
+                "14"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                "==",
+                "1.2."
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "win-64/pigz-2.3.4-vc14_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "features": "vc14",
+        "license": "zlib",
+        "has_prefix": false,
+        "license_family": "other",
+        "machine": "x86_64",
+        "platform": "win",
+        "depends": [
+          "vc 14",
+          "zlib 1.2.*"
+        ],
+        "subdir": "win-64",
+        "arch": "x86_64",
+        "operatingsystem": "win32",
+        "target-triplet": "x86_64-any-win32",
+        "build": "vc14_0"
+      },
+      "upload_time": "2017-07-12 10:09:49.503000+00:00",
+      "md5": "4d7904e0d8fb715f9d65778a1d7885f0",
+      "sha256": "",
+      "size": 213875,
+      "full_name": "conda-forge/pigz/2.3.4/win-64/pigz-2.3.4-vc14_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/conda-forge/win-64/pigz-2.3.4-vc14_0.tar.bz2",
+      "type": "conda",
+      "version": "2.3.4",
+      "ndownloads": 7419,
+      "owner": "conda-forge",
+      "labels": [
+        "main",
+        "cf201901",
+        "cf202003"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                "==",
+                "1.2."
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/pigz-2.3.4-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "zlib",
+        "has_prefix": false,
+        "license_family": "other",
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "zlib 1.2.*"
+        ],
+        "build": "0",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2017-07-12 09:47:24.284000+00:00",
+      "md5": "8f567d03531f11a8e43f8160ea549888",
+      "sha256": "",
+      "size": 75288,
+      "full_name": "conda-forge/pigz/2.3.4/osx-64/pigz-2.3.4-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/conda-forge/osx-64/pigz-2.3.4-0.tar.bz2",
+      "type": "conda",
+      "version": "2.3.4",
+      "ndownloads": 21178,
+      "owner": "conda-forge",
+      "labels": [
+        "main",
+        "cf201901",
+        "cf202003"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                "==",
+                "1.2."
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/pigz-2.3.4-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "zlib",
+        "has_prefix": false,
+        "license_family": "other",
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "zlib 1.2.*"
+        ],
+        "build": "0",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2017-07-12 09:41:18.268000+00:00",
+      "md5": "962e800f18e7c88489801b03cfcfce82",
+      "sha256": "",
+      "size": 95751,
+      "full_name": "conda-forge/pigz/2.3.4/linux-64/pigz-2.3.4-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/conda-forge/linux-64/pigz-2.3.4-0.tar.bz2",
+      "type": "conda",
+      "version": "2.3.4",
+      "ndownloads": 88724,
+      "owner": "conda-forge",
+      "labels": [
+        "main",
+        "cf201901",
+        "cf202003"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "7.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/pigz-2.3.4-hed695b0_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "zlib",
+        "has_prefix": true,
+        "license_family": "other",
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=7.3.0",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "hed695b0_1",
+        "timestamp": 1583708055277,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2020-03-08 22:55:04.606000+00:00",
+      "md5": "d6669d95f499b7abe28322924eec1338",
+      "sha256": "",
+      "size": 77394,
+      "full_name": "conda-forge/pigz/2.3.4/linux-64/pigz-2.3.4-hed695b0_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/conda-forge/linux-64/pigz-2.3.4-hed695b0_1.tar.bz2",
+      "type": "conda",
+      "version": "2.3.4",
+      "ndownloads": 107673,
+      "owner": "conda-forge",
+      "labels": [
+        "main",
+        "cf202003"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/pigz-2.3.4-hbbe82c9_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "zlib",
+        "has_prefix": true,
+        "license_family": "other",
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "hbbe82c9_1",
+        "timestamp": 1583708209159,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2020-03-08 22:58:01.164000+00:00",
+      "md5": "b2b109f2f4729b62e57763bf4b29c524",
+      "sha256": "",
+      "size": 81324,
+      "full_name": "conda-forge/pigz/2.3.4/osx-64/pigz-2.3.4-hbbe82c9_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/conda-forge/osx-64/pigz-2.3.4-hbbe82c9_1.tar.bz2",
+      "type": "conda",
+      "version": "2.3.4",
+      "ndownloads": 6468,
+      "owner": "conda-forge",
+      "labels": [
+        "main",
+        "cf202003"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "m2w64-gcc-libs",
+            "specs": []
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "win-64/pigz-2.3.4-h6b53678_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "zlib",
+        "has_prefix": false,
+        "license_family": "other",
+        "machine": "x86_64",
+        "platform": "win",
+        "depends": [
+          "m2w64-gcc-libs",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h6b53678_1",
+        "timestamp": 1583708499613,
+        "arch": "x86_64",
+        "operatingsystem": "win32",
+        "target-triplet": "x86_64-any-win32",
+        "subdir": "win-64"
+      },
+      "upload_time": "2020-03-08 23:02:41.032000+00:00",
+      "md5": "9cb7e5e31c843b20819c41dbe79bcc9e",
+      "sha256": "",
+      "size": 213236,
+      "full_name": "conda-forge/pigz/2.3.4/win-64/pigz-2.3.4-h6b53678_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/conda-forge/win-64/pigz-2.3.4-h6b53678_1.tar.bz2",
+      "type": "conda",
+      "version": "2.3.4",
+      "ndownloads": 1272,
+      "owner": "conda-forge",
+      "labels": [
+        "main",
+        "cf202003"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "9.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/pigz-2.5-h27826a3_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "zlib",
+        "has_prefix": false,
+        "license_family": "other",
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=9.3.0",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h27826a3_0",
+        "timestamp": 1611548606544,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2021-01-25 04:23:56.955000+00:00",
+      "md5": "30a191cbbe095c9ae65b5b21d38f58b5",
+      "sha256": "",
+      "size": 89732,
+      "full_name": "conda-forge/pigz/2.5/linux-64/pigz-2.5-h27826a3_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/conda-forge/linux-64/pigz-2.5-h27826a3_0.tar.bz2",
+      "type": "conda",
+      "version": "2.5",
+      "ndownloads": 15005,
+      "owner": "conda-forge",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/pigz-2.5-haaf19a9_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "zlib",
+        "has_prefix": false,
+        "license_family": "other",
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "haaf19a9_0",
+        "timestamp": 1611548782846,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2021-01-25 04:27:07.160000+00:00",
+      "md5": "7cddf5d3da03682de061873791a9f33d",
+      "sha256": "",
+      "size": 89403,
+      "full_name": "conda-forge/pigz/2.5/osx-64/pigz-2.5-haaf19a9_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/conda-forge/osx-64/pigz-2.5-haaf19a9_0.tar.bz2",
+      "type": "conda",
+      "version": "2.5",
+      "ndownloads": 1325,
+      "owner": "conda-forge",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "m2w64-gcc-libs",
+            "specs": []
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "win-64/pigz-2.5-h4b92bb4_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "zlib",
+        "has_prefix": false,
+        "license_family": "other",
+        "machine": "x86_64",
+        "platform": "win",
+        "depends": [
+          "m2w64-gcc-libs",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h4b92bb4_0",
+        "timestamp": 1611549292252,
+        "arch": "x86_64",
+        "operatingsystem": "win32",
+        "target-triplet": "x86_64-any-win32",
+        "subdir": "win-64"
+      },
+      "upload_time": "2021-01-25 04:36:13.438000+00:00",
+      "md5": "c0249a0531e2a3016609a87142575bad",
+      "sha256": "",
+      "size": 221324,
+      "full_name": "conda-forge/pigz/2.5/win-64/pigz-2.5-h4b92bb4_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/conda-forge/win-64/pigz-2.5-h4b92bb4_0.tar.bz2",
+      "type": "conda",
+      "version": "2.5",
+      "ndownloads": 1024,
+      "owner": "conda-forge",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "9.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/pigz-2.6-h27826a3_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "zlib",
+        "has_prefix": false,
+        "license_family": "other",
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=9.3.0",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h27826a3_0",
+        "timestamp": 1616006194854,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2021-03-17 18:37:06.751000+00:00",
+      "md5": "677798489006b14291e8617223e34348",
+      "sha256": "",
+      "size": 89461,
+      "full_name": "conda-forge/pigz/2.6/linux-64/pigz-2.6-h27826a3_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/conda-forge/linux-64/pigz-2.6-h27826a3_0.tar.bz2",
+      "type": "conda",
+      "version": "2.6",
+      "ndownloads": 614085,
+      "owner": "conda-forge",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/pigz-2.6-h5dbffcc_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "zlib",
+        "has_prefix": false,
+        "license_family": "other",
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h5dbffcc_0",
+        "timestamp": 1616006426612,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2021-03-17 18:41:04.082000+00:00",
+      "md5": "19a9f8ce137c5c88a79073cd039ceeb2",
+      "sha256": "",
+      "size": 90466,
+      "full_name": "conda-forge/pigz/2.6/osx-64/pigz-2.6-h5dbffcc_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/conda-forge/osx-64/pigz-2.6-h5dbffcc_0.tar.bz2",
+      "type": "conda",
+      "version": "2.6",
+      "ndownloads": 179228,
+      "owner": "conda-forge",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "m2w64-gcc-libs",
+            "specs": []
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "win-64/pigz-2.6-h4b92bb4_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "zlib",
+        "has_prefix": false,
+        "license_family": "other",
+        "machine": "x86_64",
+        "platform": "win",
+        "depends": [
+          "m2w64-gcc-libs",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h4b92bb4_0",
+        "timestamp": 1616006688806,
+        "arch": "x86_64",
+        "operatingsystem": "win32",
+        "target-triplet": "x86_64-any-win32",
+        "subdir": "win-64"
+      },
+      "upload_time": "2021-03-17 18:46:00.342000+00:00",
+      "md5": "f4f50f7539463aa9af425277f4e06f5e",
+      "sha256": "",
+      "size": 216898,
+      "full_name": "conda-forge/pigz/2.6/win-64/pigz-2.6-h4b92bb4_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/conda-forge/win-64/pigz-2.6-h4b92bb4_0.tar.bz2",
+      "type": "conda",
+      "version": "2.6",
+      "ndownloads": 1711,
+      "owner": "conda-forge",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-aarch64/pigz-2.6-h194ca79_1.conda",
+      "attrs": {
+        "build_number": 1,
+        "license": "zlib",
+        "has_prefix": false,
+        "license_family": "other",
+        "machine": "aarch64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=12",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "zlib"
+        ],
+        "subdir": "linux-aarch64",
+        "timestamp": 1696616347005,
+        "arch": "aarch64",
+        "operatingsystem": "linux",
+        "target-triplet": "aarch64-any-linux",
+        "build": "h194ca79_1"
+      },
+      "upload_time": "2023-10-06 18:19:24.741000+00:00",
+      "md5": "ea58f681aafa654858efda52ae7b9939",
+      "sha256": "1e8cb8cfca6fe452bb513f521deb2a74909d6b7c6c9aa61966b4555ebbec3055",
+      "size": 72537,
+      "full_name": "conda-forge/pigz/2.6/linux-aarch64/pigz-2.6-h194ca79_1.conda",
+      "download_url": "//conda.anaconda.org/conda-forge/linux-aarch64/pigz-2.6-h194ca79_1.conda",
+      "type": "conda",
+      "version": "2.6",
+      "ndownloads": 345,
+      "owner": "conda-forge",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/pigz-2.6-h2797004_1.conda",
+      "attrs": {
+        "build_number": 1,
+        "license": "zlib",
+        "has_prefix": false,
+        "license_family": "other",
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=12",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "zlib"
+        ],
+        "subdir": "linux-64",
+        "timestamp": 1696616424785,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "build": "h2797004_1"
+      },
+      "upload_time": "2023-10-06 18:21:02.450000+00:00",
+      "md5": "5f19233669faf26889f27a2d2710e170",
+      "sha256": "074bfefe3552545257babaaca0d6e00a5f9732118d0824382c6eb5c7befe7c7e",
+      "size": 72393,
+      "full_name": "conda-forge/pigz/2.6/linux-64/pigz-2.6-h2797004_1.conda",
+      "download_url": "//conda.anaconda.org/conda-forge/linux-64/pigz-2.6-h2797004_1.conda",
+      "type": "conda",
+      "version": "2.6",
+      "ndownloads": 68556,
+      "owner": "conda-forge",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-64/pigz-2.6-h58db7d2_1.conda",
+      "attrs": {
+        "build_number": 1,
+        "license": "zlib",
+        "has_prefix": false,
+        "license_family": "other",
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "libzlib >=1.2.13,<1.3.0a0",
+          "zlib"
+        ],
+        "subdir": "osx-64",
+        "timestamp": 1696616661027,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "build": "h58db7d2_1"
+      },
+      "upload_time": "2023-10-06 18:24:56.592000+00:00",
+      "md5": "066a7c8cfe7cc5e5c93237a98fd6cb75",
+      "sha256": "3a46c9eef2040f917b78c7390fce3e7170e10352a00019d779fb1ec34478db22",
+      "size": 72678,
+      "full_name": "conda-forge/pigz/2.6/osx-64/pigz-2.6-h58db7d2_1.conda",
+      "download_url": "//conda.anaconda.org/conda-forge/osx-64/pigz-2.6-h58db7d2_1.conda",
+      "type": "conda",
+      "version": "2.6",
+      "ndownloads": 3191,
+      "owner": "conda-forge",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-ppc64le/pigz-2.6-hd4bbf49_1.conda",
+      "attrs": {
+        "build_number": 1,
+        "license": "zlib",
+        "has_prefix": false,
+        "license_family": "other",
+        "machine": "ppc64le",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=12",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "zlib"
+        ],
+        "subdir": "linux-ppc64le",
+        "timestamp": 1696617037949,
+        "arch": "ppc64le",
+        "operatingsystem": "linux",
+        "target-triplet": "ppc64le-any-linux",
+        "build": "hd4bbf49_1"
+      },
+      "upload_time": "2023-10-06 18:31:12.400000+00:00",
+      "md5": "32a8fa1ef5436296b0d895a7fae80262",
+      "sha256": "dd863cba3e92373a392920d2d4879fd00da176af5b299fb1dbe227f3afcf10fb",
+      "size": 77425,
+      "full_name": "conda-forge/pigz/2.6/linux-ppc64le/pigz-2.6-hd4bbf49_1.conda",
+      "download_url": "//conda.anaconda.org/conda-forge/linux-ppc64le/pigz-2.6-hd4bbf49_1.conda",
+      "type": "conda",
+      "version": "2.6",
+      "ndownloads": 193,
+      "owner": "conda-forge",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "win-64/pigz-2.6-h4b92bb4_1.conda",
+      "attrs": {
+        "build_number": 1,
+        "license": "zlib",
+        "has_prefix": false,
+        "license_family": "other",
+        "machine": "x86_64",
+        "platform": "win",
+        "depends": [
+          "libzlib >=1.2.13,<1.3.0a0",
+          "m2w64-gcc-libs",
+          "m2w64-gcc-libs-core",
+          "zlib"
+        ],
+        "subdir": "win-64",
+        "timestamp": 1696617472628,
+        "arch": "x86_64",
+        "operatingsystem": "win32",
+        "target-triplet": "x86_64-any-win32",
+        "build": "h4b92bb4_1"
+      },
+      "upload_time": "2023-10-06 18:38:27.045000+00:00",
+      "md5": "1a56b2273ac1f7222eca0bf9a480cf7e",
+      "sha256": "66de6814e3555a834344c8421485da50952862cd6092ed399f3445e5e2afee03",
+      "size": 160809,
+      "full_name": "conda-forge/pigz/2.6/win-64/pigz-2.6-h4b92bb4_1.conda",
+      "download_url": "//conda.anaconda.org/conda-forge/win-64/pigz-2.6-h4b92bb4_1.conda",
+      "type": "conda",
+      "version": "2.6",
+      "ndownloads": 545,
+      "owner": "conda-forge",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/pigz-2.8-h2797004_0.conda",
+      "attrs": {
+        "build_number": 0,
+        "license": "Zlib",
+        "has_prefix": false,
+        "license_family": "other",
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=12",
+          "libzlib >=1.2.13,<1.3.0a0"
+        ],
+        "subdir": "linux-64",
+        "timestamp": 1697057739619,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "build": "h2797004_0"
+      },
+      "upload_time": "2023-10-11 20:56:06.739000+00:00",
+      "md5": "1832561770273ca7cf52b989dd83e6c3",
+      "sha256": "a21c2cc838c5fb97757f639cd6db77cc1e1ed572ae3c49109cd1e1481f1f0c63",
+      "size": 72464,
+      "full_name": "conda-forge/pigz/2.8/linux-64/pigz-2.8-h2797004_0.conda",
+      "download_url": "//conda.anaconda.org/conda-forge/linux-64/pigz-2.8-h2797004_0.conda",
+      "type": "conda",
+      "version": "2.8",
+      "ndownloads": 471323,
+      "owner": "conda-forge",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-aarch64/pigz-2.8-h194ca79_0.conda",
+      "attrs": {
+        "build_number": 0,
+        "license": "Zlib",
+        "has_prefix": false,
+        "license_family": "other",
+        "machine": "aarch64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=12",
+          "libzlib >=1.2.13,<1.3.0a0"
+        ],
+        "subdir": "linux-aarch64",
+        "timestamp": 1697057827586,
+        "arch": "aarch64",
+        "operatingsystem": "linux",
+        "target-triplet": "aarch64-any-linux",
+        "build": "h194ca79_0"
+      },
+      "upload_time": "2023-10-11 20:57:30.401000+00:00",
+      "md5": "c2a3328fc49d338c0094e550d0aa51ae",
+      "sha256": "4d85939b1695bf202ab57a2055842e443b4ecaa94186c4c26d57b9c4aa540939",
+      "size": 73029,
+      "full_name": "conda-forge/pigz/2.8/linux-aarch64/pigz-2.8-h194ca79_0.conda",
+      "download_url": "//conda.anaconda.org/conda-forge/linux-aarch64/pigz-2.8-h194ca79_0.conda",
+      "type": "conda",
+      "version": "2.8",
+      "ndownloads": 1433,
+      "owner": "conda-forge",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-ppc64le/pigz-2.8-hd4bbf49_0.conda",
+      "attrs": {
+        "build_number": 0,
+        "license": "Zlib",
+        "has_prefix": false,
+        "license_family": "other",
+        "machine": "ppc64le",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=12",
+          "libzlib >=1.2.13,<1.3.0a0"
+        ],
+        "subdir": "linux-ppc64le",
+        "timestamp": 1697057864502,
+        "arch": "ppc64le",
+        "operatingsystem": "linux",
+        "target-triplet": "ppc64le-any-linux",
+        "build": "hd4bbf49_0"
+      },
+      "upload_time": "2023-10-11 20:58:08.831000+00:00",
+      "md5": "182c1f4795d75d91d4411c5ea075cc89",
+      "sha256": "5a84db292c897ab41f6d1e0d47f9c384c9e4ab1915091443a9090da7fd5f312e",
+      "size": 78040,
+      "full_name": "conda-forge/pigz/2.8/linux-ppc64le/pigz-2.8-hd4bbf49_0.conda",
+      "download_url": "//conda.anaconda.org/conda-forge/linux-ppc64le/pigz-2.8-hd4bbf49_0.conda",
+      "type": "conda",
+      "version": "2.8",
+      "ndownloads": 268,
+      "owner": "conda-forge",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-64/pigz-2.8-h92b6c6a_0.conda",
+      "attrs": {
+        "build_number": 0,
+        "license": "Zlib",
+        "has_prefix": false,
+        "license_family": "other",
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "libzlib >=1.2.13,<1.3.0a0"
+        ],
+        "subdir": "osx-64",
+        "timestamp": 1697057976484,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "build": "h92b6c6a_0"
+      },
+      "upload_time": "2023-10-11 21:00:13.643000+00:00",
+      "md5": "cd7e77b88e2f202548eb85f7ae336302",
+      "sha256": "66e9d6746e7c9ebe22c2353ea77d075beea2d96c8191c0e15ad7afe114708c8b",
+      "size": 70395,
+      "full_name": "conda-forge/pigz/2.8/osx-64/pigz-2.8-h92b6c6a_0.conda",
+      "download_url": "//conda.anaconda.org/conda-forge/osx-64/pigz-2.8-h92b6c6a_0.conda",
+      "type": "conda",
+      "version": "2.8",
+      "ndownloads": 27165,
+      "owner": "conda-forge",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-arm64/pigz-2.8-h091b4b1_0.conda",
+      "attrs": {
+        "build_number": 0,
+        "license": "Zlib",
+        "has_prefix": false,
+        "license_family": "other",
+        "machine": "arm64",
+        "platform": "osx",
+        "depends": [
+          "libzlib >=1.2.13,<1.3.0a0"
+        ],
+        "subdir": "osx-arm64",
+        "timestamp": 1697058124176,
+        "arch": "arm64",
+        "operatingsystem": "darwin",
+        "target-triplet": "arm64-any-darwin",
+        "build": "h091b4b1_0"
+      },
+      "upload_time": "2023-10-11 21:02:29.878000+00:00",
+      "md5": "4d95bd3f9731bf03935fac2ebebc6f9e",
+      "sha256": "a4fcd295fdc9e8030eea887dc625c03e0683ebd6a6dd24d23a34a93e3a4f2036",
+      "size": 65657,
+      "full_name": "conda-forge/pigz/2.8/osx-arm64/pigz-2.8-h091b4b1_0.conda",
+      "download_url": "//conda.anaconda.org/conda-forge/osx-arm64/pigz-2.8-h091b4b1_0.conda",
+      "type": "conda",
+      "version": "2.8",
+      "ndownloads": 3187,
+      "owner": "conda-forge",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "win-64/pigz-2.8-h4b92bb4_0.conda",
+      "attrs": {
+        "build_number": 0,
+        "license": "Zlib",
+        "has_prefix": false,
+        "license_family": "other",
+        "machine": "x86_64",
+        "platform": "win",
+        "depends": [
+          "libzlib >=1.2.13,<1.3.0a0",
+          "m2w64-gcc-libs",
+          "m2w64-gcc-libs-core"
+        ],
+        "subdir": "win-64",
+        "timestamp": 1697058426740,
+        "arch": "x86_64",
+        "operatingsystem": "win32",
+        "target-triplet": "x86_64-any-win32",
+        "build": "h4b92bb4_0"
+      },
+      "upload_time": "2023-10-11 21:07:37.165000+00:00",
+      "md5": "543d98be91b8894dc5184715199b09fb",
+      "sha256": "1edb74a61b1d48fb027e4d042db682be940b8ebd250adea90e25aa9ac1f1742d",
+      "size": 159733,
+      "full_name": "conda-forge/pigz/2.8/win-64/pigz-2.8-h4b92bb4_0.conda",
+      "download_url": "//conda.anaconda.org/conda-forge/win-64/pigz-2.8-h4b92bb4_0.conda",
+      "type": "conda",
+      "version": "2.8",
+      "ndownloads": 1096,
+      "owner": "conda-forge",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/pigz-2.8-hadc24fc_1.conda",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "hadc24fc_1",
+        "build_number": 1,
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "libgcc >=13",
+          "libzlib >=1.3.1,<2.0a0"
+        ],
+        "license": "Zlib",
+        "platform": "linux",
+        "timestamp": 1738906682885
+      },
+      "upload_time": "2025-02-07 05:38:23.212000+00:00",
+      "md5": "b7f0995c7c10a80015668a62f2b608e7",
+      "sha256": "79f863f3989a13bfc7901642caf8db5d9f6740a48804145aab51d2ce0ca3c6b9",
+      "size": 72378,
+      "full_name": "conda-forge/pigz/2.8/linux-64/pigz-2.8-hadc24fc_1.conda",
+      "download_url": "//conda.anaconda.org/conda-forge/linux-64/pigz-2.8-hadc24fc_1.conda",
+      "type": "conda",
+      "version": "2.8",
+      "ndownloads": 144880,
+      "owner": "conda-forge",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-ppc64le/pigz-2.8-hf507151_1.conda",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "ppc64le",
+        "target-triplet": "ppc64le-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-ppc64le",
+        "arch": "ppc64le",
+        "build": "hf507151_1",
+        "build_number": 1,
+        "depends": [
+          "libgcc >=13",
+          "libzlib >=1.3.1,<2.0a0"
+        ],
+        "license": "Zlib",
+        "platform": "linux",
+        "timestamp": 1738906712746
+      },
+      "upload_time": "2025-02-07 05:38:51.308000+00:00",
+      "md5": "f5c40e5fb1e9d6afa62122a53b93f2c3",
+      "sha256": "df6d23d312f9b3a5a1b5ec5a30879bd3235749960687b14353bc33981b9d969c",
+      "size": 77654,
+      "full_name": "conda-forge/pigz/2.8/linux-ppc64le/pigz-2.8-hf507151_1.conda",
+      "download_url": "//conda.anaconda.org/conda-forge/linux-ppc64le/pigz-2.8-hf507151_1.conda",
+      "type": "conda",
+      "version": "2.8",
+      "ndownloads": 460,
+      "owner": "conda-forge",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-64/pigz-2.8-h0aa47d9_1.conda",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "build": "h0aa47d9_1",
+        "build_number": 1,
+        "depends": [
+          "__osx >=10.13",
+          "libzlib >=1.3.1,<2.0a0"
+        ],
+        "license": "Zlib",
+        "platform": "osx",
+        "timestamp": 1738906736158
+      },
+      "upload_time": "2025-02-07 05:39:20.053000+00:00",
+      "md5": "c1df1cdb8f945e895376824c4e53d8df",
+      "sha256": "5eaf383c339ffb06bd6dee83a551062d171cd6d60da50de5af53f85ab117c5dd",
+      "size": 71319,
+      "full_name": "conda-forge/pigz/2.8/osx-64/pigz-2.8-h0aa47d9_1.conda",
+      "download_url": "//conda.anaconda.org/conda-forge/osx-64/pigz-2.8-h0aa47d9_1.conda",
+      "type": "conda",
+      "version": "2.8",
+      "ndownloads": 6263,
+      "owner": "conda-forge",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-aarch64/pigz-2.8-hc4a20ef_1.conda",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "aarch64",
+        "target-triplet": "aarch64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-aarch64",
+        "arch": "aarch64",
+        "build": "hc4a20ef_1",
+        "build_number": 1,
+        "depends": [
+          "libgcc >=13",
+          "libzlib >=1.3.1,<2.0a0"
+        ],
+        "license": "Zlib",
+        "platform": "linux",
+        "timestamp": 1738906748473
+      },
+      "upload_time": "2025-02-07 05:39:33.251000+00:00",
+      "md5": "f3a48d82c507d44f0650eee728582b4e",
+      "sha256": "5d95f70cc46b56916b317d763b4f5271ac9f101648190a4c532c5dfc7a87fe56",
+      "size": 73215,
+      "full_name": "conda-forge/pigz/2.8/linux-aarch64/pigz-2.8-hc4a20ef_1.conda",
+      "download_url": "//conda.anaconda.org/conda-forge/linux-aarch64/pigz-2.8-hc4a20ef_1.conda",
+      "type": "conda",
+      "version": "2.8",
+      "ndownloads": 20122,
+      "owner": "conda-forge",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-arm64/pigz-2.8-h93a6450_1.conda",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "arm64",
+        "target-triplet": "arm64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-arm64",
+        "arch": "arm64",
+        "build": "h93a6450_1",
+        "build_number": 1,
+        "depends": [
+          "__osx >=11.0",
+          "libzlib >=1.3.1,<2.0a0"
+        ],
+        "license": "Zlib",
+        "platform": "osx",
+        "timestamp": 1738906785677
+      },
+      "upload_time": "2025-02-07 05:40:04.377000+00:00",
+      "md5": "b219f2d123c9a086291ba22081213083",
+      "sha256": "2789145ce7bb6b326bb7cfddcde6fe90f3e5574e4610ff0f0de4d10c5248bc6e",
+      "size": 66748,
+      "full_name": "conda-forge/pigz/2.8/osx-arm64/pigz-2.8-h93a6450_1.conda",
+      "download_url": "//conda.anaconda.org/conda-forge/osx-arm64/pigz-2.8-h93a6450_1.conda",
+      "type": "conda",
+      "version": "2.8",
+      "ndownloads": 9141,
+      "owner": "conda-forge",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "win-64/pigz-2.8-h02b3545_1.conda",
+      "attrs": {
+        "operatingsystem": "win32",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-win32",
+        "has_prefix": false,
+        "subdir": "win-64",
+        "arch": "x86_64",
+        "build": "h02b3545_1",
+        "build_number": 1,
+        "depends": [
+          "libgcc >=13",
+          "libwinpthread >=12.0.0.r4.gg4f2fc60ca",
+          "libzlib >=1.3.1,<2.0a0",
+          "ucrt >=10.0.20348.0"
+        ],
+        "license": "Zlib",
+        "platform": "win",
+        "timestamp": 1738907182811
+      },
+      "upload_time": "2025-02-07 05:47:08.228000+00:00",
+      "md5": "0b9385bd08f620bfb53d0d4f87c13277",
+      "sha256": "a8e68f290cacdb34bbff215876e32647928b04c2959877eb956aac77bf993a60",
+      "size": 170415,
+      "full_name": "conda-forge/pigz/2.8/win-64/pigz-2.8-h02b3545_1.conda",
+      "download_url": "//conda.anaconda.org/conda-forge/win-64/pigz-2.8-h02b3545_1.conda",
+      "type": "conda",
+      "version": "2.8",
+      "ndownloads": 1299,
+      "owner": "conda-forge",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/pigz-2.8-h421ea60_2.conda",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "h421ea60_2",
+        "build_number": 2,
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "libgcc >=14",
+          "libzlib >=1.3.1,<2.0a0"
+        ],
+        "license": "Zlib",
+        "platform": "linux",
+        "timestamp": 1764560342110
+      },
+      "upload_time": "2025-12-01 03:39:20.911000+00:00",
+      "md5": "3d71c0550440051500a14e13f691580d",
+      "sha256": "3d535f86f6eb4243cc47c51a3694e01bfc1aa72d80d9789c053f0154b531f974",
+      "size": 81228,
+      "full_name": "conda-forge/pigz/2.8/linux-64/pigz-2.8-h421ea60_2.conda",
+      "download_url": "//conda.anaconda.org/conda-forge/linux-64/pigz-2.8-h421ea60_2.conda",
+      "type": "conda",
+      "version": "2.8",
+      "ndownloads": 429988,
+      "owner": "conda-forge",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-ppc64le/pigz-2.8-hec57b15_2.conda",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "ppc64le",
+        "target-triplet": "ppc64le-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-ppc64le",
+        "arch": "ppc64le",
+        "build": "hec57b15_2",
+        "build_number": 2,
+        "depends": [
+          "libgcc >=14",
+          "libzlib >=1.3.1,<2.0a0"
+        ],
+        "license": "Zlib",
+        "platform": "linux",
+        "timestamp": 1764560364195
+      },
+      "upload_time": "2025-12-01 03:39:55.420000+00:00",
+      "md5": "409c68f02575253f100961a07c2ef32e",
+      "sha256": "02ab71e6a0f4e23b21d7f2e0e02e8911955cbd2ea9f378c77d94bb95c85113a3",
+      "size": 88182,
+      "full_name": "conda-forge/pigz/2.8/linux-ppc64le/pigz-2.8-hec57b15_2.conda",
+      "download_url": "//conda.anaconda.org/conda-forge/linux-ppc64le/pigz-2.8-hec57b15_2.conda",
+      "type": "conda",
+      "version": "2.8",
+      "ndownloads": 55,
+      "owner": "conda-forge",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-64/pigz-2.8-h380d223_2.conda",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "build": "h380d223_2",
+        "build_number": 2,
+        "depends": [
+          "__osx >=10.13",
+          "libzlib >=1.3.1,<2.0a0"
+        ],
+        "license": "Zlib",
+        "platform": "osx",
+        "timestamp": 1764560380996
+      },
+      "upload_time": "2025-12-01 03:40:08.512000+00:00",
+      "md5": "5bd5e02803f49327e9e75135353443a7",
+      "sha256": "1a714a7e20a701035c3cf7541186e6a784e4b33bd19d3b6943d56dbf394d36ce",
+      "size": 81624,
+      "full_name": "conda-forge/pigz/2.8/osx-64/pigz-2.8-h380d223_2.conda",
+      "download_url": "//conda.anaconda.org/conda-forge/osx-64/pigz-2.8-h380d223_2.conda",
+      "type": "conda",
+      "version": "2.8",
+      "ndownloads": 9413,
+      "owner": "conda-forge",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "win-64/pigz-2.8-h005e9e7_2.conda",
+      "attrs": {
+        "operatingsystem": "win32",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-win32",
+        "has_prefix": false,
+        "subdir": "win-64",
+        "arch": "x86_64",
+        "build": "h005e9e7_2",
+        "build_number": 2,
+        "depends": [
+          "libwinpthread >=12.0.0.r4.gg4f2fc60ca",
+          "libgcc >=14",
+          "ucrt >=10.0.20348.0",
+          "libzlib >=1.3.1,<2.0a0"
+        ],
+        "license": "Zlib",
+        "platform": "win",
+        "timestamp": 1764560379660
+      },
+      "upload_time": "2025-12-01 03:40:30.021000+00:00",
+      "md5": "74ff961ada54c7d69a27dda4a451c118",
+      "sha256": "8f3d30c640ba709859e000bbc0b9d621ecc19c65fb54295546ac7e61881bd6cf",
+      "size": 195561,
+      "full_name": "conda-forge/pigz/2.8/win-64/pigz-2.8-h005e9e7_2.conda",
+      "download_url": "//conda.anaconda.org/conda-forge/win-64/pigz-2.8-h005e9e7_2.conda",
+      "type": "conda",
+      "version": "2.8",
+      "ndownloads": 1472,
+      "owner": "conda-forge",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-aarch64/pigz-2.8-h1abf092_2.conda",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "aarch64",
+        "target-triplet": "aarch64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-aarch64",
+        "arch": "aarch64",
+        "build": "h1abf092_2",
+        "build_number": 2,
+        "depends": [
+          "libgcc >=14",
+          "libzlib >=1.3.1,<2.0a0"
+        ],
+        "license": "Zlib",
+        "platform": "linux",
+        "timestamp": 1764560401224
+      },
+      "upload_time": "2025-12-01 03:40:38.736000+00:00",
+      "md5": "a2ecf747890e34482b6a60880fd31de2",
+      "sha256": "d1e0dceac39a1a8021bdadd8f9ae41b5c68320610e57b829c013f5d03ec3533d",
+      "size": 84761,
+      "full_name": "conda-forge/pigz/2.8/linux-aarch64/pigz-2.8-h1abf092_2.conda",
+      "download_url": "//conda.anaconda.org/conda-forge/linux-aarch64/pigz-2.8-h1abf092_2.conda",
+      "type": "conda",
+      "version": "2.8",
+      "ndownloads": 48146,
+      "owner": "conda-forge",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-arm64/pigz-2.8-hfab5511_2.conda",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "arm64",
+        "target-triplet": "arm64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-arm64",
+        "arch": "arm64",
+        "build": "hfab5511_2",
+        "build_number": 2,
+        "depends": [
+          "__osx >=11.0",
+          "libzlib >=1.3.1,<2.0a0"
+        ],
+        "license": "Zlib",
+        "platform": "osx",
+        "timestamp": 1764560408706
+      },
+      "upload_time": "2025-12-01 03:40:45.826000+00:00",
+      "md5": "626f562550d920033322ec5238ec96ad",
+      "sha256": "70cf9d08c80a7a82822e95c2bfaeec182cb7136cc73eb5dbfbc892264f49167d",
+      "size": 76229,
+      "full_name": "conda-forge/pigz/2.8/osx-arm64/pigz-2.8-hfab5511_2.conda",
+      "download_url": "//conda.anaconda.org/conda-forge/osx-arm64/pigz-2.8-hfab5511_2.conda",
+      "type": "conda",
+      "version": "2.8",
+      "ndownloads": 19089,
+      "owner": "conda-forge",
+      "labels": [
+        "main"
+      ]
+    }
+  ]
+}

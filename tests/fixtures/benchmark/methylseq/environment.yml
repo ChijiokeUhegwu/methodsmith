@@ -1,0 +1,11 @@
+name: nf-core-methylseq-benchmark
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - bioconda::bedtools=2.31.1
+  - bioconda::bismark=0.25.1
+  - bioconda::bwa=0.7.19
+  - bioconda::htslib=1.22.1
+  - bioconda::samtools=1.22.1
+  - bioconda::bwameth=0.2.9

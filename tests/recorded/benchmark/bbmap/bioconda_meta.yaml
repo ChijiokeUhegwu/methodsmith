@@ -1,0 +1,69 @@
+{% set name = "BBMap" %}
+{% set version = "40.06" %}
+{% set patch_version = "40.06" %}
+{% set sha256 = "82a44c803abbbf0d3a49d8ccffaab58871d004b3cf1b0da7d11726c5343d1bde" %}
+
+package:
+  name: {{ name|lower }}
+  version: {{ version }}
+
+source:
+  url: https://github.com/bbushnell/BBTools/archive/refs/tags/v{{ version }}.tar.gz
+  sha256: {{ sha256 }}
+
+build:
+  number: 0
+  run_exports:
+    - {{ pin_subpackage(name|lower, max_pin="x") }}
+
+requirements:
+  build:
+    - {{ compiler('c') }}
+    - {{ stdlib('c') }}
+  host:
+    - openjdk >=11.0.1
+    - pbzip2
+    - bzip2
+    - samtools
+    - patchelf  # [osx]
+  run:
+    - openjdk >=11.0.1
+    - samtools
+
+test:
+  files:
+    - test.fa
+    - testdatabase.fa
+    - testexpected.sam
+  commands:
+    - bbmap.sh -V 2>&1 | grep "BBMap" > /dev/null
+    - bbmerge.sh -V 2>&1 | grep "BBMerge" > /dev/null
+    - bbduk.sh -V 2>&1 | grep "BBDuk" > /dev/null
+    - bbmask.sh -V 2>&1 | grep "BBMask" > /dev/null
+    - bbnorm.sh --help 2>&1 | grep "BBNorm" > /dev/null
+
+about:
+  home: "https://github.com/bbushnell/BBTools"
+  doc_url: "https://bbmap.org"
+  license: "BSD-3-Clause-LBNL"
+  license_file: "license.txt"
+  summary: "BBMap is a short read aligner, as well as various other bioinformatic tools."
+  dev_url: "https://github.com/bbushnell/BBTools"
+
+extra:
+  additional-platforms:
+    - linux-aarch64
+    - osx-arm64
+  notes: |
+    BBMap is a series of Java programs, but they come with a number of custom
+    wrapper shell scripts. Each of these is symlinked to the conda bin directory
+    during install.
+  identifiers:
+    - biotools:bbmap
+    - usegalaxy-eu:bbtools_bbmap
+    - usegalaxy-eu:bbtools_callvariants
+    - usegalaxy-eu:bbtools_bbmerge
+    - usegalaxy-eu:bbtools_tadpole
+    - usegalaxy-eu:bbtools_bbduk
+    - usegalaxy-eu:bbtools_bbnorm
+    - doi:10.1371/journal.pone.0185056

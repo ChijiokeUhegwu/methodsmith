@@ -1,0 +1,1188 @@
+{
+  "name": "ascat",
+  "id": "59c50669b4be1711ae9451a5",
+  "package_types": [
+    "conda"
+  ],
+  "summary": "ASCAT is a method to derive copy number profiles of tumour cells,\naccounting for normal cell admixture and tumour aneuploidy (Figure 1).\nASCAT infers tumour purity (the fraction of tumour cells) and ploidy (the\namount of DNA per tumour cell, expressed as multiples of haploid genomes)\nfrom SNP array or massively parallel sequencing data, and calculates\nwhole-genome allele-specific copy number profiles (the number of copies of\nboth parental alleles for all SNP loci across the genome).\n",
+  "description": "",
+  "home": "https://www.crick.ac.uk/research/a-z-researchers/researchers-v-y/peter-van-loo/software/",
+  "public": true,
+  "access": "public",
+  "owner": {
+    "company": "",
+    "location": "",
+    "login": "bioconda",
+    "name": "bioconda",
+    "url": "",
+    "description": "Bioconda is a distribution of bioinformatics software realized as a channel for the versatile Conda package manager.",
+    "created_at": "2015-09-11 22:59:20.880000+00:00",
+    "user_type": "org"
+  },
+  "full_name": "bioconda/ascat",
+  "url": "http://api.anaconda.org/packages/bioconda/ascat",
+  "html_url": "http://anaconda.org/bioconda/ascat",
+  "versions": [
+    "2.5",
+    "2.5.1",
+    "2.5.2",
+    "3.0.0",
+    "3.1.1",
+    "3.2.0"
+  ],
+  "latest_version": "3.2.0",
+  "platforms": {
+    "linux-64": "2.5.2",
+    "osx-64": "2.5.2",
+    "noarch": "3.2.0"
+  },
+  "conda_platforms": [
+    "linux-64",
+    "noarch",
+    "osx-64"
+  ],
+  "revision": 14,
+  "license": "GPL-3.0-or-later",
+  "license_url": null,
+  "dev_url": "https://github.com/Crick-CancerGenomics/ascat",
+  "doc_url": "https://github.com/VanLoo-lab/ascat/blob/v3.2.0/README.md",
+  "source_git_url": null,
+  "source_git_tag": null,
+  "app_entry": {},
+  "app_type": {},
+  "app_summary": {},
+  "builds": [
+    "r42hdfd78af_0",
+    "0",
+    "r341_0",
+    "r41hdfd78af_4",
+    "r332_2",
+    "r36_1",
+    "r40hdfd78af_3",
+    "r43hdfd78af_1",
+    "r44hdfd78af_1",
+    "r43hdfd78af_0",
+    "r40_2",
+    "r41hdfd78af_0",
+    "r42hdfd78af_1"
+  ],
+  "ndownloads": 30411,
+  "releases": [
+    {
+      "version": "2.5",
+      "distributions": [],
+      "full_name": "bioconda/ascat/2.5"
+    },
+    {
+      "version": "2.5.1",
+      "distributions": [],
+      "full_name": "bioconda/ascat/2.5.1"
+    },
+    {
+      "version": "2.5.2",
+      "distributions": [],
+      "full_name": "bioconda/ascat/2.5.2"
+    },
+    {
+      "version": "3.0.0",
+      "distributions": [],
+      "full_name": "bioconda/ascat/3.0.0"
+    },
+    {
+      "version": "3.1.1",
+      "distributions": [],
+      "full_name": "bioconda/ascat/3.1.1"
+    },
+    {
+      "version": "3.2.0",
+      "distributions": [],
+      "full_name": "bioconda/ascat/3.2.0"
+    }
+  ],
+  "watchers": 1,
+  "upvoted": 0,
+  "created_at": "2017-09-22 12:47:37.283000+00:00",
+  "modified_at": "2025-04-22 15:28:51.887000+00:00",
+  "files": [
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "r-base",
+            "specs": [
+              [
+                ">=",
+                "3.4.1,<3.4.2.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "r-r.devices",
+            "specs": []
+          },
+          {
+            "name": "r-r.utils",
+            "specs": []
+          },
+          {
+            "name": "r-rcolorbrewer",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/ascat-2.5.2-r341_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL-3.0",
+        "has_prefix": false,
+        "license_family": "GPL",
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "r-base >=3.4.1,<3.4.2.0a0",
+          "r-r.devices",
+          "r-r.utils",
+          "r-rcolorbrewer"
+        ],
+        "build": "r341_0",
+        "timestamp": 1537378645797,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2018-09-19 17:38:13.336000+00:00",
+      "md5": "2b51661a3427497e8ce314b531fc3275",
+      "sha256": "",
+      "size": 116851,
+      "full_name": "bioconda/ascat/2.5.2/osx-64/ascat-2.5.2-r341_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/ascat-2.5.2-r341_0.tar.bz2",
+      "type": "conda",
+      "version": "2.5.2",
+      "ndownloads": 2142,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "r-base",
+            "specs": [
+              [
+                ">=",
+                "2.13.0"
+              ]
+            ]
+          },
+          {
+            "name": "r-r.devices",
+            "specs": []
+          },
+          {
+            "name": "r-r.utils",
+            "specs": []
+          },
+          {
+            "name": "r-rcolorbrewer",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/ascat-2.5-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL v3",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "r-base >=2.13.0",
+          "r-r.devices",
+          "r-r.utils",
+          "r-rcolorbrewer"
+        ],
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "build": "0"
+      },
+      "upload_time": "2017-09-22 12:47:37.868000+00:00",
+      "md5": "4aee51d1410dddddde3c3003e7e6a2e3",
+      "sha256": "",
+      "size": 113757,
+      "full_name": "bioconda/ascat/2.5/linux-64/ascat-2.5-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/ascat-2.5-0.tar.bz2",
+      "type": "conda",
+      "version": "2.5",
+      "ndownloads": 1164,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "specs": [
+              [
+                ">=",
+                "2.13.0"
+              ]
+            ],
+            "name": "r-base"
+          },
+          {
+            "specs": [],
+            "name": "r-r.devices"
+          },
+          {
+            "specs": [],
+            "name": "r-r.utils"
+          },
+          {
+            "specs": [],
+            "name": "r-rcolorbrewer"
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/ascat-2.5-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL v3",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "r-base >=2.13.0",
+          "r-r.devices",
+          "r-r.utils",
+          "r-rcolorbrewer"
+        ],
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "build": "0"
+      },
+      "upload_time": "2017-09-22 13:05:49.100000+00:00",
+      "md5": "653d59245aac9893e0a9dff7b76026a9",
+      "sha256": "",
+      "size": 113734,
+      "full_name": "bioconda/ascat/2.5/osx-64/ascat-2.5-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/ascat-2.5-0.tar.bz2",
+      "type": "conda",
+      "version": "2.5",
+      "ndownloads": 4173,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "r-base",
+            "specs": [
+              [
+                ">=",
+                "2.13.0"
+              ]
+            ]
+          },
+          {
+            "name": "r-r.devices",
+            "specs": []
+          },
+          {
+            "name": "r-r.utils",
+            "specs": []
+          },
+          {
+            "name": "r-rcolorbrewer",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/ascat-2.5.1-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL-3.0",
+        "has_prefix": false,
+        "license_family": "GPL",
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "r-base >=2.13.0",
+          "r-r.devices",
+          "r-r.utils",
+          "r-rcolorbrewer"
+        ],
+        "build": "0",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2018-06-08 09:24:19.853000+00:00",
+      "md5": "e13ced4eaadd9d314a94293930978801",
+      "sha256": "",
+      "size": 115540,
+      "full_name": "bioconda/ascat/2.5.1/linux-64/ascat-2.5.1-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/ascat-2.5.1-0.tar.bz2",
+      "type": "conda",
+      "version": "2.5.1",
+      "ndownloads": 926,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "r-base",
+            "specs": [
+              [
+                ">=",
+                "2.13.0"
+              ]
+            ]
+          },
+          {
+            "name": "r-r.devices",
+            "specs": []
+          },
+          {
+            "name": "r-r.utils",
+            "specs": []
+          },
+          {
+            "name": "r-rcolorbrewer",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/ascat-2.5.1-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL-3.0",
+        "has_prefix": false,
+        "license_family": "GPL",
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "r-base >=2.13.0",
+          "r-r.devices",
+          "r-r.utils",
+          "r-rcolorbrewer"
+        ],
+        "build": "0",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2018-06-08 09:21:17.275000+00:00",
+      "md5": "aedfc8d5ace1222ee04a1113c8905bdc",
+      "sha256": "",
+      "size": 116054,
+      "full_name": "bioconda/ascat/2.5.1/osx-64/ascat-2.5.1-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/ascat-2.5.1-0.tar.bz2",
+      "type": "conda",
+      "version": "2.5.1",
+      "ndownloads": 449,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "r-base",
+            "specs": [
+              [
+                ">=",
+                "3.3.2,<3.3.3.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "r-r.devices",
+            "specs": []
+          },
+          {
+            "name": "r-r.utils",
+            "specs": []
+          },
+          {
+            "name": "r-rcolorbrewer",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/ascat-2.5.1-r332_2.tar.bz2",
+      "attrs": {
+        "build_number": 2,
+        "license": "GPL-3.0",
+        "has_prefix": false,
+        "license_family": "GPL",
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "r-base >=3.3.2,<3.3.3.0a0",
+          "r-r.devices",
+          "r-r.utils",
+          "r-rcolorbrewer"
+        ],
+        "build": "r332_2",
+        "timestamp": 1530077738302,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2018-06-27 05:36:19.360000+00:00",
+      "md5": "be481dc616607d5cee9eb955e79acfa4",
+      "sha256": "",
+      "size": 116078,
+      "full_name": "bioconda/ascat/2.5.1/osx-64/ascat-2.5.1-r332_2.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/ascat-2.5.1-r332_2.tar.bz2",
+      "type": "conda",
+      "version": "2.5.1",
+      "ndownloads": 4747,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "r-base",
+            "specs": [
+              [
+                ">=",
+                "3.3.2,<3.3.3.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "r-r.devices",
+            "specs": []
+          },
+          {
+            "name": "r-r.utils",
+            "specs": []
+          },
+          {
+            "name": "r-rcolorbrewer",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/ascat-2.5.1-r332_2.tar.bz2",
+      "attrs": {
+        "build_number": 2,
+        "license": "GPL-3.0",
+        "has_prefix": false,
+        "license_family": "GPL",
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "r-base >=3.3.2,<3.3.3.0a0",
+          "r-r.devices",
+          "r-r.utils",
+          "r-rcolorbrewer"
+        ],
+        "build": "r332_2",
+        "timestamp": 1530470679257,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2018-07-01 18:47:24.291000+00:00",
+      "md5": "2bcb53de54d95992a6ba044226918f49",
+      "sha256": "",
+      "size": 115323,
+      "full_name": "bioconda/ascat/2.5.1/linux-64/ascat-2.5.1-r332_2.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/ascat-2.5.1-r332_2.tar.bz2",
+      "type": "conda",
+      "version": "2.5.1",
+      "ndownloads": 821,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "r-base",
+            "specs": [
+              [
+                ">=",
+                "3.4.1,<3.4.2.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "r-r.devices",
+            "specs": []
+          },
+          {
+            "name": "r-r.utils",
+            "specs": []
+          },
+          {
+            "name": "r-rcolorbrewer",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/ascat-2.5.2-r341_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL-3.0",
+        "has_prefix": false,
+        "license_family": "GPL",
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "r-base >=3.4.1,<3.4.2.0a0",
+          "r-r.devices",
+          "r-r.utils",
+          "r-rcolorbrewer"
+        ],
+        "build": "r341_0",
+        "timestamp": 1537378667901,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2018-09-19 17:40:23.655000+00:00",
+      "md5": "c56d5d46367e604264a796ba4930eccf",
+      "sha256": "",
+      "size": 116285,
+      "full_name": "bioconda/ascat/2.5.2/linux-64/ascat-2.5.2-r341_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/ascat-2.5.2-r341_0.tar.bz2",
+      "type": "conda",
+      "version": "2.5.2",
+      "ndownloads": 989,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "r-base",
+            "specs": [
+              [
+                ">=",
+                "3.6,<3.7.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "r-r.devices",
+            "specs": []
+          },
+          {
+            "name": "r-r.utils",
+            "specs": []
+          },
+          {
+            "name": "r-rcolorbrewer",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "noarch/ascat-2.5.2-r36_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "GPL-3.0",
+        "has_prefix": false,
+        "license_family": "GPL",
+        "noarch": "generic",
+        "machine": null,
+        "platform": null,
+        "depends": [
+          "r-base >=3.6,<3.7.0a0",
+          "r-r.devices",
+          "r-r.utils",
+          "r-rcolorbrewer"
+        ],
+        "build": "r36_1",
+        "timestamp": 1569226259156,
+        "arch": null,
+        "operatingsystem": null,
+        "target-triplet": "None-any-None",
+        "subdir": "noarch"
+      },
+      "upload_time": "2019-09-23 08:14:56.767000+00:00",
+      "md5": "1ce2d422c589180a3760275819f13b5d",
+      "sha256": "",
+      "size": 222934,
+      "full_name": "bioconda/ascat/2.5.2/noarch/ascat-2.5.2-r36_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/ascat-2.5.2-r36_1.tar.bz2",
+      "type": "conda",
+      "version": "2.5.2",
+      "ndownloads": 980,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "r-base",
+            "specs": [
+              [
+                ">=",
+                "4.0,<4.1.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "r-r.devices",
+            "specs": []
+          },
+          {
+            "name": "r-r.utils",
+            "specs": []
+          },
+          {
+            "name": "r-rcolorbrewer",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "noarch/ascat-2.5.2-r40_2.tar.bz2",
+      "attrs": {
+        "build_number": 2,
+        "license": "GPL-3.0",
+        "has_prefix": false,
+        "license_family": "GPL",
+        "noarch": "generic",
+        "machine": null,
+        "platform": null,
+        "depends": [
+          "r-base >=4.0,<4.1.0a0",
+          "r-r.devices",
+          "r-r.utils",
+          "r-rcolorbrewer"
+        ],
+        "build": "r40_2",
+        "timestamp": 1597308145633,
+        "arch": null,
+        "operatingsystem": null,
+        "target-triplet": "None-any-None",
+        "subdir": "noarch"
+      },
+      "upload_time": "2020-08-13 08:46:37.912000+00:00",
+      "md5": "19426c69b1d04eaa87eb809d2e15a1f1",
+      "sha256": "",
+      "size": 221902,
+      "full_name": "bioconda/ascat/2.5.2/noarch/ascat-2.5.2-r40_2.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/ascat-2.5.2-r40_2.tar.bz2",
+      "type": "conda",
+      "version": "2.5.2",
+      "ndownloads": 872,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "r-base",
+            "specs": [
+              [
+                ">=",
+                "4.0,<4.1.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "r-r.devices",
+            "specs": []
+          },
+          {
+            "name": "r-r.utils",
+            "specs": []
+          },
+          {
+            "name": "r-rcolorbrewer",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "noarch/ascat-2.5.2-r40hdfd78af_3.tar.bz2",
+      "attrs": {
+        "build_number": 3,
+        "license": "GPL-3.0",
+        "has_prefix": false,
+        "license_family": "GPL",
+        "noarch": "generic",
+        "machine": null,
+        "platform": null,
+        "depends": [
+          "r-base >=4.0,<4.1.0a0",
+          "r-r.devices",
+          "r-r.utils",
+          "r-rcolorbrewer"
+        ],
+        "build": "r40hdfd78af_3",
+        "timestamp": 1616855763973,
+        "arch": null,
+        "operatingsystem": null,
+        "target-triplet": "None-any-None",
+        "subdir": "noarch"
+      },
+      "upload_time": "2021-03-27 14:42:04.679000+00:00",
+      "md5": "aaa77a43b285b034459c1fdd9c052b62",
+      "sha256": "",
+      "size": 222304,
+      "full_name": "bioconda/ascat/2.5.2/noarch/ascat-2.5.2-r40hdfd78af_3.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/ascat-2.5.2-r40hdfd78af_3.tar.bz2",
+      "type": "conda",
+      "version": "2.5.2",
+      "ndownloads": 516,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "r-base",
+            "specs": [
+              [
+                ">=",
+                "4.1,<4.2.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "r-r.devices",
+            "specs": []
+          },
+          {
+            "name": "r-r.utils",
+            "specs": []
+          },
+          {
+            "name": "r-rcolorbrewer",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "noarch/ascat-2.5.2-r41hdfd78af_4.tar.bz2",
+      "attrs": {
+        "build_number": 4,
+        "license": "GPL-3.0",
+        "has_prefix": false,
+        "license_family": "GPL",
+        "noarch": "generic",
+        "machine": null,
+        "platform": null,
+        "depends": [
+          "r-base >=4.1,<4.2.0a0",
+          "r-r.devices",
+          "r-r.utils",
+          "r-rcolorbrewer"
+        ],
+        "build": "r41hdfd78af_4",
+        "timestamp": 1622909153385,
+        "arch": null,
+        "operatingsystem": null,
+        "target-triplet": "None-any-None",
+        "subdir": "noarch"
+      },
+      "upload_time": "2021-06-05 16:10:54.667000+00:00",
+      "md5": "d9c134110feb5ac5b7d9b08f892f766f",
+      "sha256": "",
+      "size": 222538,
+      "full_name": "bioconda/ascat/2.5.2/noarch/ascat-2.5.2-r41hdfd78af_4.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/ascat-2.5.2-r41hdfd78af_4.tar.bz2",
+      "type": "conda",
+      "version": "2.5.2",
+      "ndownloads": 3275,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bioconductor-genomicranges",
+            "specs": []
+          },
+          {
+            "name": "bioconductor-iranges",
+            "specs": []
+          },
+          {
+            "name": "r-base",
+            "specs": [
+              [
+                ">=",
+                "4.1,<4.2.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "r-data.table",
+            "specs": []
+          },
+          {
+            "name": "r-doparallel",
+            "specs": []
+          },
+          {
+            "name": "r-foreach",
+            "specs": []
+          },
+          {
+            "name": "r-r.devices",
+            "specs": []
+          },
+          {
+            "name": "r-r.utils",
+            "specs": []
+          },
+          {
+            "name": "r-rcolorbrewer",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "noarch/ascat-3.0.0-r41hdfd78af_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL-3.0",
+        "has_prefix": false,
+        "license_family": "GPL",
+        "noarch": "generic",
+        "machine": null,
+        "platform": null,
+        "depends": [
+          "bioconductor-genomicranges",
+          "bioconductor-iranges",
+          "r-base >=4.1,<4.2.0a0",
+          "r-data.table",
+          "r-doparallel",
+          "r-foreach",
+          "r-r.devices",
+          "r-r.utils",
+          "r-rcolorbrewer"
+        ],
+        "build": "r41hdfd78af_0",
+        "timestamp": 1644331093483,
+        "arch": null,
+        "operatingsystem": null,
+        "target-triplet": "None-any-None",
+        "subdir": "noarch"
+      },
+      "upload_time": "2022-02-08 14:45:44.767000+00:00",
+      "md5": "d0ebb3e12e63e6afeba21e6e589f503b",
+      "sha256": "",
+      "size": 309462,
+      "full_name": "bioconda/ascat/3.0.0/noarch/ascat-3.0.0-r41hdfd78af_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/ascat-3.0.0-r41hdfd78af_0.tar.bz2",
+      "type": "conda",
+      "version": "3.0.0",
+      "ndownloads": 1041,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "noarch/ascat-3.0.0-r42hdfd78af_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "GPL-3.0",
+        "has_prefix": false,
+        "license_family": "GPL",
+        "noarch": "generic",
+        "machine": null,
+        "platform": null,
+        "depends": [
+          "bioconductor-genomicranges",
+          "bioconductor-iranges",
+          "r-base >=4.2,<4.3.0a0",
+          "r-data.table",
+          "r-doparallel",
+          "r-foreach",
+          "r-r.devices",
+          "r-r.utils",
+          "r-rcolorbrewer"
+        ],
+        "build": "r42hdfd78af_1",
+        "timestamp": 1668246170305,
+        "arch": null,
+        "operatingsystem": null,
+        "target-triplet": "None-any-None",
+        "subdir": "noarch"
+      },
+      "upload_time": "2022-11-12 09:46:54.882000+00:00",
+      "md5": "ac3d5275d7c065c9d3f79ec13a24c414",
+      "sha256": "",
+      "size": 310765,
+      "full_name": "bioconda/ascat/3.0.0/noarch/ascat-3.0.0-r42hdfd78af_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/ascat-3.0.0-r42hdfd78af_1.tar.bz2",
+      "type": "conda",
+      "version": "3.0.0",
+      "ndownloads": 2440,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "noarch/ascat-3.1.1-r42hdfd78af_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL-3.0",
+        "has_prefix": false,
+        "license_family": "GPL",
+        "noarch": "generic",
+        "machine": null,
+        "platform": null,
+        "depends": [
+          "bioconductor-genomicranges",
+          "bioconductor-iranges",
+          "r-base >=4.2,<4.3.0a0",
+          "r-data.table",
+          "r-doparallel",
+          "r-foreach",
+          "r-r.devices",
+          "r-r.utils",
+          "r-rcolorbrewer"
+        ],
+        "build": "r42hdfd78af_0",
+        "timestamp": 1679997837323,
+        "arch": null,
+        "operatingsystem": null,
+        "target-triplet": "None-any-None",
+        "subdir": "noarch"
+      },
+      "upload_time": "2023-03-28 12:24:47.609000+00:00",
+      "md5": "b56f5a56ac3243651933b5fb537d1690",
+      "sha256": "",
+      "size": 358081,
+      "full_name": "bioconda/ascat/3.1.1/noarch/ascat-3.1.1-r42hdfd78af_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/ascat-3.1.1-r42hdfd78af_0.tar.bz2",
+      "type": "conda",
+      "version": "3.1.1",
+      "ndownloads": 997,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "noarch/ascat-3.1.1-r43hdfd78af_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "GPL-3.0",
+        "has_prefix": false,
+        "license_family": "GPL",
+        "noarch": "generic",
+        "machine": null,
+        "platform": null,
+        "depends": [
+          "bioconductor-genomicranges",
+          "bioconductor-iranges",
+          "r-base >=4.3,<4.4.0a0",
+          "r-data.table",
+          "r-doparallel",
+          "r-foreach",
+          "r-r.devices",
+          "r-r.utils",
+          "r-rcolorbrewer"
+        ],
+        "build": "r43hdfd78af_1",
+        "timestamp": 1689301855932,
+        "arch": null,
+        "operatingsystem": null,
+        "target-triplet": "None-any-None",
+        "subdir": "noarch"
+      },
+      "upload_time": "2023-07-14 02:34:05.637000+00:00",
+      "md5": "ad73a8cda3c81765d5e5c8abf0b7226b",
+      "sha256": "",
+      "size": 358391,
+      "full_name": "bioconda/ascat/3.1.1/noarch/ascat-3.1.1-r43hdfd78af_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/ascat-3.1.1-r43hdfd78af_1.tar.bz2",
+      "type": "conda",
+      "version": "3.1.1",
+      "ndownloads": 2138,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "noarch/ascat-3.2.0-r43hdfd78af_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": null,
+        "machine": null,
+        "target-triplet": "None-any-None",
+        "has_prefix": false,
+        "subdir": "noarch",
+        "arch": null,
+        "build": "r43hdfd78af_0",
+        "build_number": 0,
+        "depends": [
+          "bioconductor-genomicranges",
+          "bioconductor-iranges",
+          "r-base >=4.3,<4.4.0a0",
+          "r-data.table",
+          "r-doparallel",
+          "r-foreach",
+          "r-r.devices",
+          "r-r.utils",
+          "r-rcolorbrewer"
+        ],
+        "license": "GPL-3.0-or-later",
+        "license_family": "GPL3",
+        "noarch": "generic",
+        "platform": null,
+        "timestamp": 1730744623503
+      },
+      "upload_time": "2024-11-04 20:36:05.088000+00:00",
+      "md5": "a51abbdad7997c7a056e24102e094be4",
+      "sha256": "c53fc454c6d95bde5c104580cc4f74a2a4b0cf8aafb378a7fa4de4fd114ce014",
+      "size": 363772,
+      "full_name": "bioconda/ascat/3.2.0/noarch/ascat-3.2.0-r43hdfd78af_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/ascat-3.2.0-r43hdfd78af_0.tar.bz2",
+      "type": "conda",
+      "version": "3.2.0",
+      "ndownloads": 623,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "noarch/ascat-3.2.0-r44hdfd78af_1.tar.bz2",
+      "attrs": {
+        "operatingsystem": null,
+        "machine": null,
+        "target-triplet": "None-any-None",
+        "has_prefix": false,
+        "subdir": "noarch",
+        "arch": null,
+        "build": "r44hdfd78af_1",
+        "build_number": 1,
+        "depends": [
+          "bioconductor-genomicranges",
+          "bioconductor-iranges",
+          "r-base >=4.4,<4.5.0a0",
+          "r-data.table",
+          "r-doparallel",
+          "r-foreach",
+          "r-r.devices",
+          "r-r.utils",
+          "r-rcolorbrewer"
+        ],
+        "license": "GPL-3.0-or-later",
+        "license_family": "GPL3",
+        "noarch": "generic",
+        "platform": null,
+        "timestamp": 1734648752919
+      },
+      "upload_time": "2024-12-19 22:54:14.014000+00:00",
+      "md5": "52e173a27fc389a951da6798a31d6de4",
+      "sha256": "6c3d182632b81a2eec866bef7785067d4c60ab97bf55f7fbcdd2389588516cde",
+      "size": 363051,
+      "full_name": "bioconda/ascat/3.2.0/noarch/ascat-3.2.0-r44hdfd78af_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/ascat-3.2.0-r44hdfd78af_1.tar.bz2",
+      "type": "conda",
+      "version": "3.2.0",
+      "ndownloads": 2118,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    }
+  ]
+}

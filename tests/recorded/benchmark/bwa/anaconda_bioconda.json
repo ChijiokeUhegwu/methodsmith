@@ -1,0 +1,6518 @@
+{
+  "name": "bwa",
+  "id": "55f35f6185a76554cfc663f7",
+  "package_types": [
+    "conda"
+  ],
+  "summary": "The BWA read mapper.",
+  "description": "",
+  "home": "https://github.com/lh3/bwa",
+  "public": true,
+  "access": "public",
+  "owner": {
+    "company": "",
+    "location": "",
+    "login": "bioconda",
+    "name": "bioconda",
+    "url": "",
+    "description": "Bioconda is a distribution of bioinformatics software realized as a channel for the versatile Conda package manager.",
+    "created_at": "2015-09-11 22:59:20.880000+00:00",
+    "user_type": "org"
+  },
+  "full_name": "bioconda/bwa",
+  "url": "http://api.anaconda.org/packages/bioconda/bwa",
+  "html_url": "http://anaconda.org/bioconda/bwa",
+  "versions": [
+    "0.7.12",
+    "0.7.13",
+    "0.7.15",
+    "0.6.2",
+    "0.7.8",
+    "0.5.9",
+    "0.7.3a",
+    "0.7.16",
+    "0.7.17",
+    "0.7.4",
+    "0.7.18",
+    "0.7.19"
+  ],
+  "latest_version": "0.7.19",
+  "platforms": {
+    "linux-64": "0.7.19",
+    "osx-64": "0.7.19",
+    "linux-aarch64": "0.7.19",
+    "osx-arm64": "0.7.19"
+  },
+  "conda_platforms": [
+    "linux-64",
+    "linux-aarch64",
+    "osx-64",
+    "osx-arm64"
+  ],
+  "revision": 55,
+  "license": "GPL3",
+  "license_url": null,
+  "dev_url": null,
+  "doc_url": null,
+  "source_git_url": null,
+  "source_git_tag": null,
+  "app_entry": {},
+  "app_type": {},
+  "app_summary": {},
+  "builds": [
+    "hed695b0_3",
+    "h10309d6_1",
+    "he4a0461_11",
+    "h577a1d6_1",
+    "h45fc8d7_7",
+    "h577a1d6_0",
+    "ha441bb4_3",
+    "h1f540d2_9",
+    "h7f84b70_2",
+    "h7132678_9",
+    "ha441bb4_4",
+    "pl5.22.0_2",
+    "h7132678_10",
+    "h740a0af_6",
+    "he4a0461_8",
+    "h2573ce8_5",
+    "h45fc8d7_9",
+    "pl5.22.0_0",
+    "h188c3c3_4",
+    "h7132678_6",
+    "h5bf99c6_6",
+    "h0cbc5ad_1",
+    "h2573ce8_7",
+    "h7f84b70_10",
+    "h84994c4_3",
+    "h740a0af_10",
+    "h2573ce8_6",
+    "he4a0461_0",
+    "ha441bb4_1",
+    "ha92aebf_0",
+    "hed695b0_2",
+    "h7132678_5",
+    "h0cbc5ad_2",
+    "hed695b0_4",
+    "hba9b596_0",
+    "hba9b596_1",
+    "1",
+    "h2573ce8_4",
+    "h84994c4_4",
+    "h73052cd_0",
+    "h45fc8d7_0",
+    "h740a0af_8",
+    "hcb76912_1",
+    "h5bf99c6_4",
+    "h188c3c3_6",
+    "h2573ce8_3",
+    "h73052cd_1",
+    "he4a0461_7",
+    "hba9b596_2",
+    "h7f84b70_8",
+    "h1f540d2_5",
+    "hed695b0_5",
+    "hed695b0_6",
+    "hbbe82c9_5",
+    "he4a0461_9",
+    "ha441bb4_5",
+    "h188c3c3_8",
+    "h577a1d6_8",
+    "h84994c4_5",
+    "he4a0461_10",
+    "h577a1d6_10",
+    "h45fc8d7_11",
+    "h577a1d6_2",
+    "h0cbc5ad_0",
+    "h2573ce8_2",
+    "hed695b0_7",
+    "he4a0461_6",
+    "he4a0461_1",
+    "h7f84b70_1",
+    "h7f84b70_0",
+    "h84994c4_1",
+    "h7132678_8",
+    "h1f540d2_7",
+    "0",
+    "h7132678_7",
+    "h5bf99c6_8",
+    "pl5.22.0_1",
+    "ha92aebf_3",
+    "ha92aebf_2"
+  ],
+  "ndownloads": 2474416,
+  "releases": [
+    {
+      "version": "0.7.12",
+      "distributions": [
+        "linux-64/bwa-0.7.12-0.tar.bz2",
+        "osx-64/bwa-0.7.12-0.tar.bz2",
+        "osx-64/bwa-0.7.12-1.tar.bz2",
+        "linux-64/bwa-0.7.12-1.tar.bz2"
+      ],
+      "full_name": "bioconda/bwa/0.7.12"
+    },
+    {
+      "version": "0.7.13",
+      "distributions": [
+        "osx-64/bwa-0.7.13-0.tar.bz2",
+        "linux-64/bwa-0.7.13-0.tar.bz2",
+        "linux-64/bwa-0.7.13-1.tar.bz2",
+        "osx-64/bwa-0.7.13-1.tar.bz2"
+      ],
+      "full_name": "bioconda/bwa/0.7.13"
+    },
+    {
+      "version": "0.7.15",
+      "distributions": [
+        "linux-64/bwa-0.7.15-0.tar.bz2",
+        "osx-64/bwa-0.7.15-0.tar.bz2"
+      ],
+      "full_name": "bioconda/bwa/0.7.15"
+    },
+    {
+      "version": "0.6.2",
+      "distributions": [],
+      "full_name": "bioconda/bwa/0.6.2"
+    },
+    {
+      "version": "0.7.8",
+      "distributions": [],
+      "full_name": "bioconda/bwa/0.7.8"
+    },
+    {
+      "version": "0.5.9",
+      "distributions": [],
+      "full_name": "bioconda/bwa/0.5.9"
+    },
+    {
+      "version": "0.7.3a",
+      "distributions": [],
+      "full_name": "bioconda/bwa/0.7.3a"
+    },
+    {
+      "version": "0.7.16",
+      "distributions": [],
+      "full_name": "bioconda/bwa/0.7.16"
+    },
+    {
+      "version": "0.7.17",
+      "distributions": [],
+      "full_name": "bioconda/bwa/0.7.17"
+    },
+    {
+      "version": "0.7.4",
+      "distributions": [],
+      "full_name": "bioconda/bwa/0.7.4"
+    },
+    {
+      "version": "0.7.18",
+      "distributions": [],
+      "full_name": "bioconda/bwa/0.7.18"
+    },
+    {
+      "version": "0.7.19",
+      "distributions": [],
+      "full_name": "bioconda/bwa/0.7.19"
+    }
+  ],
+  "watchers": 1,
+  "upvoted": 0,
+  "created_at": "2015-09-11 23:10:25.950000+00:00",
+  "modified_at": "2025-05-13 04:22:03.365000+00:00",
+  "files": [
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "4.9"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.3a-ha92aebf_2.tar.bz2",
+      "attrs": {
+        "build_number": 2,
+        "license": "MIT",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=4.9",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "ha92aebf_2",
+        "timestamp": 1530403969848,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2018-07-01 00:14:04.287000+00:00",
+      "md5": "f844255fc115ca894642c01563793c3f",
+      "sha256": "",
+      "size": 404748,
+      "full_name": "bioconda/bwa/0.7.3a/linux-64/bwa-0.7.3a-ha92aebf_2.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.3a-ha92aebf_2.tar.bz2",
+      "type": "conda",
+      "version": "0.7.3a",
+      "ndownloads": 2507,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                "==",
+                "1.2.11"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.7.8-1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "MIT",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "zlib 1.2.11*"
+        ],
+        "build": "1",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2018-02-04 17:58:37.651000+00:00",
+      "md5": "58e1ac61990559a09d37d08d604267a1",
+      "sha256": "",
+      "size": 163423,
+      "full_name": "bioconda/bwa/0.7.8/osx-64/bwa-0.7.8-1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.7.8-1.tar.bz2",
+      "type": "conda",
+      "version": "0.7.8",
+      "ndownloads": 166,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": []
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.12-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "MIT",
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [],
+        "build": "0",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2015-09-11 23:38:40.009000+00:00",
+      "md5": "761dcf9b3cf6b309314a2610f1a0cabc",
+      "sha256": "",
+      "size": 497963,
+      "full_name": "bioconda/bwa/0.7.12/linux-64/bwa-0.7.12-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.12-0.tar.bz2",
+      "type": "conda",
+      "version": "0.7.12",
+      "ndownloads": 959,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": []
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.7.12-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "MIT",
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [],
+        "build": "0",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2015-09-14 14:08:29.349000+00:00",
+      "md5": "8125622b3f60a97970c7d30fe52365a8",
+      "sha256": "",
+      "size": 193063,
+      "full_name": "bioconda/bwa/0.7.12/osx-64/bwa-0.7.12-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.7.12-0.tar.bz2",
+      "type": "conda",
+      "version": "0.7.12",
+      "ndownloads": 183,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": []
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.7.12-1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "MIT",
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [],
+        "build": "1",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2015-10-14 00:34:21.931000+00:00",
+      "md5": "e3e195d27119337ee2c1f55d3cf6c5a6",
+      "sha256": "",
+      "size": 176180,
+      "full_name": "bioconda/bwa/0.7.12/osx-64/bwa-0.7.12-1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.7.12-1.tar.bz2",
+      "type": "conda",
+      "version": "0.7.12",
+      "ndownloads": 6016,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": []
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.7.13-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "MIT",
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [],
+        "build": "0",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2016-03-03 19:04:52.517000+00:00",
+      "md5": "9b1063149950415631a3ac414d92c6b9",
+      "sha256": "",
+      "size": 182994,
+      "full_name": "bioconda/bwa/0.7.13/osx-64/bwa-0.7.13-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.7.13-0.tar.bz2",
+      "type": "conda",
+      "version": "0.7.13",
+      "ndownloads": 243,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": []
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.13-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "MIT",
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [],
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "build": "0"
+      },
+      "upload_time": "2016-03-03 19:31:26.537000+00:00",
+      "md5": "c42fb3d6700faa9b3c5f29130e534831",
+      "sha256": "",
+      "size": 538519,
+      "full_name": "bioconda/bwa/0.7.13/linux-64/bwa-0.7.13-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.13-0.tar.bz2",
+      "type": "conda",
+      "version": "0.7.13",
+      "ndownloads": 2029,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "zlib",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.13-1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "MIT",
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "zlib"
+        ],
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "build": "1"
+      },
+      "upload_time": "2016-05-15 19:59:40.241000+00:00",
+      "md5": "2ef006f1100316736c82b2b08d5ff94e",
+      "sha256": "",
+      "size": 511138,
+      "full_name": "bioconda/bwa/0.7.13/linux-64/bwa-0.7.13-1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.13-1.tar.bz2",
+      "type": "conda",
+      "version": "0.7.13",
+      "ndownloads": 4196,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "specs": [],
+            "name": "zlib"
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.7.13-1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "MIT",
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "zlib"
+        ],
+        "build": "1",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2016-05-15 19:59:47.708000+00:00",
+      "md5": "8117998645224e58cc681177da0cfb46",
+      "sha256": "",
+      "size": 183070,
+      "full_name": "bioconda/bwa/0.7.13/osx-64/bwa-0.7.13-1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.7.13-1.tar.bz2",
+      "type": "conda",
+      "version": "0.7.13",
+      "ndownloads": 5046,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.7.3a-ha441bb4_3.tar.bz2",
+      "attrs": {
+        "build_number": 3,
+        "license": "MIT",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "ha441bb4_3",
+        "timestamp": 1549234649578,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2019-02-03 22:57:40.886000+00:00",
+      "md5": "f5d657bc97053bcdd065faa86e39ac16",
+      "sha256": "",
+      "size": 144439,
+      "full_name": "bioconda/bwa/0.7.3a/osx-64/bwa-0.7.3a-ha441bb4_3.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.7.3a-ha441bb4_3.tar.bz2",
+      "type": "conda",
+      "version": "0.7.3a",
+      "ndownloads": 154,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "7.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.4-h84994c4_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "MIT",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=7.3.0",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h84994c4_1",
+        "timestamp": 1549234590834,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2019-02-03 22:57:53.294000+00:00",
+      "md5": "1f835fa8929d562183b9ea2b2397f9e7",
+      "sha256": "",
+      "size": 407345,
+      "full_name": "bioconda/bwa/0.7.4/linux-64/bwa-0.7.4-h84994c4_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.4-h84994c4_1.tar.bz2",
+      "type": "conda",
+      "version": "0.7.4",
+      "ndownloads": 609,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "perl",
+            "specs": []
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.7.17-ha441bb4_4.tar.bz2",
+      "attrs": {
+        "build_number": 4,
+        "license": "GPL3",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "perl",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "ha441bb4_4",
+        "timestamp": 1549234732433,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2019-02-03 22:59:11.701000+00:00",
+      "md5": "125d0dc42198a2ae5e5c63023fd9be71",
+      "sha256": "",
+      "size": 189546,
+      "full_name": "bioconda/bwa/0.7.17/osx-64/bwa-0.7.17-ha441bb4_4.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.7.17-ha441bb4_4.tar.bz2",
+      "type": "conda",
+      "version": "0.7.17",
+      "ndownloads": 10310,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.7.4-ha441bb4_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "MIT",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "ha441bb4_1",
+        "timestamp": 1549234819954,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2019-02-03 23:00:30.914000+00:00",
+      "md5": "cf909b252928201f809a9f2ef8a219b8",
+      "sha256": "",
+      "size": 145155,
+      "full_name": "bioconda/bwa/0.7.4/osx-64/bwa-0.7.4-ha441bb4_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.7.4-ha441bb4_1.tar.bz2",
+      "type": "conda",
+      "version": "0.7.4",
+      "ndownloads": 335,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.7.8-ha441bb4_3.tar.bz2",
+      "attrs": {
+        "build_number": 3,
+        "license": "MIT",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "ha441bb4_3",
+        "timestamp": 1549234904988,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2019-02-03 23:01:56.162000+00:00",
+      "md5": "2834b59f5d4dd54281bf647c84210b52",
+      "sha256": "",
+      "size": 164736,
+      "full_name": "bioconda/bwa/0.7.8/osx-64/bwa-0.7.8-ha441bb4_3.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.7.8-ha441bb4_3.tar.bz2",
+      "type": "conda",
+      "version": "0.7.8",
+      "ndownloads": 170,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "7.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.8-h84994c4_3.tar.bz2",
+      "attrs": {
+        "build_number": 3,
+        "license": "MIT",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=7.3.0",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h84994c4_3",
+        "timestamp": 1549234866796,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2019-02-03 23:02:34.680000+00:00",
+      "md5": "e9f9ecc5769dd1135981932ea08fcfa7",
+      "sha256": "",
+      "size": 443259,
+      "full_name": "bioconda/bwa/0.7.8/linux-64/bwa-0.7.8-h84994c4_3.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.8-h84994c4_3.tar.bz2",
+      "type": "conda",
+      "version": "0.7.8",
+      "ndownloads": 649,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "7.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.3a-h84994c4_3.tar.bz2",
+      "attrs": {
+        "build_number": 3,
+        "license": "MIT",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=7.3.0",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h84994c4_3",
+        "timestamp": 1549235093751,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2019-02-03 23:06:15.197000+00:00",
+      "md5": "117ca506a0ce5340622d31993f3c82a8",
+      "sha256": "",
+      "size": 406028,
+      "full_name": "bioconda/bwa/0.7.3a/linux-64/bwa-0.7.3a-h84994c4_3.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.3a-h84994c4_3.tar.bz2",
+      "type": "conda",
+      "version": "0.7.3a",
+      "ndownloads": 498,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc",
+            "specs": []
+          },
+          {
+            "name": "zlib",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.7.8-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "MIT",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "libgcc",
+          "zlib"
+        ],
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "build": "0"
+      },
+      "upload_time": "2016-11-16 01:13:46.679000+00:00",
+      "md5": "f8be410981bb264e1fd096d6d14a5522",
+      "sha256": "",
+      "size": 161367,
+      "full_name": "bioconda/bwa/0.7.8/osx-64/bwa-0.7.8-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.7.8-0.tar.bz2",
+      "type": "conda",
+      "version": "0.7.8",
+      "ndownloads": 449,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                "==",
+                "1.2.11"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.7.3a-1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "MIT",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "zlib 1.2.11*"
+        ],
+        "build": "1",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2018-02-04 17:59:41.765000+00:00",
+      "md5": "024ac57b5d147abf59f841d8c414eefc",
+      "sha256": "",
+      "size": 143222,
+      "full_name": "bioconda/bwa/0.7.3a/osx-64/bwa-0.7.3a-1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.7.3a-1.tar.bz2",
+      "type": "conda",
+      "version": "0.7.3a",
+      "ndownloads": 209,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc",
+            "specs": []
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                "==",
+                "1.2.11"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.6.2-1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "MIT",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "libgcc",
+          "zlib 1.2.11*"
+        ],
+        "build": "1",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2018-02-11 22:37:20.951000+00:00",
+      "md5": "72d0765486799aee27c7d07686c03304",
+      "sha256": "",
+      "size": 122463,
+      "full_name": "bioconda/bwa/0.6.2/osx-64/bwa-0.6.2-1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.6.2-1.tar.bz2",
+      "type": "conda",
+      "version": "0.6.2",
+      "ndownloads": 4764,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc",
+            "specs": []
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                "==",
+                "1.2.8"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.3a-1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "MIT",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc",
+          "zlib 1.2.8*"
+        ],
+        "build": "1",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2018-02-14 10:31:09.906000+00:00",
+      "md5": "db72b0757cf092da5de2eb5d011199ca",
+      "sha256": "",
+      "size": 401768,
+      "full_name": "bioconda/bwa/0.7.3a/linux-64/bwa-0.7.3a-1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.3a-1.tar.bz2",
+      "type": "conda",
+      "version": "0.7.3a",
+      "ndownloads": 555,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc",
+            "specs": []
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                "==",
+                "1.2.8"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.6.2-1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "MIT",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc",
+          "zlib 1.2.8*"
+        ],
+        "build": "1",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2018-02-14 10:36:16.740000+00:00",
+      "md5": "6c3c5a6fff2fcae961aa06c1e97ba20e",
+      "sha256": "",
+      "size": 332375,
+      "full_name": "bioconda/bwa/0.6.2/linux-64/bwa-0.6.2-1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.6.2-1.tar.bz2",
+      "type": "conda",
+      "version": "0.6.2",
+      "ndownloads": 576,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc",
+            "specs": []
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                "==",
+                "1.2.8"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.8-1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "MIT",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc",
+          "zlib 1.2.8*"
+        ],
+        "build": "1",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2018-02-14 10:41:23.429000+00:00",
+      "md5": "2e850c9f361525908f940c9f5eb93c01",
+      "sha256": "",
+      "size": 439328,
+      "full_name": "bioconda/bwa/0.7.8/linux-64/bwa-0.7.8-1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.8-1.tar.bz2",
+      "type": "conda",
+      "version": "0.7.8",
+      "ndownloads": 622,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc",
+            "specs": []
+          },
+          {
+            "name": "perl",
+            "specs": [
+              [
+                "==",
+                "5.22.0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                "==",
+                "1.2.11"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.17-pl5.22.0_2.tar.bz2",
+      "attrs": {
+        "build_number": 2,
+        "license": "GPL3",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc",
+          "perl 5.22.0*",
+          "zlib 1.2.11*"
+        ],
+        "build": "pl5.22.0_2",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2018-02-14 14:04:27.802000+00:00",
+      "md5": "7d1801f2f52457e25910a46e49a709de",
+      "sha256": "",
+      "size": 514097,
+      "full_name": "bioconda/bwa/0.7.17/linux-64/bwa-0.7.17-pl5.22.0_2.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.17-pl5.22.0_2.tar.bz2",
+      "type": "conda",
+      "version": "0.7.17",
+      "ndownloads": 53398,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.7.8-ha92aebf_2.tar.bz2",
+      "attrs": {
+        "build_number": 2,
+        "license": "MIT",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "ha92aebf_2",
+        "timestamp": 1529863952829,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2018-06-24 18:12:40.817000+00:00",
+      "md5": "d24cbfe0c213563a1657ba565d67151e",
+      "sha256": "",
+      "size": 164008,
+      "full_name": "bioconda/bwa/0.7.8/osx-64/bwa-0.7.8-ha92aebf_2.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.7.8-ha92aebf_2.tar.bz2",
+      "type": "conda",
+      "version": "0.7.8",
+      "ndownloads": 4725,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.7.3a-ha92aebf_2.tar.bz2",
+      "attrs": {
+        "build_number": 2,
+        "license": "MIT",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "ha92aebf_2",
+        "timestamp": 1529864040681,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2018-06-24 18:14:08.398000+00:00",
+      "md5": "8f86d5ff78e56e7dcb6cc3d59d970c54",
+      "sha256": "",
+      "size": 143725,
+      "full_name": "bioconda/bwa/0.7.3a/osx-64/bwa-0.7.3a-ha92aebf_2.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.7.3a-ha92aebf_2.tar.bz2",
+      "type": "conda",
+      "version": "0.7.3a",
+      "ndownloads": 1126,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "4.9"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.5.9-ha92aebf_2.tar.bz2",
+      "attrs": {
+        "build_number": 2,
+        "license": "MIT",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=4.9",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "ha92aebf_2",
+        "timestamp": 1530404140983,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2018-07-01 00:16:55.342000+00:00",
+      "md5": "60031be8ccd418565902307ed9f4ffd2",
+      "sha256": "",
+      "size": 296163,
+      "full_name": "bioconda/bwa/0.5.9/linux-64/bwa-0.5.9-ha92aebf_2.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.5.9-ha92aebf_2.tar.bz2",
+      "type": "conda",
+      "version": "0.5.9",
+      "ndownloads": 1365,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc",
+            "specs": []
+          },
+          {
+            "name": "zlib",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.6.2-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "MIT",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc",
+          "zlib"
+        ],
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "build": "0"
+      },
+      "upload_time": "2016-11-10 07:13:57.836000+00:00",
+      "md5": "c37e2c9c36d8f711c45d85a6d4855075",
+      "sha256": "",
+      "size": 329887,
+      "full_name": "bioconda/bwa/0.6.2/linux-64/bwa-0.6.2-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.6.2-0.tar.bz2",
+      "type": "conda",
+      "version": "0.6.2",
+      "ndownloads": 1144,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc",
+            "specs": []
+          },
+          {
+            "name": "zlib",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.6.2-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "MIT",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "libgcc",
+          "zlib"
+        ],
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "build": "0"
+      },
+      "upload_time": "2016-11-10 07:23:25.546000+00:00",
+      "md5": "7ae3062ed5497cfac05b96e0f6552352",
+      "sha256": "",
+      "size": 120771,
+      "full_name": "bioconda/bwa/0.6.2/osx-64/bwa-0.6.2-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.6.2-0.tar.bz2",
+      "type": "conda",
+      "version": "0.6.2",
+      "ndownloads": 441,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "zlib",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.15-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "MIT",
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "zlib"
+        ],
+        "build": "0",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2016-06-07 22:34:22.047000+00:00",
+      "md5": "b9c28186170d417dbd6276b3b609b6a4",
+      "sha256": "",
+      "size": 511017,
+      "full_name": "bioconda/bwa/0.7.15/linux-64/bwa-0.7.15-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.15-0.tar.bz2",
+      "type": "conda",
+      "version": "0.7.15",
+      "ndownloads": 14872,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "specs": [],
+            "name": "libgcc"
+          },
+          {
+            "specs": [],
+            "name": "zlib"
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.8-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "MIT",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc",
+          "zlib"
+        ],
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "build": "0"
+      },
+      "upload_time": "2016-11-15 23:36:11.132000+00:00",
+      "md5": "f061b07bd7af3db807117a0f873948e1",
+      "sha256": "",
+      "size": 437091,
+      "full_name": "bioconda/bwa/0.7.8/linux-64/bwa-0.7.8-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.8-0.tar.bz2",
+      "type": "conda",
+      "version": "0.7.8",
+      "ndownloads": 1466,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc",
+            "specs": []
+          },
+          {
+            "name": "zlib",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.5.9-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "MIT",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc",
+          "zlib"
+        ],
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "build": "0"
+      },
+      "upload_time": "2016-11-16 08:47:19.780000+00:00",
+      "md5": "c7baf55f724b04e489b1e7f5add029b5",
+      "sha256": "",
+      "size": 293213,
+      "full_name": "bioconda/bwa/0.5.9/linux-64/bwa-0.5.9-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.5.9-0.tar.bz2",
+      "type": "conda",
+      "version": "0.5.9",
+      "ndownloads": 1631,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc",
+            "specs": []
+          },
+          {
+            "name": "zlib",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.5.9-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "MIT",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "libgcc",
+          "zlib"
+        ],
+        "build": "0",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2016-11-16 08:58:27.430000+00:00",
+      "md5": "db55d0e6af7e4683771832968dc86332",
+      "sha256": "",
+      "size": 107335,
+      "full_name": "bioconda/bwa/0.5.9/osx-64/bwa-0.5.9-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.5.9-0.tar.bz2",
+      "type": "conda",
+      "version": "0.5.9",
+      "ndownloads": 427,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "specs": [],
+            "name": "zlib"
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.7.15-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "MIT",
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "zlib"
+        ],
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "build": "0"
+      },
+      "upload_time": "2016-06-07 22:38:36.410000+00:00",
+      "md5": "afa5e3c160945eae4d9f1d020a6aa865",
+      "sha256": "",
+      "size": 183201,
+      "full_name": "bioconda/bwa/0.7.15/osx-64/bwa-0.7.15-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.7.15-0.tar.bz2",
+      "type": "conda",
+      "version": "0.7.15",
+      "ndownloads": 1498,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.7.3a-ha441bb4_4.tar.bz2",
+      "attrs": {
+        "build_number": 4,
+        "license": "MIT",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "ha441bb4_4",
+        "timestamp": 1550040009096,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2019-02-13 06:40:18.683000+00:00",
+      "md5": "eec17bb1ca48d8138357cdf6342c5208",
+      "sha256": "",
+      "size": 148686,
+      "full_name": "bioconda/bwa/0.7.3a/osx-64/bwa-0.7.3a-ha441bb4_4.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.7.3a-ha441bb4_4.tar.bz2",
+      "type": "conda",
+      "version": "0.7.3a",
+      "ndownloads": 203,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "7.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.3a-h84994c4_4.tar.bz2",
+      "attrs": {
+        "build_number": 4,
+        "license": "MIT",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=7.3.0",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h84994c4_4",
+        "timestamp": 1550040171370,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2019-02-13 06:44:12.305000+00:00",
+      "md5": "0a79954b4f18b445d5aa5c0aecc44c8f",
+      "sha256": "",
+      "size": 403358,
+      "full_name": "bioconda/bwa/0.7.3a/linux-64/bwa-0.7.3a-h84994c4_4.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.3a-h84994c4_4.tar.bz2",
+      "type": "conda",
+      "version": "0.7.3a",
+      "ndownloads": 2357,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "specs": [],
+            "name": "libgcc"
+          },
+          {
+            "specs": [],
+            "name": "zlib"
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.15-1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "MIT",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc",
+          "zlib"
+        ],
+        "build": "1",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2017-03-22 10:53:58.822000+00:00",
+      "md5": "b357591133b3fea2b94d6ffd97fde0cd",
+      "sha256": "",
+      "size": 509654,
+      "full_name": "bioconda/bwa/0.7.15/linux-64/bwa-0.7.15-1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.15-1.tar.bz2",
+      "type": "conda",
+      "version": "0.7.15",
+      "ndownloads": 60524,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "zlib",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.7.15-1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "MIT",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "zlib"
+        ],
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "build": "1"
+      },
+      "upload_time": "2017-03-22 10:52:55.159000+00:00",
+      "md5": "8da29186724715772d654ed982b24179",
+      "sha256": "",
+      "size": 192865,
+      "full_name": "bioconda/bwa/0.7.15/osx-64/bwa-0.7.15-1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.7.15-1.tar.bz2",
+      "type": "conda",
+      "version": "0.7.15",
+      "ndownloads": 7008,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "specs": [],
+            "name": "libgcc"
+          },
+          {
+            "specs": [],
+            "name": "zlib"
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.3a-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "MIT",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc",
+          "zlib"
+        ],
+        "build": "0",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2017-09-08 02:29:01.499000+00:00",
+      "md5": "8a7ce02f6863a7d24984ac9c162d874c",
+      "sha256": "",
+      "size": 401181,
+      "full_name": "bioconda/bwa/0.7.3a/linux-64/bwa-0.7.3a-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.3a-0.tar.bz2",
+      "type": "conda",
+      "version": "0.7.3a",
+      "ndownloads": 4307,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc",
+            "specs": []
+          },
+          {
+            "name": "zlib",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.7.3a-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "MIT",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "libgcc",
+          "zlib"
+        ],
+        "build": "0",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2017-09-08 02:56:46.314000+00:00",
+      "md5": "6442c5667f8e2eed8c6befbe89f58f87",
+      "sha256": "",
+      "size": 142868,
+      "full_name": "bioconda/bwa/0.7.3a/osx-64/bwa-0.7.3a-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.7.3a-0.tar.bz2",
+      "type": "conda",
+      "version": "0.7.3a",
+      "ndownloads": 444,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "perl",
+            "specs": [
+              [
+                "==",
+                "5.22.0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                "==",
+                "1.2.8"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.7.16-pl5.22.0_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL3",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "perl 5.22.0*",
+          "zlib 1.2.8*"
+        ],
+        "build": "pl5.22.0_0",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2017-09-14 01:37:14.245000+00:00",
+      "md5": "b74ebb4acfcee261b2519e649e13a397",
+      "sha256": "",
+      "size": 192434,
+      "full_name": "bioconda/bwa/0.7.16/osx-64/bwa-0.7.16-pl5.22.0_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.7.16-pl5.22.0_0.tar.bz2",
+      "type": "conda",
+      "version": "0.7.16",
+      "ndownloads": 5283,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "specs": [],
+            "name": "libgcc"
+          },
+          {
+            "specs": [
+              [
+                "==",
+                "5.22.0"
+              ]
+            ],
+            "name": "perl"
+          },
+          {
+            "specs": [
+              [
+                "==",
+                "1.2.8"
+              ]
+            ],
+            "name": "zlib"
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.16-pl5.22.0_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL3",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc",
+          "perl 5.22.0*",
+          "zlib 1.2.8*"
+        ],
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "build": "pl5.22.0_0"
+      },
+      "upload_time": "2017-09-14 00:46:44.140000+00:00",
+      "md5": "32d7a5486099effe6d58d69e6affe78f",
+      "sha256": "",
+      "size": 514069,
+      "full_name": "bioconda/bwa/0.7.16/linux-64/bwa-0.7.16-pl5.22.0_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.16-pl5.22.0_0.tar.bz2",
+      "type": "conda",
+      "version": "0.7.16",
+      "ndownloads": 6532,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc",
+            "specs": []
+          },
+          {
+            "name": "perl",
+            "specs": [
+              [
+                "==",
+                "5.22.0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                "==",
+                "1.2.8"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.17-pl5.22.0_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL3",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc",
+          "perl 5.22.0*",
+          "zlib 1.2.8*"
+        ],
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "build": "pl5.22.0_0"
+      },
+      "upload_time": "2017-11-08 15:58:24.015000+00:00",
+      "md5": "d39bcca15ba227d8a9e9274bdf2f41cb",
+      "sha256": "",
+      "size": 513911,
+      "full_name": "bioconda/bwa/0.7.17/linux-64/bwa-0.7.17-pl5.22.0_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.17-pl5.22.0_0.tar.bz2",
+      "type": "conda",
+      "version": "0.7.17",
+      "ndownloads": 4172,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "perl",
+            "specs": [
+              [
+                "==",
+                "5.22.0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                "==",
+                "1.2.8"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.7.17-pl5.22.0_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL3",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "perl 5.22.0*",
+          "zlib 1.2.8*"
+        ],
+        "build": "pl5.22.0_0",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2017-11-08 20:17:46.840000+00:00",
+      "md5": "8848a7e85f5aefdfb6fd76220f553011",
+      "sha256": "",
+      "size": 192400,
+      "full_name": "bioconda/bwa/0.7.17/osx-64/bwa-0.7.17-pl5.22.0_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.7.17-pl5.22.0_0.tar.bz2",
+      "type": "conda",
+      "version": "0.7.17",
+      "ndownloads": 804,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc",
+            "specs": []
+          },
+          {
+            "name": "perl",
+            "specs": [
+              [
+                "==",
+                "5.22.0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                "==",
+                "1.2.8"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.17-pl5.22.0_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "GPL3",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc",
+          "perl 5.22.0*",
+          "zlib 1.2.8*"
+        ],
+        "build": "pl5.22.0_1",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2018-01-27 00:34:13.894000+00:00",
+      "md5": "8d8d0ed772443091bde909c3999ddf04",
+      "sha256": "",
+      "size": 513477,
+      "full_name": "bioconda/bwa/0.7.17/linux-64/bwa-0.7.17-pl5.22.0_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.17-pl5.22.0_1.tar.bz2",
+      "type": "conda",
+      "version": "0.7.17",
+      "ndownloads": 3591,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc",
+            "specs": []
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                "==",
+                "1.2.11"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.5.9-1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "MIT",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "libgcc",
+          "zlib 1.2.11*"
+        ],
+        "build": "1",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2018-02-04 17:57:32.907000+00:00",
+      "md5": "22fdd83a852503afb7ada7d51182757b",
+      "sha256": "",
+      "size": 108911,
+      "full_name": "bioconda/bwa/0.5.9/osx-64/bwa-0.5.9-1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.5.9-1.tar.bz2",
+      "type": "conda",
+      "version": "0.5.9",
+      "ndownloads": 4740,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc",
+            "specs": []
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                "==",
+                "1.2.8"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.5.9-1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "MIT",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc",
+          "zlib 1.2.8*"
+        ],
+        "build": "1",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2018-02-14 10:26:02.344000+00:00",
+      "md5": "56bf00f54bafae2fed23db7a72f083c0",
+      "sha256": "",
+      "size": 295656,
+      "full_name": "bioconda/bwa/0.5.9/linux-64/bwa-0.5.9-1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.5.9-1.tar.bz2",
+      "type": "conda",
+      "version": "0.5.9",
+      "ndownloads": 678,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.7.4-ha92aebf_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "MIT",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "ha92aebf_0",
+        "timestamp": 1534523717939,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2018-08-17 16:35:27.295000+00:00",
+      "md5": "3bccdc2733ab0c71062e5155b7fbb28c",
+      "sha256": "",
+      "size": 144737,
+      "full_name": "bioconda/bwa/0.7.4/osx-64/bwa-0.7.4-ha92aebf_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.7.4-ha92aebf_0.tar.bz2",
+      "type": "conda",
+      "version": "0.7.4",
+      "ndownloads": 4763,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "perl",
+            "specs": [
+              [
+                "==",
+                "5.22.0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                "==",
+                "1.2.11"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.7.17-pl5.22.0_2.tar.bz2",
+      "attrs": {
+        "build_number": 2,
+        "license": "GPL3",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "perl 5.22.0*",
+          "zlib 1.2.11*"
+        ],
+        "build": "pl5.22.0_2",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2018-02-04 17:56:28.006000+00:00",
+      "md5": "49cba955b4f47156367952b46abb70e5",
+      "sha256": "",
+      "size": 188335,
+      "full_name": "bioconda/bwa/0.7.17/osx-64/bwa-0.7.17-pl5.22.0_2.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.7.17-pl5.22.0_2.tar.bz2",
+      "type": "conda",
+      "version": "0.7.17",
+      "ndownloads": 6138,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "4.9"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.8-ha92aebf_2.tar.bz2",
+      "attrs": {
+        "build_number": 2,
+        "license": "MIT",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=4.9",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "ha92aebf_2",
+        "timestamp": 1530403610460,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2018-07-01 00:08:15.451000+00:00",
+      "md5": "7145448d227a5c250967c3692c2d1657",
+      "sha256": "",
+      "size": 441807,
+      "full_name": "bioconda/bwa/0.7.8/linux-64/bwa-0.7.8-ha92aebf_2.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.8-ha92aebf_2.tar.bz2",
+      "type": "conda",
+      "version": "0.7.8",
+      "ndownloads": 900,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "perl",
+            "specs": [
+              [
+                "==",
+                "5.22.0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                "==",
+                "1.2.8"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.7.17-pl5.22.0_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "GPL3",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "perl 5.22.0*",
+          "zlib 1.2.8*"
+        ],
+        "build": "pl5.22.0_1",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2018-01-27 01:25:02.741000+00:00",
+      "md5": "b6d22c426005acfa212aba04b37f8851",
+      "sha256": "",
+      "size": 188008,
+      "full_name": "bioconda/bwa/0.7.17/osx-64/bwa-0.7.17-pl5.22.0_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.7.17-pl5.22.0_1.tar.bz2",
+      "type": "conda",
+      "version": "0.7.17",
+      "ndownloads": 273,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "4.9"
+              ]
+            ]
+          },
+          {
+            "name": "perl",
+            "specs": []
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.17-ha92aebf_3.tar.bz2",
+      "attrs": {
+        "build_number": 3,
+        "license": "GPL3",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=4.9",
+          "perl",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "ha92aebf_3",
+        "timestamp": 1529879727128,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2018-06-24 22:36:48.962000+00:00",
+      "md5": "49433424c378e0387a4697bdd596da3f",
+      "sha256": "",
+      "size": 519943,
+      "full_name": "bioconda/bwa/0.7.17/linux-64/bwa-0.7.17-ha92aebf_3.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.17-ha92aebf_3.tar.bz2",
+      "type": "conda",
+      "version": "0.7.17",
+      "ndownloads": 52556,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "perl",
+            "specs": []
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.7.17-ha92aebf_3.tar.bz2",
+      "attrs": {
+        "build_number": 3,
+        "license": "GPL3",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "perl",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "ha92aebf_3",
+        "timestamp": 1529863994077,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2018-06-24 18:13:27.131000+00:00",
+      "md5": "1b711685aabcab9174064a32d9f4dd63",
+      "sha256": "",
+      "size": 188834,
+      "full_name": "bioconda/bwa/0.7.17/osx-64/bwa-0.7.17-ha92aebf_3.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.7.17-ha92aebf_3.tar.bz2",
+      "type": "conda",
+      "version": "0.7.17",
+      "ndownloads": 13668,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": []
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.12-1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "MIT",
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [],
+        "build": "1",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2015-10-14 00:38:01.324000+00:00",
+      "md5": "a8b7ab9bf15249e2943a16504e6126dd",
+      "sha256": "",
+      "size": 518674,
+      "full_name": "bioconda/bwa/0.7.12/linux-64/bwa-0.7.12-1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.12-1.tar.bz2",
+      "type": "conda",
+      "version": "0.7.12",
+      "ndownloads": 38831,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "4.9"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.6.2-ha92aebf_2.tar.bz2",
+      "attrs": {
+        "build_number": 2,
+        "license": "MIT",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=4.9",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "ha92aebf_2",
+        "timestamp": 1530403795897,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2018-07-01 00:11:10.111000+00:00",
+      "md5": "610248d1043331b6a25a7d451672bdc9",
+      "sha256": "",
+      "size": 333900,
+      "full_name": "bioconda/bwa/0.6.2/linux-64/bwa-0.6.2-ha92aebf_2.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.6.2-ha92aebf_2.tar.bz2",
+      "type": "conda",
+      "version": "0.6.2",
+      "ndownloads": 1643,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "4.9"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.4-ha92aebf_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "MIT",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=4.9",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "ha92aebf_0",
+        "timestamp": 1534523866294,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2018-08-17 16:39:02.530000+00:00",
+      "md5": "cbc393e242e7ac78757017e89ff06e9a",
+      "sha256": "",
+      "size": 406408,
+      "full_name": "bioconda/bwa/0.7.4/linux-64/bwa-0.7.4-ha92aebf_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.4-ha92aebf_0.tar.bz2",
+      "type": "conda",
+      "version": "0.7.4",
+      "ndownloads": 736,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "7.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "perl",
+            "specs": []
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.17-h84994c4_4.tar.bz2",
+      "attrs": {
+        "build_number": 4,
+        "license": "GPL3",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=7.3.0",
+          "perl",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h84994c4_4",
+        "timestamp": 1549234340510,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2019-02-03 22:54:02.340000+00:00",
+      "md5": "30077708dca0c6b19adf23b8dd4a2aad",
+      "sha256": "",
+      "size": 521092,
+      "full_name": "bioconda/bwa/0.7.17/linux-64/bwa-0.7.17-h84994c4_4.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.17-h84994c4_4.tar.bz2",
+      "type": "conda",
+      "version": "0.7.17",
+      "ndownloads": 12590,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "7.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "perl",
+            "specs": []
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.17-h84994c4_5.tar.bz2",
+      "attrs": {
+        "build_number": 5,
+        "license": "GPL3",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=7.3.0",
+          "perl",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h84994c4_5",
+        "timestamp": 1550025994501,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2019-02-13 02:48:02.168000+00:00",
+      "md5": "261ed7fb61c36e91f00622a6ab1e5282",
+      "sha256": "",
+      "size": 513036,
+      "full_name": "bioconda/bwa/0.7.17/linux-64/bwa-0.7.17-h84994c4_5.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.17-h84994c4_5.tar.bz2",
+      "type": "conda",
+      "version": "0.7.17",
+      "ndownloads": 35282,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "perl",
+            "specs": []
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.7.17-ha441bb4_5.tar.bz2",
+      "attrs": {
+        "build_number": 5,
+        "license": "GPL3",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "perl",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "ha441bb4_5",
+        "timestamp": 1550025824135,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2019-02-13 02:44:01.332000+00:00",
+      "md5": "03d167b0d70937d4373c75273c6f1ae0",
+      "sha256": "",
+      "size": 195129,
+      "full_name": "bioconda/bwa/0.7.17/osx-64/bwa-0.7.17-ha441bb4_5.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.7.17-ha441bb4_5.tar.bz2",
+      "type": "conda",
+      "version": "0.7.17",
+      "ndownloads": 12746,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.7.4-h2573ce8_2.tar.bz2",
+      "attrs": {
+        "build_number": 2,
+        "license": "MIT",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h2573ce8_2",
+        "timestamp": 1564585986182,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2019-07-31 15:13:22.431000+00:00",
+      "md5": "44c30ad654bd57deee42028f914b2279",
+      "sha256": "",
+      "size": 158054,
+      "full_name": "bioconda/bwa/0.7.4/osx-64/bwa-0.7.4-h2573ce8_2.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.7.4-h2573ce8_2.tar.bz2",
+      "type": "conda",
+      "version": "0.7.4",
+      "ndownloads": 159,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.7.8-h2573ce8_4.tar.bz2",
+      "attrs": {
+        "build_number": 4,
+        "license": "MIT",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h2573ce8_4",
+        "timestamp": 1564586084765,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2019-07-31 15:15:01.359000+00:00",
+      "md5": "acb0bc5411b85d3c2dc2a3846b671874",
+      "sha256": "",
+      "size": 167474,
+      "full_name": "bioconda/bwa/0.7.8/osx-64/bwa-0.7.8-h2573ce8_4.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.7.8-h2573ce8_4.tar.bz2",
+      "type": "conda",
+      "version": "0.7.8",
+      "ndownloads": 152,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "perl",
+            "specs": []
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.7.17-h2573ce8_6.tar.bz2",
+      "attrs": {
+        "build_number": 6,
+        "license": "GPL3",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "perl",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h2573ce8_6",
+        "timestamp": 1564586187055,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2019-07-31 15:16:53.163000+00:00",
+      "md5": "d5d12e0e208834d1c742ecb6d5fb575a",
+      "sha256": "",
+      "size": 207729,
+      "full_name": "bioconda/bwa/0.7.17/osx-64/bwa-0.7.17-h2573ce8_6.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.7.17-h2573ce8_6.tar.bz2",
+      "type": "conda",
+      "version": "0.7.17",
+      "ndownloads": 11583,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "7.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.8-hed695b0_4.tar.bz2",
+      "attrs": {
+        "build_number": 4,
+        "license": "MIT",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=7.3.0",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "hed695b0_4",
+        "timestamp": 1564587698465,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2019-07-31 15:43:26.958000+00:00",
+      "md5": "baafa276715f7f4a9ca429506560c48c",
+      "sha256": "",
+      "size": 149380,
+      "full_name": "bioconda/bwa/0.7.8/linux-64/bwa-0.7.8-hed695b0_4.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.8-hed695b0_4.tar.bz2",
+      "type": "conda",
+      "version": "0.7.8",
+      "ndownloads": 465,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "7.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "perl",
+            "specs": []
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.17-hed695b0_6.tar.bz2",
+      "attrs": {
+        "build_number": 6,
+        "license": "GPL3",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=7.3.0",
+          "perl",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "hed695b0_6",
+        "timestamp": 1564587961884,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2019-07-31 15:47:58.644000+00:00",
+      "md5": "05efc38289118ac23dcd31a64e07d921",
+      "sha256": "",
+      "size": 526550,
+      "full_name": "bioconda/bwa/0.7.17/linux-64/bwa-0.7.17-hed695b0_6.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.17-hed695b0_6.tar.bz2",
+      "type": "conda",
+      "version": "0.7.17",
+      "ndownloads": 24067,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "7.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.4-hed695b0_2.tar.bz2",
+      "attrs": {
+        "build_number": 2,
+        "license": "MIT",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=7.3.0",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "hed695b0_2",
+        "timestamp": 1564588228940,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2019-07-31 15:52:18.257000+00:00",
+      "md5": "28e7da467eb764b772ebccffa20ffeca",
+      "sha256": "",
+      "size": 145345,
+      "full_name": "bioconda/bwa/0.7.4/linux-64/bwa-0.7.4-hed695b0_2.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.4-hed695b0_2.tar.bz2",
+      "type": "conda",
+      "version": "0.7.4",
+      "ndownloads": 494,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "7.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.4-hed695b0_3.tar.bz2",
+      "attrs": {
+        "build_number": 3,
+        "license": "MIT",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=7.3.0",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "hed695b0_3",
+        "timestamp": 1572099597000,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2019-10-26 14:21:50.892000+00:00",
+      "md5": "1bd2659a9cbf103a77f924764787d02a",
+      "sha256": "",
+      "size": 145351,
+      "full_name": "bioconda/bwa/0.7.4/linux-64/bwa-0.7.4-hed695b0_3.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.4-hed695b0_3.tar.bz2",
+      "type": "conda",
+      "version": "0.7.4",
+      "ndownloads": 568,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "7.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.8-hed695b0_5.tar.bz2",
+      "attrs": {
+        "build_number": 5,
+        "license": "MIT",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=7.3.0",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "hed695b0_5",
+        "timestamp": 1572117637379,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2019-10-26 19:22:32.095000+00:00",
+      "md5": "f61712c8f1eeecedd4214f29eb6ec183",
+      "sha256": "",
+      "size": 149381,
+      "full_name": "bioconda/bwa/0.7.8/linux-64/bwa-0.7.8-hed695b0_5.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.8-hed695b0_5.tar.bz2",
+      "type": "conda",
+      "version": "0.7.8",
+      "ndownloads": 888,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.7.8-h2573ce8_5.tar.bz2",
+      "attrs": {
+        "build_number": 5,
+        "license": "MIT",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h2573ce8_5",
+        "timestamp": 1572342370736,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2019-10-29 09:46:27.443000+00:00",
+      "md5": "1bbb5003a31e08ca6e4072fd29eaea22",
+      "sha256": "",
+      "size": 167715,
+      "full_name": "bioconda/bwa/0.7.8/osx-64/bwa-0.7.8-h2573ce8_5.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.7.8-h2573ce8_5.tar.bz2",
+      "type": "conda",
+      "version": "0.7.8",
+      "ndownloads": 169,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.7.4-h2573ce8_3.tar.bz2",
+      "attrs": {
+        "build_number": 3,
+        "license": "MIT",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h2573ce8_3",
+        "timestamp": 1572342461082,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2019-10-29 09:47:57.738000+00:00",
+      "md5": "63be643fad3f104ba1654a8f02b54342",
+      "sha256": "",
+      "size": 158212,
+      "full_name": "bioconda/bwa/0.7.4/osx-64/bwa-0.7.4-h2573ce8_3.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.7.4-h2573ce8_3.tar.bz2",
+      "type": "conda",
+      "version": "0.7.4",
+      "ndownloads": 158,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "7.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "perl",
+            "specs": []
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.17-hed695b0_7.tar.bz2",
+      "attrs": {
+        "build_number": 7,
+        "license": "GPL3",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=7.3.0",
+          "perl",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "hed695b0_7",
+        "timestamp": 1576767109213,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2019-12-25 15:37:54.062000+00:00",
+      "md5": "6d49095f6313e395d6cee66d32259f1b",
+      "sha256": "",
+      "size": 535987,
+      "full_name": "bioconda/bwa/0.7.17/linux-64/bwa-0.7.17-hed695b0_7.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.17-hed695b0_7.tar.bz2",
+      "type": "conda",
+      "version": "0.7.17",
+      "ndownloads": 124018,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "perl",
+            "specs": []
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.7.17-h2573ce8_7.tar.bz2",
+      "attrs": {
+        "build_number": 7,
+        "license": "GPL3",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "perl",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h2573ce8_7",
+        "timestamp": 1576767559673,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2019-12-25 15:37:56.052000+00:00",
+      "md5": "1054985671cc1a95124bc585d8d450c6",
+      "sha256": "",
+      "size": 217288,
+      "full_name": "bioconda/bwa/0.7.17/osx-64/bwa-0.7.17-h2573ce8_7.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.7.17-h2573ce8_7.tar.bz2",
+      "type": "conda",
+      "version": "0.7.17",
+      "ndownloads": 13725,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "7.5.0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.3a-hed695b0_5.tar.bz2",
+      "attrs": {
+        "build_number": 5,
+        "license": "MIT",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=7.5.0",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "hed695b0_5",
+        "timestamp": 1593752852359,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2020-07-03 05:09:47.218000+00:00",
+      "md5": "d7c4933ab806fa4e3553069fc3556fea",
+      "sha256": "",
+      "size": 403613,
+      "full_name": "bioconda/bwa/0.7.3a/linux-64/bwa-0.7.3a-hed695b0_5.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.3a-hed695b0_5.tar.bz2",
+      "type": "conda",
+      "version": "0.7.3a",
+      "ndownloads": 459,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.7.3a-hbbe82c9_5.tar.bz2",
+      "attrs": {
+        "build_number": 5,
+        "license": "MIT",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "hbbe82c9_5",
+        "timestamp": 1594329727077,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2020-07-09 21:22:31.723000+00:00",
+      "md5": "60b798d11522ebd8fefe680c8a8213f5",
+      "sha256": "",
+      "size": 147318,
+      "full_name": "bioconda/bwa/0.7.3a/osx-64/bwa-0.7.3a-hbbe82c9_5.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.7.3a-hbbe82c9_5.tar.bz2",
+      "type": "conda",
+      "version": "0.7.3a",
+      "ndownloads": 3802,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.7.4-h188c3c3_4.tar.bz2",
+      "attrs": {
+        "build_number": 4,
+        "license": "MIT",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h188c3c3_4",
+        "timestamp": 1616669015092,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2021-03-25 10:44:06.300000+00:00",
+      "md5": "c608d0487d6a7c97372c423635cdf81c",
+      "sha256": "",
+      "size": 157215,
+      "full_name": "bioconda/bwa/0.7.4/osx-64/bwa-0.7.4-h188c3c3_4.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.7.4-h188c3c3_4.tar.bz2",
+      "type": "conda",
+      "version": "0.7.4",
+      "ndownloads": 151,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.7.3a-h188c3c3_6.tar.bz2",
+      "attrs": {
+        "build_number": 6,
+        "license": "MIT",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h188c3c3_6",
+        "timestamp": 1616669227805,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2021-03-25 10:47:39.308000+00:00",
+      "md5": "1287c31a185c57eebb31219cba1e4fef",
+      "sha256": "",
+      "size": 147698,
+      "full_name": "bioconda/bwa/0.7.3a/osx-64/bwa-0.7.3a-h188c3c3_6.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.7.3a-h188c3c3_6.tar.bz2",
+      "type": "conda",
+      "version": "0.7.3a",
+      "ndownloads": 164,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.7.8-h188c3c3_6.tar.bz2",
+      "attrs": {
+        "build_number": 6,
+        "license": "MIT",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h188c3c3_6",
+        "timestamp": 1616669431662,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2021-03-25 10:51:02.687000+00:00",
+      "md5": "7a3a330c9c8e1b97f094d3345f58f1b5",
+      "sha256": "",
+      "size": 164634,
+      "full_name": "bioconda/bwa/0.7.8/osx-64/bwa-0.7.8-h188c3c3_6.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.7.8-h188c3c3_6.tar.bz2",
+      "type": "conda",
+      "version": "0.7.8",
+      "ndownloads": 170,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "9.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.8-h5bf99c6_6.tar.bz2",
+      "attrs": {
+        "build_number": 6,
+        "license": "MIT",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=9.3.0",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h5bf99c6_6",
+        "timestamp": 1616697607156,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2021-03-25 18:42:52.308000+00:00",
+      "md5": "2c2ef3f9b79a89ca0b67158e3ab34b68",
+      "sha256": "",
+      "size": 148971,
+      "full_name": "bioconda/bwa/0.7.8/linux-64/bwa-0.7.8-h5bf99c6_6.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.8-h5bf99c6_6.tar.bz2",
+      "type": "conda",
+      "version": "0.7.8",
+      "ndownloads": 541,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "9.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "perl",
+            "specs": []
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.17-h5bf99c6_8.tar.bz2",
+      "attrs": {
+        "build_number": 8,
+        "license": "GPL3",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=9.3.0",
+          "perl",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h5bf99c6_8",
+        "timestamp": 1616698023115,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2021-03-25 18:49:50.359000+00:00",
+      "md5": "296699e49a5c7d784cbe9dd788848fb5",
+      "sha256": "",
+      "size": 622868,
+      "full_name": "bioconda/bwa/0.7.17/linux-64/bwa-0.7.17-h5bf99c6_8.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.17-h5bf99c6_8.tar.bz2",
+      "type": "conda",
+      "version": "0.7.17",
+      "ndownloads": 195024,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "9.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.4-h5bf99c6_4.tar.bz2",
+      "attrs": {
+        "build_number": 4,
+        "license": "MIT",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=9.3.0",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h5bf99c6_4",
+        "timestamp": 1616698440674,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2021-03-25 18:56:43.712000+00:00",
+      "md5": "6061060ba7a0cab2991ad4886e397590",
+      "sha256": "",
+      "size": 143413,
+      "full_name": "bioconda/bwa/0.7.4/linux-64/bwa-0.7.4-h5bf99c6_4.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.4-h5bf99c6_4.tar.bz2",
+      "type": "conda",
+      "version": "0.7.4",
+      "ndownloads": 478,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "9.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.3a-h5bf99c6_6.tar.bz2",
+      "attrs": {
+        "build_number": 6,
+        "license": "MIT",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=9.3.0",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h5bf99c6_6",
+        "timestamp": 1616698852781,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2021-03-25 19:03:35.718000+00:00",
+      "md5": "853dd1bd3776605b2902756682592404",
+      "sha256": "",
+      "size": 468713,
+      "full_name": "bioconda/bwa/0.7.3a/linux-64/bwa-0.7.3a-h5bf99c6_6.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.3a-h5bf99c6_6.tar.bz2",
+      "type": "conda",
+      "version": "0.7.3a",
+      "ndownloads": 438,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "perl",
+            "specs": []
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.7.17-h188c3c3_8.tar.bz2",
+      "attrs": {
+        "build_number": 8,
+        "license": "GPL3",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "perl",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h188c3c3_8",
+        "timestamp": 1617232355828,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2021-03-31 23:13:16.474000+00:00",
+      "md5": "1df2b5170483aeab2a8a6148ac305e1b",
+      "sha256": "",
+      "size": 213447,
+      "full_name": "bioconda/bwa/0.7.17/osx-64/bwa-0.7.17-h188c3c3_8.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.7.17-h188c3c3_8.tar.bz2",
+      "type": "conda",
+      "version": "0.7.17",
+      "ndownloads": 17859,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libzlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.7.3a-h1f540d2_7.tar.bz2",
+      "attrs": {
+        "build_number": 7,
+        "license": "MIT",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "libzlib >=1.2.11,<1.3.0a0",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h1f540d2_7",
+        "timestamp": 1645504243229,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2022-02-22 04:31:27.639000+00:00",
+      "md5": "121766dfa1bf0d4d9135da614baf212e",
+      "sha256": "",
+      "size": 147008,
+      "full_name": "bioconda/bwa/0.7.3a/osx-64/bwa-0.7.3a-h1f540d2_7.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.7.3a-h1f540d2_7.tar.bz2",
+      "type": "conda",
+      "version": "0.7.3a",
+      "ndownloads": 126,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libzlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.7.8-h1f540d2_7.tar.bz2",
+      "attrs": {
+        "build_number": 7,
+        "license": "MIT",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "libzlib >=1.2.11,<1.3.0a0",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h1f540d2_7",
+        "timestamp": 1645504548575,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2022-02-22 04:36:32.573000+00:00",
+      "md5": "e40172e838220a289eac897d52e914c8",
+      "sha256": "",
+      "size": 170589,
+      "full_name": "bioconda/bwa/0.7.8/osx-64/bwa-0.7.8-h1f540d2_7.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.7.8-h1f540d2_7.tar.bz2",
+      "type": "conda",
+      "version": "0.7.8",
+      "ndownloads": 128,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libzlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "perl",
+            "specs": []
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.7.17-h1f540d2_9.tar.bz2",
+      "attrs": {
+        "build_number": 9,
+        "license": "GPL3",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "libzlib >=1.2.11,<1.3.0a0",
+          "perl",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h1f540d2_9",
+        "timestamp": 1645504849765,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2022-02-22 04:41:35.252000+00:00",
+      "md5": "85c046f232fb74aff6d7b512c66d6922",
+      "sha256": "",
+      "size": 225036,
+      "full_name": "bioconda/bwa/0.7.17/osx-64/bwa-0.7.17-h1f540d2_9.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.7.17-h1f540d2_9.tar.bz2",
+      "type": "conda",
+      "version": "0.7.17",
+      "ndownloads": 32473,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libzlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.7.4-h1f540d2_5.tar.bz2",
+      "attrs": {
+        "build_number": 5,
+        "license": "MIT",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "libzlib >=1.2.11,<1.3.0a0",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h1f540d2_5",
+        "timestamp": 1645505155243,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2022-02-22 04:46:39.354000+00:00",
+      "md5": "97f40c0ebc03c874c27ff822b7954b8f",
+      "sha256": "",
+      "size": 165791,
+      "full_name": "bioconda/bwa/0.7.4/osx-64/bwa-0.7.4-h1f540d2_5.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.7.4-h1f540d2_5.tar.bz2",
+      "type": "conda",
+      "version": "0.7.4",
+      "ndownloads": 152,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "10.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "libzlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "perl",
+            "specs": []
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.17-h7132678_9.tar.bz2",
+      "attrs": {
+        "build_number": 9,
+        "license": "GPL3",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=10.3.0",
+          "libzlib >=1.2.11,<1.3.0a0",
+          "perl",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h7132678_9",
+        "timestamp": 1645541435255,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2022-02-22 14:54:16.817000+00:00",
+      "md5": "c167f9d48bdec8e91adab782080d0242",
+      "sha256": "",
+      "size": 191334,
+      "full_name": "bioconda/bwa/0.7.17/linux-64/bwa-0.7.17-h7132678_9.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.17-h7132678_9.tar.bz2",
+      "type": "conda",
+      "version": "0.7.17",
+      "ndownloads": 311870,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "10.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "libzlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.4-h7132678_5.tar.bz2",
+      "attrs": {
+        "build_number": 5,
+        "license": "MIT",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=10.3.0",
+          "libzlib >=1.2.11,<1.3.0a0",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h7132678_5",
+        "timestamp": 1645541996290,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2022-02-22 15:03:35.532000+00:00",
+      "md5": "9517ceecd92d289c7e611a810f3c8284",
+      "sha256": "",
+      "size": 141885,
+      "full_name": "bioconda/bwa/0.7.4/linux-64/bwa-0.7.4-h7132678_5.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.4-h7132678_5.tar.bz2",
+      "type": "conda",
+      "version": "0.7.4",
+      "ndownloads": 584,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "10.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "libzlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.8-h7132678_7.tar.bz2",
+      "attrs": {
+        "build_number": 7,
+        "license": "MIT",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=10.3.0",
+          "libzlib >=1.2.11,<1.3.0a0",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h7132678_7",
+        "timestamp": 1645542556149,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2022-02-22 15:12:54.515000+00:00",
+      "md5": "2c36fa74d2dc86cb90431614ff19197f",
+      "sha256": "",
+      "size": 145866,
+      "full_name": "bioconda/bwa/0.7.8/linux-64/bwa-0.7.8-h7132678_7.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.8-h7132678_7.tar.bz2",
+      "type": "conda",
+      "version": "0.7.8",
+      "ndownloads": 438,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "10.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "libzlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.3a-h7132678_7.tar.bz2",
+      "attrs": {
+        "build_number": 7,
+        "license": "MIT",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=10.3.0",
+          "libzlib >=1.2.11,<1.3.0a0",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h7132678_7",
+        "timestamp": 1645543115474,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2022-02-22 15:22:14.785000+00:00",
+      "md5": "fbc4d9b3047011eba8219b9247940c57",
+      "sha256": "",
+      "size": 466349,
+      "full_name": "bioconda/bwa/0.7.3a/linux-64/bwa-0.7.3a-h7132678_7.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.3a-h7132678_7.tar.bz2",
+      "type": "conda",
+      "version": "0.7.3a",
+      "ndownloads": 464,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.17-h7132678_10.tar.bz2",
+      "attrs": {
+        "build_number": 10,
+        "license": "GPL3",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=12",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "perl",
+          "zlib >=1.2.13,<1.3.0a0"
+        ],
+        "build": "h7132678_10",
+        "timestamp": 1683825935509,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2023-05-11 17:27:16.889000+00:00",
+      "md5": "76c984fcd61196fee3b297cd33f42706",
+      "sha256": "",
+      "size": 192719,
+      "full_name": "bioconda/bwa/0.7.17/linux-64/bwa-0.7.17-h7132678_10.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.17-h7132678_10.tar.bz2",
+      "type": "conda",
+      "version": "0.7.17",
+      "ndownloads": 11610,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.8-h7132678_8.tar.bz2",
+      "attrs": {
+        "build_number": 8,
+        "license": "MIT",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=12",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "zlib >=1.2.13,<1.3.0a0"
+        ],
+        "build": "h7132678_8",
+        "timestamp": 1683826376622,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2023-05-11 17:34:32.172000+00:00",
+      "md5": "c4fc57899e5234a7d2938dec254a66c1",
+      "sha256": "",
+      "size": 147079,
+      "full_name": "bioconda/bwa/0.7.8/linux-64/bwa-0.7.8-h7132678_8.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.8-h7132678_8.tar.bz2",
+      "type": "conda",
+      "version": "0.7.8",
+      "ndownloads": 296,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.4-h7132678_6.tar.bz2",
+      "attrs": {
+        "build_number": 6,
+        "license": "MIT",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=12",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "zlib >=1.2.13,<1.3.0a0"
+        ],
+        "build": "h7132678_6",
+        "timestamp": 1683826816609,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2023-05-11 17:41:52.726000+00:00",
+      "md5": "b815c45c5509295ebaacaaeebedeb616",
+      "sha256": "",
+      "size": 143117,
+      "full_name": "bioconda/bwa/0.7.4/linux-64/bwa-0.7.4-h7132678_6.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.4-h7132678_6.tar.bz2",
+      "type": "conda",
+      "version": "0.7.4",
+      "ndownloads": 291,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.3a-h7132678_8.tar.bz2",
+      "attrs": {
+        "build_number": 8,
+        "license": "MIT",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=12",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "zlib >=1.2.13,<1.3.0a0"
+        ],
+        "build": "h7132678_8",
+        "timestamp": 1683827255302,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2023-05-11 17:49:11.370000+00:00",
+      "md5": "36f1e37b0c778098a6b339db6eeec8c9",
+      "sha256": "",
+      "size": 467067,
+      "full_name": "bioconda/bwa/0.7.3a/linux-64/bwa-0.7.3a-h7132678_8.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.3a-h7132678_8.tar.bz2",
+      "type": "conda",
+      "version": "0.7.3a",
+      "ndownloads": 278,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.7.8-h740a0af_8.tar.bz2",
+      "attrs": {
+        "build_number": 8,
+        "license": "MIT",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "libzlib >=1.2.13,<1.3.0a0",
+          "zlib >=1.2.13,<1.3.0a0"
+        ],
+        "build": "h740a0af_8",
+        "timestamp": 1683909157980,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2023-05-12 16:33:03.608000+00:00",
+      "md5": "891579ed3c896e9e53d9e99731dd7d0b",
+      "sha256": "",
+      "size": 174106,
+      "full_name": "bioconda/bwa/0.7.8/osx-64/bwa-0.7.8-h740a0af_8.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.7.8-h740a0af_8.tar.bz2",
+      "type": "conda",
+      "version": "0.7.8",
+      "ndownloads": 108,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.7.3a-h740a0af_8.tar.bz2",
+      "attrs": {
+        "build_number": 8,
+        "license": "MIT",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "libzlib >=1.2.13,<1.3.0a0",
+          "zlib >=1.2.13,<1.3.0a0"
+        ],
+        "build": "h740a0af_8",
+        "timestamp": 1683909383997,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2023-05-12 16:36:50.177000+00:00",
+      "md5": "d86bdfdb871dfa8b63242498b02ce275",
+      "sha256": "",
+      "size": 150189,
+      "full_name": "bioconda/bwa/0.7.3a/osx-64/bwa-0.7.3a-h740a0af_8.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.7.3a-h740a0af_8.tar.bz2",
+      "type": "conda",
+      "version": "0.7.3a",
+      "ndownloads": 105,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.7.17-h740a0af_10.tar.bz2",
+      "attrs": {
+        "build_number": 10,
+        "license": "GPL3",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "libzlib >=1.2.13,<1.3.0a0",
+          "perl",
+          "zlib >=1.2.13,<1.3.0a0"
+        ],
+        "build": "h740a0af_10",
+        "timestamp": 1683909677833,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2023-05-12 16:41:50.699000+00:00",
+      "md5": "5e9376e9d0a6cbda8b8df082c4122953",
+      "sha256": "",
+      "size": 227701,
+      "full_name": "bioconda/bwa/0.7.17/osx-64/bwa-0.7.17-h740a0af_10.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.7.17-h740a0af_10.tar.bz2",
+      "type": "conda",
+      "version": "0.7.17",
+      "ndownloads": 10083,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.7.4-h740a0af_6.tar.bz2",
+      "attrs": {
+        "build_number": 6,
+        "license": "MIT",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "libzlib >=1.2.13,<1.3.0a0",
+          "zlib >=1.2.13,<1.3.0a0"
+        ],
+        "build": "h740a0af_6",
+        "timestamp": 1683909934051,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2023-05-12 16:46:00.388000+00:00",
+      "md5": "9382004313365859d10774547a2e7a73",
+      "sha256": "",
+      "size": 169217,
+      "full_name": "bioconda/bwa/0.7.4/osx-64/bwa-0.7.4-h740a0af_6.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.7.4-h740a0af_6.tar.bz2",
+      "type": "conda",
+      "version": "0.7.4",
+      "ndownloads": 113,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.4-he4a0461_6.tar.bz2",
+      "attrs": {
+        "build_number": 6,
+        "license": "MIT",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=12",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "zlib"
+        ],
+        "build": "he4a0461_6",
+        "timestamp": 1684110281180,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2023-05-15 00:26:07.193000+00:00",
+      "md5": "5221921322cd423f745b41306250d1de",
+      "sha256": "",
+      "size": 146698,
+      "full_name": "bioconda/bwa/0.7.4/linux-64/bwa-0.7.4-he4a0461_6.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.4-he4a0461_6.tar.bz2",
+      "type": "conda",
+      "version": "0.7.4",
+      "ndownloads": 291,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.3a-he4a0461_8.tar.bz2",
+      "attrs": {
+        "build_number": 8,
+        "license": "MIT",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=12",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "zlib"
+        ],
+        "build": "he4a0461_8",
+        "timestamp": 1684110632345,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2023-05-15 00:31:59.058000+00:00",
+      "md5": "fd8b24994024278de1bea9d70d3975d1",
+      "sha256": "",
+      "size": 471229,
+      "full_name": "bioconda/bwa/0.7.3a/linux-64/bwa-0.7.3a-he4a0461_8.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.3a-he4a0461_8.tar.bz2",
+      "type": "conda",
+      "version": "0.7.3a",
+      "ndownloads": 290,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.17-he4a0461_10.tar.bz2",
+      "attrs": {
+        "build_number": 10,
+        "license": "GPL3",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=12",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "perl",
+          "zlib"
+        ],
+        "build": "he4a0461_10",
+        "timestamp": 1684110982798,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2023-05-15 00:37:52.181000+00:00",
+      "md5": "733f283c780eda439ab0d045c3d59662",
+      "sha256": "",
+      "size": 196310,
+      "full_name": "bioconda/bwa/0.7.17/linux-64/bwa-0.7.17-he4a0461_10.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.17-he4a0461_10.tar.bz2",
+      "type": "conda",
+      "version": "0.7.17",
+      "ndownloads": 13913,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.8-he4a0461_8.tar.bz2",
+      "attrs": {
+        "build_number": 8,
+        "license": "MIT",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=12",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "zlib"
+        ],
+        "build": "he4a0461_8",
+        "timestamp": 1684111334759,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2023-05-15 00:43:40.786000+00:00",
+      "md5": "59ab9b30fc5d163bd267dcc356c0bc81",
+      "sha256": "",
+      "size": 149242,
+      "full_name": "bioconda/bwa/0.7.8/linux-64/bwa-0.7.8-he4a0461_8.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.8-he4a0461_8.tar.bz2",
+      "type": "conda",
+      "version": "0.7.8",
+      "ndownloads": 279,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.8-he4a0461_9.tar.bz2",
+      "attrs": {
+        "build_number": 9,
+        "license": "MIT",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=12",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "zlib"
+        ],
+        "build": "he4a0461_9",
+        "timestamp": 1684194746107,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2023-05-15 23:54:02.173000+00:00",
+      "md5": "bc230ccdefd6947ced2b7b9bdf8bf805",
+      "sha256": "",
+      "size": 149306,
+      "full_name": "bioconda/bwa/0.7.8/linux-64/bwa-0.7.8-he4a0461_9.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.8-he4a0461_9.tar.bz2",
+      "type": "conda",
+      "version": "0.7.8",
+      "ndownloads": 590,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.17-he4a0461_11.tar.bz2",
+      "attrs": {
+        "build_number": 11,
+        "license": "GPL3",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=12",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "perl",
+          "zlib"
+        ],
+        "build": "he4a0461_11",
+        "timestamp": 1684195166590,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2023-05-16 00:01:07.317000+00:00",
+      "md5": "23832bbbdfb4a2c05e2df120068b1c78",
+      "sha256": "",
+      "size": 196394,
+      "full_name": "bioconda/bwa/0.7.17/linux-64/bwa-0.7.17-he4a0461_11.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.17-he4a0461_11.tar.bz2",
+      "type": "conda",
+      "version": "0.7.17",
+      "ndownloads": 418087,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.4-he4a0461_7.tar.bz2",
+      "attrs": {
+        "build_number": 7,
+        "license": "MIT",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=12",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "zlib"
+        ],
+        "build": "he4a0461_7",
+        "timestamp": 1684195587715,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2023-05-16 00:08:03.868000+00:00",
+      "md5": "bafd6c472c325a6dc537c168e7158d10",
+      "sha256": "",
+      "size": 146760,
+      "full_name": "bioconda/bwa/0.7.4/linux-64/bwa-0.7.4-he4a0461_7.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.4-he4a0461_7.tar.bz2",
+      "type": "conda",
+      "version": "0.7.4",
+      "ndownloads": 757,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.3a-he4a0461_9.tar.bz2",
+      "attrs": {
+        "build_number": 9,
+        "license": "MIT",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=12",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "zlib"
+        ],
+        "build": "he4a0461_9",
+        "timestamp": 1684196010572,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2023-05-16 00:15:10.358000+00:00",
+      "md5": "177fa42e9e87ccb1164e28282fce53f0",
+      "sha256": "",
+      "size": 471237,
+      "full_name": "bioconda/bwa/0.7.3a/linux-64/bwa-0.7.3a-he4a0461_9.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.3a-he4a0461_9.tar.bz2",
+      "type": "conda",
+      "version": "0.7.3a",
+      "ndownloads": 775,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.7.4-h45fc8d7_7.tar.bz2",
+      "attrs": {
+        "build_number": 7,
+        "license": "MIT",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "libzlib >=1.2.13,<1.3.0a0",
+          "zlib"
+        ],
+        "build": "h45fc8d7_7",
+        "timestamp": 1684306310284,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2023-05-17 06:52:19.583000+00:00",
+      "md5": "7df24a9bbec6de99144a233168e0436b",
+      "sha256": "",
+      "size": 168949,
+      "full_name": "bioconda/bwa/0.7.4/osx-64/bwa-0.7.4-h45fc8d7_7.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.7.4-h45fc8d7_7.tar.bz2",
+      "type": "conda",
+      "version": "0.7.4",
+      "ndownloads": 125,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.7.8-h45fc8d7_9.tar.bz2",
+      "attrs": {
+        "build_number": 9,
+        "license": "MIT",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "libzlib >=1.2.13,<1.3.0a0",
+          "zlib"
+        ],
+        "build": "h45fc8d7_9",
+        "timestamp": 1684306608270,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2023-05-17 06:57:22.158000+00:00",
+      "md5": "2539ad20f3b601f8a3ecd47573d72134",
+      "sha256": "",
+      "size": 173695,
+      "full_name": "bioconda/bwa/0.7.8/osx-64/bwa-0.7.8-h45fc8d7_9.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.7.8-h45fc8d7_9.tar.bz2",
+      "type": "conda",
+      "version": "0.7.8",
+      "ndownloads": 128,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.7.17-h45fc8d7_11.tar.bz2",
+      "attrs": {
+        "build_number": 11,
+        "license": "GPL3",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "libzlib >=1.2.13,<1.3.0a0",
+          "perl",
+          "zlib"
+        ],
+        "build": "h45fc8d7_11",
+        "timestamp": 1684306847455,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2023-05-17 07:01:18.926000+00:00",
+      "md5": "c820ea6e817412be5101b83c94bfefc9",
+      "sha256": "",
+      "size": 227198,
+      "full_name": "bioconda/bwa/0.7.17/osx-64/bwa-0.7.17-h45fc8d7_11.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.7.17-h45fc8d7_11.tar.bz2",
+      "type": "conda",
+      "version": "0.7.17",
+      "ndownloads": 31148,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.7.3a-h45fc8d7_9.tar.bz2",
+      "attrs": {
+        "build_number": 9,
+        "license": "MIT",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "libzlib >=1.2.13,<1.3.0a0",
+          "zlib"
+        ],
+        "build": "h45fc8d7_9",
+        "timestamp": 1684307065950,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2023-05-17 07:04:55.555000+00:00",
+      "md5": "9a89f4c10c9b42fbf99721065ba4602b",
+      "sha256": "",
+      "size": 149700,
+      "full_name": "bioconda/bwa/0.7.3a/osx-64/bwa-0.7.3a-h45fc8d7_9.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.7.3a-h45fc8d7_9.tar.bz2",
+      "type": "conda",
+      "version": "0.7.3a",
+      "ndownloads": 179,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-aarch64/bwa-0.7.18-h73052cd_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "aarch64",
+        "target-triplet": "aarch64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-aarch64",
+        "arch": "aarch64",
+        "build": "h73052cd_0",
+        "build_number": 0,
+        "depends": [
+          "libgcc-ng >=12",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "perl"
+        ],
+        "license": "GPL3",
+        "platform": "linux",
+        "timestamp": 1713155947043
+      },
+      "upload_time": "2024-04-15 08:44:57.719000+00:00",
+      "md5": "c5ce50703f5933f322d6341aabd6ab58",
+      "sha256": "1939090d292bcdfba53523057b30da88aa12205e700526fc7c6689ace9d352c5",
+      "size": 223751,
+      "full_name": "bioconda/bwa/0.7.18/linux-aarch64/bwa-0.7.18-h73052cd_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-aarch64/bwa-0.7.18-h73052cd_0.tar.bz2",
+      "type": "conda",
+      "version": "0.7.18",
+      "ndownloads": 9200,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.18-he4a0461_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "he4a0461_0",
+        "build_number": 0,
+        "depends": [
+          "libgcc-ng >=12",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "perl"
+        ],
+        "license": "GPL3",
+        "platform": "linux",
+        "timestamp": 1713156387486
+      },
+      "upload_time": "2024-04-15 08:45:18.050000+00:00",
+      "md5": "848d5a392a3a38545c42b1a079ca27c0",
+      "sha256": "c1f890591da19af662097b7305f498c590d3872c723af039709b10a911bb06f4",
+      "size": 196283,
+      "full_name": "bioconda/bwa/0.7.18/linux-64/bwa-0.7.18-he4a0461_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.18-he4a0461_0.tar.bz2",
+      "type": "conda",
+      "version": "0.7.18",
+      "ndownloads": 34335,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.7.18-h45fc8d7_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "build": "h45fc8d7_0",
+        "build_number": 0,
+        "depends": [
+          "libzlib >=1.2.13,<1.3.0a0",
+          "perl"
+        ],
+        "license": "GPL3",
+        "platform": "osx",
+        "timestamp": 1713157663236
+      },
+      "upload_time": "2024-04-15 08:49:39.177000+00:00",
+      "md5": "8da8579f1c8b71d35537a01b35b2a3ca",
+      "sha256": "fb27588430124986b6a376021a954bdb828a76d1d4f81113bdeee1d3305a06d7",
+      "size": 227868,
+      "full_name": "bioconda/bwa/0.7.18/osx-64/bwa-0.7.18-h45fc8d7_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.7.18-h45fc8d7_0.tar.bz2",
+      "type": "conda",
+      "version": "0.7.18",
+      "ndownloads": 12147,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-aarch64/bwa-0.7.18-h73052cd_1.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "aarch64",
+        "target-triplet": "aarch64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-aarch64",
+        "arch": "aarch64",
+        "build": "h73052cd_1",
+        "build_number": 1,
+        "depends": [
+          "libgcc-ng >=12",
+          "libzlib >=1.2.13,<2.0a0",
+          "perl"
+        ],
+        "license": "GPL3",
+        "platform": "linux",
+        "timestamp": 1721181707602
+      },
+      "upload_time": "2024-07-17 06:49:55.486000+00:00",
+      "md5": "288b78b4891b67c59e4a96cbb6ebf5e6",
+      "sha256": "1f970e4745af0f0630a5a2397a45dcd79cc491247ff6839faf8049cae8e30503",
+      "size": 223219,
+      "full_name": "bioconda/bwa/0.7.18/linux-aarch64/bwa-0.7.18-h73052cd_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-aarch64/bwa-0.7.18-h73052cd_1.tar.bz2",
+      "type": "conda",
+      "version": "0.7.18",
+      "ndownloads": 11335,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.18-he4a0461_1.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "he4a0461_1",
+        "build_number": 1,
+        "depends": [
+          "libgcc-ng >=12",
+          "libzlib >=1.2.13,<2.0a0",
+          "perl"
+        ],
+        "license": "GPL3",
+        "platform": "linux",
+        "timestamp": 1721182139359
+      },
+      "upload_time": "2024-07-17 06:51:25.072000+00:00",
+      "md5": "4ecde7d4a03fabe440a90aea1389d62d",
+      "sha256": "f8a9482e07214cd1595f021ff66c327e4d77a903515d11295a7f5db05d3fdb86",
+      "size": 196166,
+      "full_name": "bioconda/bwa/0.7.18/linux-64/bwa-0.7.18-he4a0461_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.18-he4a0461_1.tar.bz2",
+      "type": "conda",
+      "version": "0.7.18",
+      "ndownloads": 213123,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.7.18-h10309d6_1.tar.bz2",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "build": "h10309d6_1",
+        "build_number": 1,
+        "depends": [
+          "libzlib >=1.2.13,<2.0a0",
+          "perl"
+        ],
+        "license": "GPL3",
+        "platform": "osx",
+        "timestamp": 1721182838219
+      },
+      "upload_time": "2024-07-17 06:52:05.693000+00:00",
+      "md5": "2fa3979cb76e934146445b9e532f1ac3",
+      "sha256": "2c3e6d45dce51373a600936714740c163d34a1a429a258ad5e5de89abde614b2",
+      "size": 223801,
+      "full_name": "bioconda/bwa/0.7.18/osx-64/bwa-0.7.18-h10309d6_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.7.18-h10309d6_1.tar.bz2",
+      "type": "conda",
+      "version": "0.7.18",
+      "ndownloads": 17225,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-arm64/bwa-0.7.18-hcb76912_1.tar.bz2",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "arm64",
+        "target-triplet": "arm64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-arm64",
+        "arch": "arm64",
+        "build": "hcb76912_1",
+        "build_number": 1,
+        "depends": [
+          "libzlib >=1.2.13,<2.0a0",
+          "perl"
+        ],
+        "license": "GPL3",
+        "platform": "osx",
+        "timestamp": 1721181763401
+      },
+      "upload_time": "2024-07-17 07:01:41.210000+00:00",
+      "md5": "70fb149d6c0e6e6fd560a0baadbd1d3b",
+      "sha256": "5a88cc993e514e820acf605c6a82e2afb5a711daee21300b95d9b1719b2993dc",
+      "size": 207400,
+      "full_name": "bioconda/bwa/0.7.18/osx-arm64/bwa-0.7.18-hcb76912_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-arm64/bwa-0.7.18-hcb76912_1.tar.bz2",
+      "type": "conda",
+      "version": "0.7.18",
+      "ndownloads": 10580,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.7.3a-h7f84b70_10.tar.bz2",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "build": "h7f84b70_10",
+        "build_number": 10,
+        "depends": [
+          "libzlib >=1.3.1,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "platform": "osx",
+        "timestamp": 1733863368006
+      },
+      "upload_time": "2024-12-10 20:43:56.796000+00:00",
+      "md5": "70c91787bb5679a537d31f378b11512c",
+      "sha256": "f9219607639aecdca98d7ebe644f374f0ae57db017d243d58efb1fb5dc070340",
+      "size": 148814,
+      "full_name": "bioconda/bwa/0.7.3a/osx-64/bwa-0.7.3a-h7f84b70_10.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.7.3a-h7f84b70_10.tar.bz2",
+      "type": "conda",
+      "version": "0.7.3a",
+      "ndownloads": 126,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.7.8-h7f84b70_10.tar.bz2",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "build": "h7f84b70_10",
+        "build_number": 10,
+        "depends": [
+          "libzlib >=1.3.1,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "platform": "osx",
+        "timestamp": 1733863659794
+      },
+      "upload_time": "2024-12-10 20:48:45.843000+00:00",
+      "md5": "059a726ea338dcac7f2a92b490147e88",
+      "sha256": "9ed3b92012dfee8096b0299d24d07ea26fd9905fd918f3bb5bcfcfa45e2f2f8c",
+      "size": 169990,
+      "full_name": "bioconda/bwa/0.7.8/osx-64/bwa-0.7.8-h7f84b70_10.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.7.8-h7f84b70_10.tar.bz2",
+      "type": "conda",
+      "version": "0.7.8",
+      "ndownloads": 125,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.7.4-h7f84b70_8.tar.bz2",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "build": "h7f84b70_8",
+        "build_number": 8,
+        "depends": [
+          "libzlib >=1.3.1,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "platform": "osx",
+        "timestamp": 1733863934058
+      },
+      "upload_time": "2024-12-10 20:53:15.265000+00:00",
+      "md5": "039e63fb72a743c370cbdda0edcdcd22",
+      "sha256": "41de7679724e7205c4b84b8c62906a007b8506240b67c73b40287dd6d21eaf11",
+      "size": 165595,
+      "full_name": "bioconda/bwa/0.7.4/osx-64/bwa-0.7.4-h7f84b70_8.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.7.4-h7f84b70_8.tar.bz2",
+      "type": "conda",
+      "version": "0.7.4",
+      "ndownloads": 129,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.7.18-h7f84b70_2.tar.bz2",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "build": "h7f84b70_2",
+        "build_number": 2,
+        "depends": [
+          "libzlib >=1.3.1,<2.0a0",
+          "perl"
+        ],
+        "license": "GPL3",
+        "platform": "osx",
+        "timestamp": 1733864182201
+      },
+      "upload_time": "2024-12-10 20:57:24.141000+00:00",
+      "md5": "7626ac9e9924ee25f6e5aca663c296c8",
+      "sha256": "c2d3ba88cff05a901f414ee89f4a03d5f0508c4f0b0018367e3d5a565765c862",
+      "size": 223680,
+      "full_name": "bioconda/bwa/0.7.18/osx-64/bwa-0.7.18-h7f84b70_2.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.7.18-h7f84b70_2.tar.bz2",
+      "type": "conda",
+      "version": "0.7.18",
+      "ndownloads": 11524,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-arm64/bwa-0.7.18-hba9b596_2.tar.bz2",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "arm64",
+        "target-triplet": "arm64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-arm64",
+        "arch": "arm64",
+        "build": "hba9b596_2",
+        "build_number": 2,
+        "depends": [
+          "libzlib >=1.3.1,<2.0a0",
+          "perl"
+        ],
+        "license": "GPL3",
+        "platform": "osx",
+        "timestamp": 1733867226362
+      },
+      "upload_time": "2024-12-10 21:47:25.334000+00:00",
+      "md5": "64ba84e69db0e651796c35e8f1f0755d",
+      "sha256": "d5fea5ee50e9d6e3b68aa61f1d2d6d799b27c89b0f89e6c366600696157f9a0c",
+      "size": 207531,
+      "full_name": "bioconda/bwa/0.7.18/osx-arm64/bwa-0.7.18-hba9b596_2.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-arm64/bwa-0.7.18-hba9b596_2.tar.bz2",
+      "type": "conda",
+      "version": "0.7.18",
+      "ndownloads": 10220,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-aarch64/bwa-0.7.18-h0cbc5ad_2.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "aarch64",
+        "target-triplet": "aarch64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-aarch64",
+        "arch": "aarch64",
+        "build": "h0cbc5ad_2",
+        "build_number": 2,
+        "depends": [
+          "libgcc >=13",
+          "libzlib >=1.3.1,<2.0a0",
+          "perl"
+        ],
+        "license": "GPL3",
+        "platform": "linux",
+        "timestamp": 1733933741526
+      },
+      "upload_time": "2024-12-11 16:16:32.468000+00:00",
+      "md5": "155a449b0d03b23e839362907922c71f",
+      "sha256": "eb22016919a9bee540a66e88963649dc326cb7029656bb9928bcdb9d4ec62de0",
+      "size": 224167,
+      "full_name": "bioconda/bwa/0.7.18/linux-aarch64/bwa-0.7.18-h0cbc5ad_2.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-aarch64/bwa-0.7.18-h0cbc5ad_2.tar.bz2",
+      "type": "conda",
+      "version": "0.7.18",
+      "ndownloads": 12404,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.8-h577a1d6_10.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "h577a1d6_10",
+        "build_number": 10,
+        "depends": [
+          "libgcc >=13",
+          "libzlib >=1.3.1,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "platform": "linux",
+        "timestamp": 1733980987645
+      },
+      "upload_time": "2024-12-12 05:23:52.970000+00:00",
+      "md5": "5bbbf3208da81cd6e11135d87b57035e",
+      "sha256": "dd547eec21e0893f6c9e047b224c2dd0843eb553659a28d8d695213362a8886e",
+      "size": 150810,
+      "full_name": "bioconda/bwa/0.7.8/linux-64/bwa-0.7.8-h577a1d6_10.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.8-h577a1d6_10.tar.bz2",
+      "type": "conda",
+      "version": "0.7.8",
+      "ndownloads": 590,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.18-h577a1d6_2.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "h577a1d6_2",
+        "build_number": 2,
+        "depends": [
+          "libgcc >=13",
+          "libzlib >=1.3.1,<2.0a0",
+          "perl"
+        ],
+        "license": "GPL3",
+        "platform": "linux",
+        "timestamp": 1733981170596
+      },
+      "upload_time": "2024-12-12 05:27:02.725000+00:00",
+      "md5": "c00710aa4fa3bec18b537dc24da4284b",
+      "sha256": "6d109133bc0a21a530e8df9cce831c810d50755587608faa9fa743b8fdfea0dd",
+      "size": 197471,
+      "full_name": "bioconda/bwa/0.7.18/linux-64/bwa-0.7.18-h577a1d6_2.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.18-h577a1d6_2.tar.bz2",
+      "type": "conda",
+      "version": "0.7.18",
+      "ndownloads": 45365,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.4-h577a1d6_8.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "h577a1d6_8",
+        "build_number": 8,
+        "depends": [
+          "libgcc >=13",
+          "libzlib >=1.3.1,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "platform": "linux",
+        "timestamp": 1733981367941
+      },
+      "upload_time": "2024-12-12 05:30:12.678000+00:00",
+      "md5": "7a5f746dee2a926620066781f8cb7a04",
+      "sha256": "2b3c81c0bb85a32057db3ba4049310bdd1eb2fef0c976c2be78b68a08f0feaf1",
+      "size": 148766,
+      "full_name": "bioconda/bwa/0.7.4/linux-64/bwa-0.7.4-h577a1d6_8.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.4-h577a1d6_8.tar.bz2",
+      "type": "conda",
+      "version": "0.7.4",
+      "ndownloads": 577,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.3a-h577a1d6_10.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": true,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "h577a1d6_10",
+        "build_number": 10,
+        "depends": [
+          "libgcc >=13",
+          "libzlib >=1.3.1,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "platform": "linux",
+        "timestamp": 1733981552158
+      },
+      "upload_time": "2024-12-12 05:33:17.836000+00:00",
+      "md5": "e306dbc515646898478bb44f6acf87c9",
+      "sha256": "678a8eca3163334add5ff2977279289d1a19698e2bb151613b9ceae26b40069d",
+      "size": 472700,
+      "full_name": "bioconda/bwa/0.7.3a/linux-64/bwa-0.7.3a-h577a1d6_10.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.3a-h577a1d6_10.tar.bz2",
+      "type": "conda",
+      "version": "0.7.3a",
+      "ndownloads": 357,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-aarch64/bwa-0.7.19-h0cbc5ad_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "aarch64",
+        "target-triplet": "aarch64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-aarch64",
+        "arch": "aarch64",
+        "build": "h0cbc5ad_0",
+        "build_number": 0,
+        "depends": [
+          "libgcc >=13",
+          "libzlib >=1.3.1,<2.0a0",
+          "perl"
+        ],
+        "license": "GPL3",
+        "platform": "linux",
+        "timestamp": 1742671623196
+      },
+      "upload_time": "2025-03-22 20:42:59.621000+00:00",
+      "md5": "e5b884c5f9288b3b58c2968538fe270a",
+      "sha256": "a732c537858f7fdec1530d15ad84c159222d1754a62b38a3f5d6dc1c787610ee",
+      "size": 224465,
+      "full_name": "bioconda/bwa/0.7.19/linux-aarch64/bwa-0.7.19-h0cbc5ad_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-aarch64/bwa-0.7.19-h0cbc5ad_0.tar.bz2",
+      "type": "conda",
+      "version": "0.7.19",
+      "ndownloads": 8566,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.19-h577a1d6_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "h577a1d6_0",
+        "build_number": 0,
+        "depends": [
+          "libgcc >=13",
+          "libzlib >=1.3.1,<2.0a0",
+          "perl"
+        ],
+        "license": "GPL3",
+        "platform": "linux",
+        "timestamp": 1742671656111
+      },
+      "upload_time": "2025-03-22 20:43:14.418000+00:00",
+      "md5": "394bc2dfbffe7ca5405a503f9e5ae812",
+      "sha256": "14a3d76d60a24a160a0a698de5007de49dd35fed97b88fdab17cf5b908304f45",
+      "size": 197933,
+      "full_name": "bioconda/bwa/0.7.19/linux-64/bwa-0.7.19-h577a1d6_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.19-h577a1d6_0.tar.bz2",
+      "type": "conda",
+      "version": "0.7.19",
+      "ndownloads": 19712,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.7.19-h7f84b70_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "build": "h7f84b70_0",
+        "build_number": 0,
+        "depends": [
+          "libzlib >=1.3.1,<2.0a0",
+          "perl"
+        ],
+        "license": "GPL3",
+        "platform": "osx",
+        "timestamp": 1742672277584
+      },
+      "upload_time": "2025-03-22 20:44:44.158000+00:00",
+      "md5": "18fd87948e016b7bda2b8b6ba7c1e7d4",
+      "sha256": "cbb3f3f4d9c0d4dd202646a74662d977e2ad4c7b607bc8c0d9f683e9fc5dad85",
+      "size": 223800,
+      "full_name": "bioconda/bwa/0.7.19/osx-64/bwa-0.7.19-h7f84b70_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.7.19-h7f84b70_0.tar.bz2",
+      "type": "conda",
+      "version": "0.7.19",
+      "ndownloads": 9175,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-arm64/bwa-0.7.19-hba9b596_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "arm64",
+        "target-triplet": "arm64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-arm64",
+        "arch": "arm64",
+        "build": "hba9b596_0",
+        "build_number": 0,
+        "depends": [
+          "libzlib >=1.3.1,<2.0a0",
+          "perl"
+        ],
+        "license": "GPL3",
+        "platform": "osx",
+        "timestamp": 1742671649328
+      },
+      "upload_time": "2025-03-22 20:45:48.795000+00:00",
+      "md5": "c75fe6d11e8ecd87896be2ca497a7d45",
+      "sha256": "e1b9433c23ffe4ab213043bc4791b1409717794b8091a71c67b63a62ee67ca99",
+      "size": 207844,
+      "full_name": "bioconda/bwa/0.7.19/osx-arm64/bwa-0.7.19-hba9b596_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-arm64/bwa-0.7.19-hba9b596_0.tar.bz2",
+      "type": "conda",
+      "version": "0.7.19",
+      "ndownloads": 9028,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-aarch64/bwa-0.7.19-h0cbc5ad_1.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "aarch64",
+        "target-triplet": "aarch64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-aarch64",
+        "arch": "aarch64",
+        "build": "h0cbc5ad_1",
+        "build_number": 1,
+        "depends": [
+          "libgcc >=13",
+          "libzlib >=1.3.1,<2.0a0",
+          "perl"
+        ],
+        "license": "GPL-3.0-or-later",
+        "license_family": "GPL3",
+        "platform": "linux",
+        "timestamp": 1747108507783
+      },
+      "upload_time": "2025-05-13 04:19:22.451000+00:00",
+      "md5": "d62c26a3f738cce46cb92b6721c88d4a",
+      "sha256": "e742a61da07ee6089c3414e40f77be299f2939efa59e7ddab8d4fdadc95b4e2e",
+      "size": 673862,
+      "full_name": "bioconda/bwa/0.7.19/linux-aarch64/bwa-0.7.19-h0cbc5ad_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-aarch64/bwa-0.7.19-h0cbc5ad_1.tar.bz2",
+      "type": "conda",
+      "version": "0.7.19",
+      "ndownloads": 18621,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/bwa-0.7.19-h577a1d6_1.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "h577a1d6_1",
+        "build_number": 1,
+        "depends": [
+          "libgcc >=13",
+          "libzlib >=1.3.1,<2.0a0",
+          "perl"
+        ],
+        "license": "GPL-3.0-or-later",
+        "license_family": "GPL3",
+        "platform": "linux",
+        "timestamp": 1747108676418
+      },
+      "upload_time": "2025-05-13 04:19:34.856000+00:00",
+      "md5": "2c484db6388422f7c2d44d8bcc82f047",
+      "sha256": "6914985666bd9527a86a103251cd0e29667f0857b7fe0a47c55b389e3a3b37be",
+      "size": 654258,
+      "full_name": "bioconda/bwa/0.7.19/linux-64/bwa-0.7.19-h577a1d6_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwa-0.7.19-h577a1d6_1.tar.bz2",
+      "type": "conda",
+      "version": "0.7.19",
+      "ndownloads": 337668,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-64/bwa-0.7.19-h7f84b70_1.tar.bz2",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "build": "h7f84b70_1",
+        "build_number": 1,
+        "depends": [
+          "libzlib >=1.3.1,<2.0a0",
+          "perl"
+        ],
+        "license": "GPL-3.0-or-later",
+        "license_family": "GPL3",
+        "platform": "osx",
+        "timestamp": 1747109280773
+      },
+      "upload_time": "2025-05-13 04:21:41.077000+00:00",
+      "md5": "8573b3ee1418539b3052f8f7063c18ff",
+      "sha256": "b7033cc7fa4bb6d9dcfc0fcca9db57b2b33f951fd6c95a93d845d0f14878992c",
+      "size": 236275,
+      "full_name": "bioconda/bwa/0.7.19/osx-64/bwa-0.7.19-h7f84b70_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwa-0.7.19-h7f84b70_1.tar.bz2",
+      "type": "conda",
+      "version": "0.7.19",
+      "ndownloads": 15364,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-arm64/bwa-0.7.19-hba9b596_1.tar.bz2",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "arm64",
+        "target-triplet": "arm64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-arm64",
+        "arch": "arm64",
+        "build": "hba9b596_1",
+        "build_number": 1,
+        "depends": [
+          "libzlib >=1.3.1,<2.0a0",
+          "perl"
+        ],
+        "license": "GPL-3.0-or-later",
+        "license_family": "GPL3",
+        "platform": "osx",
+        "timestamp": 1747108594670
+      },
+      "upload_time": "2025-05-13 04:22:01.905000+00:00",
+      "md5": "c2848ab95948fc490363b9d540caf4dc",
+      "sha256": "ea595b5fd2403c754e54795ba240487db2f434e4465f2b25fd46185f0a9f68cc",
+      "size": 222696,
+      "full_name": "bioconda/bwa/0.7.19/osx-arm64/bwa-0.7.19-hba9b596_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-arm64/bwa-0.7.19-hba9b596_1.tar.bz2",
+      "type": "conda",
+      "version": "0.7.19",
+      "ndownloads": 31643,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    }
+  ]
+}

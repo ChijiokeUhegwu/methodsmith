@@ -1,0 +1,11 @@
+name: nf-core-ampliseq-benchmark
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - bioconda::chopper=0.12.0b
+  - bioconda::clustalo=1.2.4
+  - conda-forge::pigz=2.8
+  - bioconda::cutadapt=5.2
+  - conda-forge::duckdb-cli=1.5.5
+  - bioconda::epa-ng=0.3.8

@@ -1,0 +1,493 @@
+{
+  "name": "bandage",
+  "id": "5b923c8cab12f9134322cee3",
+  "package_types": [
+    "conda"
+  ],
+  "summary": "Bandage - a Bioinformatics Application for Navigating De novo Assembly Graphs Easily.",
+  "description": "",
+  "home": "https://github.com/rrwick/Bandage",
+  "public": true,
+  "access": "public",
+  "owner": {
+    "company": "",
+    "location": "",
+    "login": "bioconda",
+    "name": "bioconda",
+    "url": "",
+    "description": "Bioconda is a distribution of bioinformatics software realized as a channel for the versatile Conda package manager.",
+    "created_at": "2015-09-11 22:59:20.880000+00:00",
+    "user_type": "org"
+  },
+  "full_name": "bioconda/bandage",
+  "url": "http://api.anaconda.org/packages/bioconda/bandage",
+  "html_url": "http://anaconda.org/bioconda/bandage",
+  "versions": [
+    "0.8.1",
+    "0.9.0"
+  ],
+  "latest_version": "0.9.0",
+  "platforms": {
+    "linux-64": "0.8.1",
+    "linux-aarch64": "0.9.0",
+    "osx-64": "0.9.0"
+  },
+  "conda_platforms": [
+    "linux-64",
+    "linux-aarch64",
+    "osx-64"
+  ],
+  "revision": 9,
+  "license": "GPL-3.0-or-later",
+  "license_url": null,
+  "dev_url": "https://github.com/rrwick/Bandage",
+  "doc_url": "https://rrwick.github.io/Bandage",
+  "source_git_url": null,
+  "source_git_tag": null,
+  "app_entry": {},
+  "app_type": {},
+  "app_summary": {},
+  "builds": [
+    "h30c83c5_1",
+    "h163da20_4",
+    "hb59a952_0",
+    "h5fa12a8_0",
+    "h9948957_0",
+    "h163da20_0",
+    "h9948957_4",
+    "hc9558a2_2"
+  ],
+  "ndownloads": 25603,
+  "releases": [
+    {
+      "version": "0.8.1",
+      "distributions": [],
+      "full_name": "bioconda/bandage/0.8.1"
+    },
+    {
+      "version": "0.9.0",
+      "distributions": [],
+      "full_name": "bioconda/bandage/0.9.0"
+    }
+  ],
+  "watchers": 1,
+  "upvoted": 0,
+  "created_at": "2018-09-07 08:53:32.956000+00:00",
+  "modified_at": "2025-04-22 15:29:01.976000+00:00",
+  "files": [
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libstdcxx-ng",
+            "specs": [
+              [
+                ">=",
+                "4.9"
+              ]
+            ]
+          },
+          {
+            "name": "qt",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bandage-0.8.1-hb59a952_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GNU General Public License, version 3",
+        "has_prefix": false,
+        "license_family": "GPL3",
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libstdcxx-ng >=4.9",
+          "qt"
+        ],
+        "build": "hb59a952_0",
+        "timestamp": 1536310263531,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2018-09-07 08:53:33.710000+00:00",
+      "md5": "9bca5c2274c0b09ab77b52b73bccafb6",
+      "sha256": "",
+      "size": 1174555,
+      "full_name": "bioconda/bandage/0.8.1/linux-64/bandage-0.8.1-hb59a952_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bandage-0.8.1-hb59a952_0.tar.bz2",
+      "type": "conda",
+      "version": "0.8.1",
+      "ndownloads": 4447,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "fonts-conda-ecosystem",
+            "specs": []
+          },
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "7.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "libstdcxx-ng",
+            "specs": [
+              [
+                ">=",
+                "7.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "qt",
+            "specs": []
+          },
+          {
+            "name": "xorg-libxrender",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bandage-0.8.1-h30c83c5_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "GNU General Public License, version 3",
+        "has_prefix": false,
+        "license_family": "GPL3",
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "fonts-conda-ecosystem",
+          "libgcc-ng >=7.3.0",
+          "libstdcxx-ng >=7.3.0",
+          "qt",
+          "xorg-libxrender"
+        ],
+        "build": "h30c83c5_1",
+        "timestamp": 1575486540788,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2019-12-05 09:09:37.387000+00:00",
+      "md5": "3c8162adf0a853fff9e360e003a70528",
+      "sha256": "",
+      "size": 1187649,
+      "full_name": "bioconda/bandage/0.8.1/linux-64/bandage-0.8.1-h30c83c5_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bandage-0.8.1-h30c83c5_1.tar.bz2",
+      "type": "conda",
+      "version": "0.8.1",
+      "ndownloads": 1531,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "fonts-conda-ecosystem",
+            "specs": []
+          },
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "7.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "libstdcxx-ng",
+            "specs": [
+              [
+                ">=",
+                "7.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "qt",
+            "specs": [
+              [
+                ">=",
+                "5.12.5"
+              ]
+            ]
+          },
+          {
+            "name": "xorg-libxrender",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bandage-0.8.1-hc9558a2_2.tar.bz2",
+      "attrs": {
+        "build_number": 2,
+        "license": "GNU General Public License, version 3",
+        "has_prefix": false,
+        "license_family": "GPL3",
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "fonts-conda-ecosystem",
+          "libgcc-ng >=7.3.0",
+          "libstdcxx-ng >=7.3.0",
+          "qt >=5.12.5",
+          "xorg-libxrender"
+        ],
+        "build": "hc9558a2_2",
+        "timestamp": 1588962519119,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2020-05-08 21:09:08.904000+00:00",
+      "md5": "d05c700227c22b3929ceb1bba1c50422",
+      "sha256": "",
+      "size": 1186725,
+      "full_name": "bioconda/bandage/0.8.1/linux-64/bandage-0.8.1-hc9558a2_2.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bandage-0.8.1-hc9558a2_2.tar.bz2",
+      "type": "conda",
+      "version": "0.8.1",
+      "ndownloads": 11135,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-aarch64/bandage-0.8.1-h163da20_4.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "aarch64",
+        "target-triplet": "aarch64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-aarch64",
+        "arch": "aarch64",
+        "build": "h163da20_4",
+        "build_number": 4,
+        "depends": [
+          "fonts-conda-ecosystem",
+          "libgcc >=13",
+          "libstdcxx >=13",
+          "qt >=5.12.5",
+          "xorg-libxrender"
+        ],
+        "license": "GNU General Public License, version 3",
+        "license_family": "GPL3",
+        "platform": "linux",
+        "timestamp": 1740520399110
+      },
+      "upload_time": "2025-02-25 22:33:12.917000+00:00",
+      "md5": "592fb9526da98f7c030172e89a8f6492",
+      "sha256": "d0b5bc8eed7ee7c78ab50a58ce05a1aa257100094121fe56716200978feb4b09",
+      "size": 1188572,
+      "full_name": "bioconda/bandage/0.8.1/linux-aarch64/bandage-0.8.1-h163da20_4.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-aarch64/bandage-0.8.1-h163da20_4.tar.bz2",
+      "type": "conda",
+      "version": "0.8.1",
+      "ndownloads": 117,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/bandage-0.8.1-h9948957_4.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "h9948957_4",
+        "build_number": 4,
+        "depends": [
+          "fonts-conda-ecosystem",
+          "libgcc >=13",
+          "libstdcxx >=13",
+          "qt >=5.12.5",
+          "xorg-libxrender"
+        ],
+        "license": "GNU General Public License, version 3",
+        "license_family": "GPL3",
+        "platform": "linux",
+        "timestamp": 1740520494869
+      },
+      "upload_time": "2025-02-25 22:33:55.212000+00:00",
+      "md5": "e502a22e748f2e7610147c68be4ecd38",
+      "sha256": "7e946daed8c9ce13170308d4d8d599693c11552139dfbbf63728f68d79e13b17",
+      "size": 1264186,
+      "full_name": "bioconda/bandage/0.8.1/linux-64/bandage-0.8.1-h9948957_4.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bandage-0.8.1-h9948957_4.tar.bz2",
+      "type": "conda",
+      "version": "0.8.1",
+      "ndownloads": 1546,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/bandage-0.9.0-h9948957_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "h9948957_0",
+        "build_number": 0,
+        "depends": [
+          "fonts-conda-ecosystem",
+          "libgcc >=13",
+          "libstdcxx >=13",
+          "qt >=5.15.2",
+          "xorg-libxrender"
+        ],
+        "license": "GPL-3.0-or-later",
+        "license_family": "GPL3",
+        "platform": "linux",
+        "timestamp": 1740532076958
+      },
+      "upload_time": "2025-02-26 01:30:39.035000+00:00",
+      "md5": "0a2b8cd3907d05d2c430f31dad9c1496",
+      "sha256": "dd5b9d7d06cc71086c30fc53d6c266dda1ea3653f795221e50e0f0f936b72835",
+      "size": 1272182,
+      "full_name": "bioconda/bandage/0.9.0/linux-64/bandage-0.9.0-h9948957_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bandage-0.9.0-h9948957_0.tar.bz2",
+      "type": "conda",
+      "version": "0.9.0",
+      "ndownloads": 5813,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-aarch64/bandage-0.9.0-h163da20_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "aarch64",
+        "target-triplet": "aarch64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-aarch64",
+        "arch": "aarch64",
+        "build": "h163da20_0",
+        "build_number": 0,
+        "depends": [
+          "fonts-conda-ecosystem",
+          "libgcc >=13",
+          "libstdcxx >=13",
+          "qt >=5.15.2",
+          "xorg-libxrender"
+        ],
+        "license": "GPL-3.0-or-later",
+        "license_family": "GPL3",
+        "platform": "linux",
+        "timestamp": 1740531932164
+      },
+      "upload_time": "2025-02-26 01:30:46.351000+00:00",
+      "md5": "2984c8f3627694a067323d62ffc807ea",
+      "sha256": "bbf2a2d3f0bfdd730e5994e3621393ac773844df93f61c55a4ab44b7b283a4ad",
+      "size": 1195667,
+      "full_name": "bioconda/bandage/0.9.0/linux-aarch64/bandage-0.9.0-h163da20_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-aarch64/bandage-0.9.0-h163da20_0.tar.bz2",
+      "type": "conda",
+      "version": "0.9.0",
+      "ndownloads": 153,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-64/bandage-0.9.0-h5fa12a8_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "build": "h5fa12a8_0",
+        "build_number": 0,
+        "depends": [
+          "fonts-conda-ecosystem",
+          "libcxx >=18",
+          "qt >=5.15.2",
+          "xorg-libxrender"
+        ],
+        "license": "GPL-3.0-or-later",
+        "license_family": "GPL3",
+        "platform": "osx",
+        "timestamp": 1740533158775
+      },
+      "upload_time": "2025-02-26 01:33:15.667000+00:00",
+      "md5": "f0cf780bb28979721ec48b24f9222b3d",
+      "sha256": "7073b82bc360f477f5331615753c8ded79502f933d46afd33e0a73365994bbab",
+      "size": 1190329,
+      "full_name": "bioconda/bandage/0.9.0/osx-64/bandage-0.9.0-h5fa12a8_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bandage-0.9.0-h5fa12a8_0.tar.bz2",
+      "type": "conda",
+      "version": "0.9.0",
+      "ndownloads": 862,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    }
+  ]
+}

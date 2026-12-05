@@ -1,0 +1,4709 @@
+{
+  "name": "artic",
+  "id": "5e9f558bfe6b2a01a1de3442",
+  "package_types": [
+    "conda"
+  ],
+  "summary": "ARTIC pipeline - a bioinformatics pipeline for working with virus sequencing data sequenced with nanopore.",
+  "description": "",
+  "home": "https://github.com/artic-network/fieldbioinformatics",
+  "public": true,
+  "access": "public",
+  "owner": {
+    "company": "",
+    "location": "",
+    "login": "bioconda",
+    "name": "bioconda",
+    "url": "",
+    "description": "Bioconda is a distribution of bioinformatics software realized as a channel for the versatile Conda package manager.",
+    "created_at": "2015-09-11 22:59:20.880000+00:00",
+    "user_type": "org"
+  },
+  "full_name": "bioconda/artic",
+  "url": "http://api.anaconda.org/packages/bioconda/artic",
+  "html_url": "http://anaconda.org/bioconda/artic",
+  "versions": [
+    "1.1.0_rc2",
+    "1.1.1",
+    "1.1.2",
+    "1.1.3",
+    "1.2.0",
+    "1.2.1",
+    "1.2.2",
+    "1.2.3",
+    "1.2.4",
+    "1.5.1",
+    "1.5.2",
+    "1.5.3",
+    "1.5.4",
+    "1.5.5",
+    "1.5.6",
+    "1.5.7",
+    "1.5.8",
+    "1.6.0",
+    "1.6.1",
+    "1.6.2",
+    "1.6.3",
+    "1.6.4",
+    "1.6.5",
+    "1.7.0",
+    "1.7.1",
+    "1.7.2",
+    "1.7.3",
+    "1.7.4",
+    "1.7.5",
+    "1.8.0",
+    "1.8.1",
+    "1.8.2",
+    "1.8.3",
+    "1.8.4",
+    "1.8.5",
+    "1.9.0",
+    "1.9.1",
+    "1.10.0",
+    "1.10.1",
+    "1.10.2",
+    "1.10.3",
+    "1.11.0",
+    "1.11.1",
+    "1.11.2",
+    "1.12.0",
+    "1.12.1"
+  ],
+  "latest_version": "1.12.1",
+  "platforms": {
+    "noarch": "1.12.1"
+  },
+  "conda_platforms": [
+    "noarch"
+  ],
+  "revision": 136,
+  "license": "MIT",
+  "license_url": null,
+  "dev_url": "https://github.com/artic-network/fieldbioinformatics",
+  "doc_url": "https://artic.readthedocs.io/en/latest",
+  "source_git_url": null,
+  "source_git_tag": null,
+  "app_entry": {},
+  "app_type": {},
+  "app_summary": {},
+  "builds": [
+    "pyh7cba7a3_0",
+    "py_1",
+    "py_0",
+    "pyhdfd78af_0",
+    "pyh7cba7a3_1",
+    "pyhdfd78af_1"
+  ],
+  "ndownloads": 54849,
+  "releases": [
+    {
+      "version": "1.1.0_rc2",
+      "distributions": [],
+      "full_name": "bioconda/artic/1.1.0_rc2"
+    },
+    {
+      "version": "1.1.1",
+      "distributions": [],
+      "full_name": "bioconda/artic/1.1.1"
+    },
+    {
+      "version": "1.1.2",
+      "distributions": [],
+      "full_name": "bioconda/artic/1.1.2"
+    },
+    {
+      "version": "1.1.3",
+      "distributions": [],
+      "full_name": "bioconda/artic/1.1.3"
+    },
+    {
+      "version": "1.2.0",
+      "distributions": [],
+      "full_name": "bioconda/artic/1.2.0"
+    },
+    {
+      "version": "1.2.1",
+      "distributions": [],
+      "full_name": "bioconda/artic/1.2.1"
+    },
+    {
+      "version": "1.2.2",
+      "distributions": [],
+      "full_name": "bioconda/artic/1.2.2"
+    },
+    {
+      "version": "1.2.3",
+      "distributions": [],
+      "full_name": "bioconda/artic/1.2.3"
+    },
+    {
+      "version": "1.2.4",
+      "distributions": [],
+      "full_name": "bioconda/artic/1.2.4"
+    },
+    {
+      "version": "1.5.1",
+      "distributions": [],
+      "full_name": "bioconda/artic/1.5.1"
+    },
+    {
+      "version": "1.5.2",
+      "distributions": [],
+      "full_name": "bioconda/artic/1.5.2"
+    },
+    {
+      "version": "1.5.3",
+      "distributions": [],
+      "full_name": "bioconda/artic/1.5.3"
+    },
+    {
+      "version": "1.5.4",
+      "distributions": [],
+      "full_name": "bioconda/artic/1.5.4"
+    },
+    {
+      "version": "1.5.5",
+      "distributions": [],
+      "full_name": "bioconda/artic/1.5.5"
+    },
+    {
+      "version": "1.5.6",
+      "distributions": [],
+      "full_name": "bioconda/artic/1.5.6"
+    },
+    {
+      "version": "1.5.7",
+      "distributions": [],
+      "full_name": "bioconda/artic/1.5.7"
+    },
+    {
+      "version": "1.5.8",
+      "distributions": [],
+      "full_name": "bioconda/artic/1.5.8"
+    },
+    {
+      "version": "1.6.0",
+      "distributions": [],
+      "full_name": "bioconda/artic/1.6.0"
+    },
+    {
+      "version": "1.6.1",
+      "distributions": [],
+      "full_name": "bioconda/artic/1.6.1"
+    },
+    {
+      "version": "1.6.2",
+      "distributions": [],
+      "full_name": "bioconda/artic/1.6.2"
+    },
+    {
+      "version": "1.6.3",
+      "distributions": [],
+      "full_name": "bioconda/artic/1.6.3"
+    },
+    {
+      "version": "1.6.4",
+      "distributions": [],
+      "full_name": "bioconda/artic/1.6.4"
+    },
+    {
+      "version": "1.6.5",
+      "distributions": [],
+      "full_name": "bioconda/artic/1.6.5"
+    },
+    {
+      "version": "1.7.0",
+      "distributions": [],
+      "full_name": "bioconda/artic/1.7.0"
+    },
+    {
+      "version": "1.7.1",
+      "distributions": [],
+      "full_name": "bioconda/artic/1.7.1"
+    },
+    {
+      "version": "1.7.2",
+      "distributions": [],
+      "full_name": "bioconda/artic/1.7.2"
+    },
+    {
+      "version": "1.7.3",
+      "distributions": [],
+      "full_name": "bioconda/artic/1.7.3"
+    },
+    {
+      "version": "1.7.4",
+      "distributions": [],
+      "full_name": "bioconda/artic/1.7.4"
+    },
+    {
+      "version": "1.7.5",
+      "distributions": [],
+      "full_name": "bioconda/artic/1.7.5"
+    },
+    {
+      "version": "1.8.0",
+      "distributions": [],
+      "full_name": "bioconda/artic/1.8.0"
+    },
+    {
+      "version": "1.8.1",
+      "distributions": [],
+      "full_name": "bioconda/artic/1.8.1"
+    },
+    {
+      "version": "1.8.2",
+      "distributions": [],
+      "full_name": "bioconda/artic/1.8.2"
+    },
+    {
+      "version": "1.8.3",
+      "distributions": [],
+      "full_name": "bioconda/artic/1.8.3"
+    },
+    {
+      "version": "1.8.4",
+      "distributions": [],
+      "full_name": "bioconda/artic/1.8.4"
+    },
+    {
+      "version": "1.8.5",
+      "distributions": [],
+      "full_name": "bioconda/artic/1.8.5"
+    },
+    {
+      "version": "1.9.0",
+      "distributions": [],
+      "full_name": "bioconda/artic/1.9.0"
+    },
+    {
+      "version": "1.9.1",
+      "distributions": [],
+      "full_name": "bioconda/artic/1.9.1"
+    },
+    {
+      "version": "1.10.0",
+      "distributions": [],
+      "full_name": "bioconda/artic/1.10.0"
+    },
+    {
+      "version": "1.10.1",
+      "distributions": [],
+      "full_name": "bioconda/artic/1.10.1"
+    },
+    {
+      "version": "1.10.2",
+      "distributions": [],
+      "full_name": "bioconda/artic/1.10.2"
+    },
+    {
+      "version": "1.10.3",
+      "distributions": [],
+      "full_name": "bioconda/artic/1.10.3"
+    },
+    {
+      "version": "1.11.0",
+      "distributions": [],
+      "full_name": "bioconda/artic/1.11.0"
+    },
+    {
+      "version": "1.11.1",
+      "distributions": [],
+      "full_name": "bioconda/artic/1.11.1"
+    },
+    {
+      "version": "1.11.2",
+      "distributions": [],
+      "full_name": "bioconda/artic/1.11.2"
+    },
+    {
+      "version": "1.12.0",
+      "distributions": [],
+      "full_name": "bioconda/artic/1.12.0"
+    },
+    {
+      "version": "1.12.1",
+      "distributions": [],
+      "full_name": "bioconda/artic/1.12.1"
+    }
+  ],
+  "watchers": 1,
+  "upvoted": 0,
+  "created_at": "2020-04-21 20:20:27.752000+00:00",
+  "modified_at": "2026-12-01 13:36:42.318000+00:00",
+  "files": [
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "artic-porechop",
+            "specs": [
+              [
+                "==",
+                "0.3.2pre."
+              ]
+            ]
+          },
+          {
+            "name": "bcftools",
+            "specs": [
+              [
+                "==",
+                "1.9."
+              ]
+            ]
+          },
+          {
+            "name": "biopython",
+            "specs": [
+              [
+                ">=",
+                "1.76"
+              ]
+            ]
+          },
+          {
+            "name": "bwa",
+            "specs": [
+              [
+                "==",
+                "0.7.17."
+              ]
+            ]
+          },
+          {
+            "name": "clint",
+            "specs": []
+          },
+          {
+            "name": "longshot",
+            "specs": [
+              [
+                ">=",
+                "0.4.1"
+              ]
+            ]
+          },
+          {
+            "name": "medaka",
+            "specs": [
+              [
+                ">=",
+                "0.12.1"
+              ]
+            ]
+          },
+          {
+            "name": "minimap2",
+            "specs": [
+              [
+                "==",
+                "2.17."
+              ]
+            ]
+          },
+          {
+            "name": "muscle",
+            "specs": [
+              [
+                ">=",
+                "3.8"
+              ]
+            ]
+          },
+          {
+            "name": "nanopolish",
+            "specs": [
+              [
+                ">=",
+                "0.13.0"
+              ]
+            ]
+          },
+          {
+            "name": "pandas",
+            "specs": [
+              [
+                "<",
+                "1"
+              ]
+            ]
+          },
+          {
+            "name": "pysam",
+            "specs": [
+              [
+                ">=",
+                "0.15.3"
+              ]
+            ]
+          },
+          {
+            "name": "python",
+            "specs": [
+              [
+                ">=",
+                "3"
+              ]
+            ]
+          },
+          {
+            "name": "pyvcf",
+            "specs": [
+              [
+                ">=",
+                "0.6.8"
+              ]
+            ]
+          },
+          {
+            "name": "requests",
+            "specs": []
+          },
+          {
+            "name": "samtools",
+            "specs": [
+              [
+                "==",
+                "1.9."
+              ]
+            ]
+          },
+          {
+            "name": "tqdm",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "noarch/artic-1.1.0_rc2-py_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "MIT",
+        "has_prefix": false,
+        "noarch": "python",
+        "machine": null,
+        "platform": null,
+        "depends": [
+          "artic-porechop 0.3.2pre.*",
+          "bcftools 1.9.*",
+          "biopython >=1.76",
+          "bwa 0.7.17.*",
+          "clint",
+          "longshot >=0.4.1",
+          "medaka >=0.12.1",
+          "minimap2 2.17.*",
+          "muscle >=3.8",
+          "nanopolish >=0.13.0",
+          "pandas <1",
+          "pysam >=0.15.3",
+          "python >=3",
+          "pyvcf >=0.6.8",
+          "requests",
+          "samtools 1.9.*",
+          "tqdm"
+        ],
+        "build": "py_0",
+        "timestamp": 1586980272999,
+        "arch": null,
+        "operatingsystem": null,
+        "target-triplet": "None-any-None",
+        "subdir": "noarch"
+      },
+      "upload_time": "2020-04-21 20:20:28.761000+00:00",
+      "md5": "fc035765564436defa593c7d6a4e05a9",
+      "sha256": "",
+      "size": 34523,
+      "full_name": "bioconda/artic/1.1.0_rc2/noarch/artic-1.1.0_rc2-py_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/artic-1.1.0_rc2-py_0.tar.bz2",
+      "type": "conda",
+      "version": "1.1.0_rc2",
+      "ndownloads": 3224,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "artic-porechop",
+            "specs": [
+              [
+                "==",
+                "0.3.2pre."
+              ]
+            ]
+          },
+          {
+            "name": "bcftools",
+            "specs": [
+              [
+                "==",
+                "1.9."
+              ]
+            ]
+          },
+          {
+            "name": "biopython",
+            "specs": [
+              [
+                ">=",
+                "1.76"
+              ]
+            ]
+          },
+          {
+            "name": "bwa",
+            "specs": [
+              [
+                "==",
+                "0.7.17."
+              ]
+            ]
+          },
+          {
+            "name": "clint",
+            "specs": []
+          },
+          {
+            "name": "longshot",
+            "specs": [
+              [
+                ">=",
+                "0.4.1"
+              ]
+            ]
+          },
+          {
+            "name": "medaka",
+            "specs": [
+              [
+                ">=",
+                "0.12.1"
+              ]
+            ]
+          },
+          {
+            "name": "minimap2",
+            "specs": [
+              [
+                "==",
+                "2.17."
+              ]
+            ]
+          },
+          {
+            "name": "muscle",
+            "specs": [
+              [
+                ">=",
+                "3.8"
+              ]
+            ]
+          },
+          {
+            "name": "nanopolish",
+            "specs": [
+              [
+                ">=",
+                "0.13.2"
+              ]
+            ]
+          },
+          {
+            "name": "pandas",
+            "specs": [
+              [
+                "<",
+                "1"
+              ]
+            ]
+          },
+          {
+            "name": "pysam",
+            "specs": [
+              [
+                ">=",
+                "0.15.3"
+              ]
+            ]
+          },
+          {
+            "name": "python",
+            "specs": [
+              [
+                ">=",
+                "3"
+              ]
+            ]
+          },
+          {
+            "name": "pyvcf",
+            "specs": [
+              [
+                ">=",
+                "0.6.8"
+              ]
+            ]
+          },
+          {
+            "name": "requests",
+            "specs": []
+          },
+          {
+            "name": "samtools",
+            "specs": [
+              [
+                "==",
+                "1.9."
+              ]
+            ]
+          },
+          {
+            "name": "tqdm",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "noarch/artic-1.1.1-py_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "MIT",
+        "has_prefix": false,
+        "noarch": "python",
+        "machine": null,
+        "platform": null,
+        "depends": [
+          "artic-porechop 0.3.2pre.*",
+          "bcftools 1.9.*",
+          "biopython >=1.76",
+          "bwa 0.7.17.*",
+          "clint",
+          "longshot >=0.4.1",
+          "medaka >=0.12.1",
+          "minimap2 2.17.*",
+          "muscle >=3.8",
+          "nanopolish >=0.13.2",
+          "pandas <1",
+          "pysam >=0.15.3",
+          "python >=3",
+          "pyvcf >=0.6.8",
+          "requests",
+          "samtools 1.9.*",
+          "tqdm"
+        ],
+        "build": "py_0",
+        "timestamp": 1590591027772,
+        "arch": null,
+        "operatingsystem": null,
+        "target-triplet": "None-any-None",
+        "subdir": "noarch"
+      },
+      "upload_time": "2020-05-27 18:02:16.702000+00:00",
+      "md5": "13fa0923fe692e728598d8917d53c9c0",
+      "sha256": "",
+      "size": 37507,
+      "full_name": "bioconda/artic/1.1.1/noarch/artic-1.1.1-py_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/artic-1.1.1-py_0.tar.bz2",
+      "type": "conda",
+      "version": "1.1.1",
+      "ndownloads": 389,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "artic-porechop",
+            "specs": [
+              [
+                "==",
+                "0.3.2pre."
+              ]
+            ]
+          },
+          {
+            "name": "bcftools",
+            "specs": [
+              [
+                "==",
+                "1.9."
+              ]
+            ]
+          },
+          {
+            "name": "biopython",
+            "specs": [
+              [
+                ">=",
+                "1.76"
+              ]
+            ]
+          },
+          {
+            "name": "bwa",
+            "specs": [
+              [
+                "==",
+                "0.7.17."
+              ]
+            ]
+          },
+          {
+            "name": "clint",
+            "specs": []
+          },
+          {
+            "name": "longshot",
+            "specs": [
+              [
+                ">=",
+                "0.4.1"
+              ]
+            ]
+          },
+          {
+            "name": "matplotlib-base",
+            "specs": []
+          },
+          {
+            "name": "medaka",
+            "specs": [
+              [
+                ">=",
+                "0.12.1"
+              ]
+            ]
+          },
+          {
+            "name": "minimap2",
+            "specs": [
+              [
+                "==",
+                "2.17."
+              ]
+            ]
+          },
+          {
+            "name": "muscle",
+            "specs": [
+              [
+                ">=",
+                "3.8"
+              ]
+            ]
+          },
+          {
+            "name": "nanopolish",
+            "specs": [
+              [
+                ">=",
+                "0.13.2"
+              ]
+            ]
+          },
+          {
+            "name": "pandas",
+            "specs": [
+              [
+                "<",
+                "1"
+              ]
+            ]
+          },
+          {
+            "name": "pysam",
+            "specs": [
+              [
+                ">=",
+                "0.15.3"
+              ]
+            ]
+          },
+          {
+            "name": "pytest",
+            "specs": []
+          },
+          {
+            "name": "python",
+            "specs": [
+              [
+                ">=",
+                "3"
+              ]
+            ]
+          },
+          {
+            "name": "pyvcf",
+            "specs": [
+              [
+                ">=",
+                "0.6.8"
+              ]
+            ]
+          },
+          {
+            "name": "requests",
+            "specs": []
+          },
+          {
+            "name": "samtools",
+            "specs": [
+              [
+                "==",
+                "1.9."
+              ]
+            ]
+          },
+          {
+            "name": "seaborn",
+            "specs": []
+          },
+          {
+            "name": "tqdm",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "noarch/artic-1.1.1-py_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "MIT",
+        "has_prefix": false,
+        "noarch": "python",
+        "machine": null,
+        "platform": null,
+        "depends": [
+          "artic-porechop 0.3.2pre.*",
+          "bcftools 1.9.*",
+          "biopython >=1.76",
+          "bwa 0.7.17.*",
+          "clint",
+          "longshot >=0.4.1",
+          "matplotlib-base",
+          "medaka >=0.12.1",
+          "minimap2 2.17.*",
+          "muscle >=3.8",
+          "nanopolish >=0.13.2",
+          "pandas <1",
+          "pysam >=0.15.3",
+          "pytest",
+          "python >=3",
+          "pyvcf >=0.6.8",
+          "requests",
+          "samtools 1.9.*",
+          "seaborn",
+          "tqdm"
+        ],
+        "build": "py_1",
+        "timestamp": 1590861456612,
+        "arch": null,
+        "operatingsystem": null,
+        "target-triplet": "None-any-None",
+        "subdir": "noarch"
+      },
+      "upload_time": "2020-05-30 18:58:18.276000+00:00",
+      "md5": "f0fdbc7d19e9169c5c347d63540c1b40",
+      "sha256": "",
+      "size": 37628,
+      "full_name": "bioconda/artic/1.1.1/noarch/artic-1.1.1-py_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/artic-1.1.1-py_1.tar.bz2",
+      "type": "conda",
+      "version": "1.1.1",
+      "ndownloads": 3207,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "artic-porechop",
+            "specs": [
+              [
+                "==",
+                "0.3.2pre."
+              ]
+            ]
+          },
+          {
+            "name": "bcftools",
+            "specs": [
+              [
+                "==",
+                "1.9."
+              ]
+            ]
+          },
+          {
+            "name": "biopython",
+            "specs": [
+              [
+                ">=",
+                "1.76"
+              ]
+            ]
+          },
+          {
+            "name": "bwa",
+            "specs": [
+              [
+                "==",
+                "0.7.17."
+              ]
+            ]
+          },
+          {
+            "name": "clint",
+            "specs": []
+          },
+          {
+            "name": "longshot",
+            "specs": [
+              [
+                ">=",
+                "0.4.1"
+              ]
+            ]
+          },
+          {
+            "name": "matplotlib-base",
+            "specs": []
+          },
+          {
+            "name": "medaka",
+            "specs": [
+              [
+                ">=",
+                "0.12.1"
+              ]
+            ]
+          },
+          {
+            "name": "minimap2",
+            "specs": [
+              [
+                "==",
+                "2.17."
+              ]
+            ]
+          },
+          {
+            "name": "muscle",
+            "specs": [
+              [
+                ">=",
+                "3.8"
+              ]
+            ]
+          },
+          {
+            "name": "nanopolish",
+            "specs": [
+              [
+                ">=",
+                "0.13.2"
+              ]
+            ]
+          },
+          {
+            "name": "pandas",
+            "specs": [
+              [
+                "<",
+                "1"
+              ]
+            ]
+          },
+          {
+            "name": "pysam",
+            "specs": [
+              [
+                ">=",
+                "0.15.3"
+              ]
+            ]
+          },
+          {
+            "name": "pytest",
+            "specs": []
+          },
+          {
+            "name": "python",
+            "specs": [
+              [
+                ">=",
+                "3"
+              ]
+            ]
+          },
+          {
+            "name": "pyvcf",
+            "specs": [
+              [
+                ">=",
+                "0.6.8"
+              ]
+            ]
+          },
+          {
+            "name": "requests",
+            "specs": []
+          },
+          {
+            "name": "samtools",
+            "specs": [
+              [
+                "==",
+                "1.9."
+              ]
+            ]
+          },
+          {
+            "name": "seaborn",
+            "specs": []
+          },
+          {
+            "name": "tqdm",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "noarch/artic-1.1.2-py_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "MIT",
+        "has_prefix": false,
+        "noarch": "python",
+        "machine": null,
+        "platform": null,
+        "depends": [
+          "artic-porechop 0.3.2pre.*",
+          "bcftools 1.9.*",
+          "biopython >=1.76",
+          "bwa 0.7.17.*",
+          "clint",
+          "longshot >=0.4.1",
+          "matplotlib-base",
+          "medaka >=0.12.1",
+          "minimap2 2.17.*",
+          "muscle >=3.8",
+          "nanopolish >=0.13.2",
+          "pandas <1",
+          "pysam >=0.15.3",
+          "pytest",
+          "python >=3",
+          "pyvcf >=0.6.8",
+          "requests",
+          "samtools 1.9.*",
+          "seaborn",
+          "tqdm"
+        ],
+        "build": "py_0",
+        "timestamp": 1591201320703,
+        "arch": null,
+        "operatingsystem": null,
+        "target-triplet": "None-any-None",
+        "subdir": "noarch"
+      },
+      "upload_time": "2020-06-03 19:55:31.949000+00:00",
+      "md5": "16b3d805c890d41749ad234b90dc6ef7",
+      "sha256": "",
+      "size": 37552,
+      "full_name": "bioconda/artic/1.1.2/noarch/artic-1.1.2-py_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/artic-1.1.2-py_0.tar.bz2",
+      "type": "conda",
+      "version": "1.1.2",
+      "ndownloads": 3219,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "artic-porechop",
+            "specs": [
+              [
+                "==",
+                "0.3.2pre."
+              ]
+            ]
+          },
+          {
+            "name": "bcftools",
+            "specs": [
+              [
+                "==",
+                "1.9."
+              ]
+            ]
+          },
+          {
+            "name": "biopython",
+            "specs": [
+              [
+                ">=",
+                "1.76"
+              ]
+            ]
+          },
+          {
+            "name": "bwa",
+            "specs": [
+              [
+                "==",
+                "0.7.17."
+              ]
+            ]
+          },
+          {
+            "name": "clint",
+            "specs": []
+          },
+          {
+            "name": "longshot",
+            "specs": [
+              [
+                ">=",
+                "0.4.1"
+              ]
+            ]
+          },
+          {
+            "name": "matplotlib-base",
+            "specs": []
+          },
+          {
+            "name": "medaka",
+            "specs": [
+              [
+                ">=",
+                "0.12.1"
+              ]
+            ]
+          },
+          {
+            "name": "minimap2",
+            "specs": [
+              [
+                "==",
+                "2.17."
+              ]
+            ]
+          },
+          {
+            "name": "muscle",
+            "specs": [
+              [
+                ">=",
+                "3.8"
+              ]
+            ]
+          },
+          {
+            "name": "nanopolish",
+            "specs": [
+              [
+                ">=",
+                "0.13.2"
+              ]
+            ]
+          },
+          {
+            "name": "pandas",
+            "specs": [
+              [
+                "<",
+                "1"
+              ]
+            ]
+          },
+          {
+            "name": "pysam",
+            "specs": [
+              [
+                ">=",
+                "0.15.3"
+              ]
+            ]
+          },
+          {
+            "name": "pytest",
+            "specs": []
+          },
+          {
+            "name": "python",
+            "specs": [
+              [
+                ">=",
+                "3"
+              ]
+            ]
+          },
+          {
+            "name": "pyvcf",
+            "specs": [
+              [
+                ">=",
+                "0.6.8"
+              ]
+            ]
+          },
+          {
+            "name": "requests",
+            "specs": []
+          },
+          {
+            "name": "samtools",
+            "specs": [
+              [
+                "==",
+                "1.9."
+              ]
+            ]
+          },
+          {
+            "name": "seaborn",
+            "specs": []
+          },
+          {
+            "name": "tqdm",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "noarch/artic-1.1.3-py_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "MIT",
+        "has_prefix": false,
+        "noarch": "python",
+        "machine": null,
+        "platform": null,
+        "depends": [
+          "artic-porechop 0.3.2pre.*",
+          "bcftools 1.9.*",
+          "biopython >=1.76",
+          "bwa 0.7.17.*",
+          "clint",
+          "longshot >=0.4.1",
+          "matplotlib-base",
+          "medaka >=0.12.1",
+          "minimap2 2.17.*",
+          "muscle >=3.8",
+          "nanopolish >=0.13.2",
+          "pandas <1",
+          "pysam >=0.15.3",
+          "pytest",
+          "python >=3",
+          "pyvcf >=0.6.8",
+          "requests",
+          "samtools 1.9.*",
+          "seaborn",
+          "tqdm"
+        ],
+        "build": "py_0",
+        "timestamp": 1591698094977,
+        "arch": null,
+        "operatingsystem": null,
+        "target-triplet": "None-any-None",
+        "subdir": "noarch"
+      },
+      "upload_time": "2020-06-09 17:30:08.047000+00:00",
+      "md5": "e7a689b3bb929e885a791770bed52fa2",
+      "sha256": "",
+      "size": 37687,
+      "full_name": "bioconda/artic/1.1.3/noarch/artic-1.1.3-py_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/artic-1.1.3-py_0.tar.bz2",
+      "type": "conda",
+      "version": "1.1.3",
+      "ndownloads": 629,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "artic-porechop",
+            "specs": [
+              [
+                "==",
+                "0.3.2pre."
+              ]
+            ]
+          },
+          {
+            "name": "bcftools",
+            "specs": [
+              [
+                "==",
+                "1.10.2."
+              ]
+            ]
+          },
+          {
+            "name": "biopython",
+            "specs": [
+              [
+                ">=",
+                "1.76"
+              ]
+            ]
+          },
+          {
+            "name": "bwa",
+            "specs": [
+              [
+                "==",
+                "0.7.17."
+              ]
+            ]
+          },
+          {
+            "name": "clint",
+            "specs": []
+          },
+          {
+            "name": "longshot",
+            "specs": [
+              [
+                ">=",
+                "0.4.1"
+              ]
+            ]
+          },
+          {
+            "name": "matplotlib-base",
+            "specs": []
+          },
+          {
+            "name": "medaka",
+            "specs": [
+              [
+                ">=",
+                "0.12.1"
+              ]
+            ]
+          },
+          {
+            "name": "minimap2",
+            "specs": [
+              [
+                "==",
+                "2.17."
+              ]
+            ]
+          },
+          {
+            "name": "muscle",
+            "specs": [
+              [
+                ">=",
+                "3.8"
+              ]
+            ]
+          },
+          {
+            "name": "nanopolish",
+            "specs": [
+              [
+                ">=",
+                "0.13.2"
+              ]
+            ]
+          },
+          {
+            "name": "pandas",
+            "specs": [
+              [
+                "<",
+                "1"
+              ]
+            ]
+          },
+          {
+            "name": "pysam",
+            "specs": [
+              [
+                ">=",
+                "0.15.3"
+              ]
+            ]
+          },
+          {
+            "name": "pytest",
+            "specs": []
+          },
+          {
+            "name": "python",
+            "specs": [
+              [
+                ">=",
+                "3"
+              ]
+            ]
+          },
+          {
+            "name": "pyvcf",
+            "specs": [
+              [
+                ">=",
+                "0.6.8"
+              ]
+            ]
+          },
+          {
+            "name": "requests",
+            "specs": []
+          },
+          {
+            "name": "samtools",
+            "specs": [
+              [
+                "==",
+                "1.10."
+              ]
+            ]
+          },
+          {
+            "name": "seaborn",
+            "specs": []
+          },
+          {
+            "name": "tqdm",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "noarch/artic-1.1.3-py_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "MIT",
+        "has_prefix": false,
+        "noarch": "python",
+        "machine": null,
+        "platform": null,
+        "depends": [
+          "artic-porechop 0.3.2pre.*",
+          "bcftools 1.10.2.*",
+          "biopython >=1.76",
+          "bwa 0.7.17.*",
+          "clint",
+          "longshot >=0.4.1",
+          "matplotlib-base",
+          "medaka >=0.12.1",
+          "minimap2 2.17.*",
+          "muscle >=3.8",
+          "nanopolish >=0.13.2",
+          "pandas <1",
+          "pysam >=0.15.3",
+          "pytest",
+          "python >=3",
+          "pyvcf >=0.6.8",
+          "requests",
+          "samtools 1.10.*",
+          "seaborn",
+          "tqdm"
+        ],
+        "build": "py_1",
+        "timestamp": 1599745123610,
+        "arch": null,
+        "operatingsystem": null,
+        "target-triplet": "None-any-None",
+        "subdir": "noarch"
+      },
+      "upload_time": "2020-09-10 15:02:54.578000+00:00",
+      "md5": "61dfacb08e0c2ac7439b1f7aa22ba47a",
+      "sha256": "",
+      "size": 37830,
+      "full_name": "bioconda/artic/1.1.3/noarch/artic-1.1.3-py_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/artic-1.1.3-py_1.tar.bz2",
+      "type": "conda",
+      "version": "1.1.3",
+      "ndownloads": 5138,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "artic-porechop",
+            "specs": [
+              [
+                "==",
+                "0.3.2pre."
+              ]
+            ]
+          },
+          {
+            "name": "artic-tools",
+            "specs": [
+              [
+                "==",
+                "0.2.6."
+              ]
+            ]
+          },
+          {
+            "name": "bcftools",
+            "specs": [
+              [
+                "==",
+                "1.10.2."
+              ]
+            ]
+          },
+          {
+            "name": "biopython",
+            "specs": [
+              [
+                ">=",
+                "1.76"
+              ]
+            ]
+          },
+          {
+            "name": "bwa",
+            "specs": [
+              [
+                "==",
+                "0.7.17."
+              ]
+            ]
+          },
+          {
+            "name": "clint",
+            "specs": []
+          },
+          {
+            "name": "htslib",
+            "specs": [
+              [
+                "==",
+                "1.10.2."
+              ]
+            ]
+          },
+          {
+            "name": "longshot",
+            "specs": [
+              [
+                ">=",
+                "0.4.1"
+              ]
+            ]
+          },
+          {
+            "name": "medaka",
+            "specs": [
+              [
+                ">=",
+                "1.0.3"
+              ]
+            ]
+          },
+          {
+            "name": "minimap2",
+            "specs": [
+              [
+                "==",
+                "2.17."
+              ]
+            ]
+          },
+          {
+            "name": "muscle",
+            "specs": [
+              [
+                ">=",
+                "3.8"
+              ]
+            ]
+          },
+          {
+            "name": "nanopolish",
+            "specs": [
+              [
+                ">=",
+                "0.13.2"
+              ]
+            ]
+          },
+          {
+            "name": "pandas",
+            "specs": [
+              [
+                "<",
+                "1"
+              ]
+            ]
+          },
+          {
+            "name": "pip",
+            "specs": []
+          },
+          {
+            "name": "pysam",
+            "specs": [
+              [
+                ">=",
+                "0.15.3"
+              ]
+            ]
+          },
+          {
+            "name": "pysam",
+            "specs": [
+              [
+                ">=",
+                "0.16.0.1"
+              ]
+            ]
+          },
+          {
+            "name": "pytest",
+            "specs": []
+          },
+          {
+            "name": "python",
+            "specs": [
+              [
+                ">=",
+                "3"
+              ]
+            ]
+          },
+          {
+            "name": "pyvcf",
+            "specs": [
+              [
+                ">=",
+                "0.6.8"
+              ]
+            ]
+          },
+          {
+            "name": "requests",
+            "specs": []
+          },
+          {
+            "name": "samtools",
+            "specs": [
+              [
+                "==",
+                "1.10."
+              ]
+            ]
+          },
+          {
+            "name": "tqdm",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "noarch/artic-1.2.0-py_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "MIT",
+        "has_prefix": false,
+        "noarch": "python",
+        "machine": null,
+        "platform": null,
+        "depends": [
+          "artic-porechop 0.3.2pre.*",
+          "artic-tools 0.2.6.*",
+          "bcftools 1.10.2.*",
+          "biopython >=1.76",
+          "bwa 0.7.17.*",
+          "clint",
+          "htslib 1.10.2.*",
+          "longshot >=0.4.1",
+          "medaka >=1.0.3",
+          "minimap2 2.17.*",
+          "muscle >=3.8",
+          "nanopolish >=0.13.2",
+          "pandas <1",
+          "pip",
+          "pysam >=0.15.3",
+          "pysam >=0.16.0.1",
+          "pytest",
+          "python >=3",
+          "pyvcf >=0.6.8",
+          "requests",
+          "samtools 1.10.*",
+          "tqdm"
+        ],
+        "build": "py_0",
+        "timestamp": 1610465806339,
+        "arch": null,
+        "operatingsystem": null,
+        "target-triplet": "None-any-None",
+        "subdir": "noarch"
+      },
+      "upload_time": "2021-01-12 16:22:08.547000+00:00",
+      "md5": "af1d99355831a59d7e9f327af86f79aa",
+      "sha256": "",
+      "size": 936137,
+      "full_name": "bioconda/artic/1.2.0/noarch/artic-1.2.0-py_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/artic-1.2.0-py_0.tar.bz2",
+      "type": "conda",
+      "version": "1.2.0",
+      "ndownloads": 3221,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "artic-porechop",
+            "specs": [
+              [
+                "==",
+                "0.3.2pre."
+              ]
+            ]
+          },
+          {
+            "name": "artic-tools",
+            "specs": [
+              [
+                "==",
+                "0.2.6."
+              ]
+            ]
+          },
+          {
+            "name": "bcftools",
+            "specs": [
+              [
+                "==",
+                "1.10.2."
+              ]
+            ]
+          },
+          {
+            "name": "biopython",
+            "specs": [
+              [
+                ">=",
+                "1.76"
+              ]
+            ]
+          },
+          {
+            "name": "bwa",
+            "specs": [
+              [
+                "==",
+                "0.7.17."
+              ]
+            ]
+          },
+          {
+            "name": "clint",
+            "specs": []
+          },
+          {
+            "name": "htslib",
+            "specs": [
+              [
+                "==",
+                "1.10.2."
+              ]
+            ]
+          },
+          {
+            "name": "longshot",
+            "specs": [
+              [
+                ">=",
+                "0.4.1"
+              ]
+            ]
+          },
+          {
+            "name": "medaka",
+            "specs": [
+              [
+                ">=",
+                "1.0.3"
+              ]
+            ]
+          },
+          {
+            "name": "minimap2",
+            "specs": [
+              [
+                "==",
+                "2.17."
+              ]
+            ]
+          },
+          {
+            "name": "multiqc",
+            "specs": []
+          },
+          {
+            "name": "muscle",
+            "specs": [
+              [
+                ">=",
+                "3.8"
+              ]
+            ]
+          },
+          {
+            "name": "nanopolish",
+            "specs": [
+              [
+                ">=",
+                "0.13.2"
+              ]
+            ]
+          },
+          {
+            "name": "pandas",
+            "specs": [
+              [
+                "<",
+                "1"
+              ]
+            ]
+          },
+          {
+            "name": "pip",
+            "specs": []
+          },
+          {
+            "name": "pysam",
+            "specs": [
+              [
+                ">=",
+                "0.15.3"
+              ]
+            ]
+          },
+          {
+            "name": "pysam",
+            "specs": [
+              [
+                ">=",
+                "0.16.0.1"
+              ]
+            ]
+          },
+          {
+            "name": "pytest",
+            "specs": []
+          },
+          {
+            "name": "python",
+            "specs": [
+              [
+                ">=",
+                "3"
+              ]
+            ]
+          },
+          {
+            "name": "pyvcf",
+            "specs": [
+              [
+                ">=",
+                "0.6.8"
+              ]
+            ]
+          },
+          {
+            "name": "requests",
+            "specs": []
+          },
+          {
+            "name": "samtools",
+            "specs": [
+              [
+                "==",
+                "1.10."
+              ]
+            ]
+          },
+          {
+            "name": "tqdm",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "noarch/artic-1.2.1-py_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "MIT",
+        "has_prefix": false,
+        "noarch": "python",
+        "machine": null,
+        "platform": null,
+        "depends": [
+          "artic-porechop 0.3.2pre.*",
+          "artic-tools 0.2.6.*",
+          "bcftools 1.10.2.*",
+          "biopython >=1.76",
+          "bwa 0.7.17.*",
+          "clint",
+          "htslib 1.10.2.*",
+          "longshot >=0.4.1",
+          "medaka >=1.0.3",
+          "minimap2 2.17.*",
+          "multiqc",
+          "muscle >=3.8",
+          "nanopolish >=0.13.2",
+          "pandas <1",
+          "pip",
+          "pysam >=0.15.3",
+          "pysam >=0.16.0.1",
+          "pytest",
+          "python >=3",
+          "pyvcf >=0.6.8",
+          "requests",
+          "samtools 1.10.*",
+          "tqdm"
+        ],
+        "build": "py_0",
+        "timestamp": 1610656150380,
+        "arch": null,
+        "operatingsystem": null,
+        "target-triplet": "None-any-None",
+        "subdir": "noarch"
+      },
+      "upload_time": "2021-01-14 21:21:37.142000+00:00",
+      "md5": "318fe0ddf9684fa40c546cdffd491346",
+      "sha256": "",
+      "size": 39591,
+      "full_name": "bioconda/artic/1.2.1/noarch/artic-1.2.1-py_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/artic-1.2.1-py_0.tar.bz2",
+      "type": "conda",
+      "version": "1.2.1",
+      "ndownloads": 5926,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "artic-porechop",
+            "specs": [
+              [
+                "==",
+                "0.3.2pre."
+              ]
+            ]
+          },
+          {
+            "name": "artic-tools",
+            "specs": [
+              [
+                "==",
+                "0.2.6."
+              ]
+            ]
+          },
+          {
+            "name": "bcftools",
+            "specs": [
+              [
+                "==",
+                "1.10.2."
+              ]
+            ]
+          },
+          {
+            "name": "biopython",
+            "specs": [
+              [
+                "==",
+                "1.76."
+              ]
+            ]
+          },
+          {
+            "name": "bwa",
+            "specs": [
+              [
+                "==",
+                "0.7.17."
+              ]
+            ]
+          },
+          {
+            "name": "clint",
+            "specs": []
+          },
+          {
+            "name": "htslib",
+            "specs": [
+              [
+                "==",
+                "1.10.2."
+              ]
+            ]
+          },
+          {
+            "name": "longshot",
+            "specs": [
+              [
+                "==",
+                "0.4.1."
+              ]
+            ]
+          },
+          {
+            "name": "medaka",
+            "specs": [
+              [
+                "==",
+                "1.0.3."
+              ]
+            ]
+          },
+          {
+            "name": "minimap2",
+            "specs": [
+              [
+                "==",
+                "2.17."
+              ]
+            ]
+          },
+          {
+            "name": "multiqc",
+            "specs": []
+          },
+          {
+            "name": "muscle",
+            "specs": [
+              [
+                "==",
+                "3.8."
+              ]
+            ]
+          },
+          {
+            "name": "nanopolish",
+            "specs": [
+              [
+                "==",
+                "0.13.2."
+              ]
+            ]
+          },
+          {
+            "name": "pandas",
+            "specs": [
+              [
+                "==",
+                "0.23.0."
+              ]
+            ]
+          },
+          {
+            "name": "pip",
+            "specs": []
+          },
+          {
+            "name": "pysam",
+            "specs": [
+              [
+                "==",
+                "0.16.0.1."
+              ]
+            ]
+          },
+          {
+            "name": "pytest",
+            "specs": []
+          },
+          {
+            "name": "python",
+            "specs": [
+              [
+                "==",
+                "3.6.13."
+              ]
+            ]
+          },
+          {
+            "name": "pyvcf",
+            "specs": [
+              [
+                "==",
+                "0.6.8."
+              ]
+            ]
+          },
+          {
+            "name": "requests",
+            "specs": []
+          },
+          {
+            "name": "samtools",
+            "specs": [
+              [
+                "==",
+                "1.10."
+              ]
+            ]
+          },
+          {
+            "name": "tqdm",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "noarch/artic-1.2.2-pyhdfd78af_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "MIT",
+        "has_prefix": false,
+        "noarch": "python",
+        "machine": null,
+        "platform": null,
+        "depends": [
+          "artic-porechop 0.3.2pre.*",
+          "artic-tools 0.2.6.*",
+          "bcftools 1.10.2.*",
+          "biopython 1.76.*",
+          "bwa 0.7.17.*",
+          "clint",
+          "htslib 1.10.2.*",
+          "longshot 0.4.1.*",
+          "medaka 1.0.3.*",
+          "minimap2 2.17.*",
+          "multiqc",
+          "muscle 3.8.*",
+          "nanopolish 0.13.2.*",
+          "pandas 0.23.0.*",
+          "pip",
+          "pysam 0.16.0.1.*",
+          "pytest",
+          "python 3.6.13.*",
+          "pyvcf 0.6.8.*",
+          "requests",
+          "samtools 1.10.*",
+          "tqdm"
+        ],
+        "build": "pyhdfd78af_0",
+        "timestamp": 1645637208492,
+        "arch": null,
+        "operatingsystem": null,
+        "target-triplet": "None-any-None",
+        "subdir": "noarch"
+      },
+      "upload_time": "2022-02-23 17:49:40.235000+00:00",
+      "md5": "71d8f01f09f77d58dbeacb416f3c731b",
+      "sha256": "",
+      "size": 40734,
+      "full_name": "bioconda/artic/1.2.2/noarch/artic-1.2.2-pyhdfd78af_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/artic-1.2.2-pyhdfd78af_0.tar.bz2",
+      "type": "conda",
+      "version": "1.2.2",
+      "ndownloads": 3410,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "noarch/artic-1.2.3-pyhdfd78af_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "MIT",
+        "has_prefix": false,
+        "noarch": "python",
+        "machine": null,
+        "platform": null,
+        "depends": [
+          "artic-porechop 0.3.2pre.*",
+          "artic-tools 0.2.6.*",
+          "bcftools 1.15.1.*",
+          "biopython 1.79.*",
+          "bwa 0.7.17.*",
+          "clint 0.5.1.*",
+          "htslib 1.15.1.*",
+          "longshot 0.4.5.*",
+          "medaka >=1.6.1",
+          "minimap2 2.24.*",
+          "multiqc 1.13.*",
+          "muscle 3.8.*",
+          "nanopolish 0.14.0.*",
+          "pandas 1.4.4.*",
+          "pip",
+          "pyfaidx 0.6.0.*",
+          "pysam",
+          "pytest 7.1.3.*",
+          "python 3.8.13.*",
+          "pyvcf 0.6.8.*",
+          "requests 2.28.*",
+          "samtools 1.15.*",
+          "tqdm 4.64.*"
+        ],
+        "build": "pyhdfd78af_0",
+        "timestamp": 1663851000882,
+        "arch": null,
+        "operatingsystem": null,
+        "target-triplet": "None-any-None",
+        "subdir": "noarch"
+      },
+      "upload_time": "2022-09-22 20:00:42.331000+00:00",
+      "md5": "f081e595fb42182e1cc07628fefc4f39",
+      "sha256": "",
+      "size": 41374,
+      "full_name": "bioconda/artic/1.2.3/noarch/artic-1.2.3-pyhdfd78af_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/artic-1.2.3-pyhdfd78af_0.tar.bz2",
+      "type": "conda",
+      "version": "1.2.3",
+      "ndownloads": 3726,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "noarch/artic-1.2.4-pyh7cba7a3_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": null,
+        "machine": null,
+        "target-triplet": "None-any-None",
+        "has_prefix": false,
+        "arch": null,
+        "build": "pyh7cba7a3_0",
+        "build_number": 0,
+        "depends": [
+          "artic-porechop >=0.3.2pre",
+          "artic-tools",
+          "bcftools",
+          "biopython",
+          "bwa",
+          "clint",
+          "htslib",
+          "keras-preprocessing >=1.1.2",
+          "longshot",
+          "medaka >=1.10.0",
+          "minimap2 >=2.26",
+          "multiqc",
+          "muscle 3.8.*",
+          "nanopolish >=0.14.0",
+          "pandas",
+          "pip",
+          "pyfaidx",
+          "pysam",
+          "pytest",
+          "python",
+          "pyvcf",
+          "requests",
+          "samtools",
+          "tqdm"
+        ],
+        "license": "MIT",
+        "noarch": "python",
+        "platform": null,
+        "subdir": "noarch",
+        "timestamp": 1701721474264
+      },
+      "upload_time": "2023-12-05 12:13:29.223000+00:00",
+      "md5": "ca8f2d5312c96f2948f7bd7b16dd414b",
+      "sha256": "",
+      "size": 42260,
+      "full_name": "bioconda/artic/1.2.4/noarch/artic-1.2.4-pyh7cba7a3_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/artic-1.2.4-pyh7cba7a3_0.tar.bz2",
+      "type": "conda",
+      "version": "1.2.4",
+      "ndownloads": 317,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "noarch/artic-1.2.4-pyh7cba7a3_1.tar.bz2",
+      "attrs": {
+        "operatingsystem": null,
+        "machine": null,
+        "target-triplet": "None-any-None",
+        "has_prefix": false,
+        "arch": null,
+        "build": "pyh7cba7a3_1",
+        "build_number": 1,
+        "depends": [
+          "artic-porechop >=0.3.2pre",
+          "artic-tools",
+          "bcftools",
+          "biopython",
+          "bwa",
+          "clint",
+          "htslib",
+          "keras-preprocessing >=1.1.2",
+          "longshot",
+          "medaka >=1.10.0",
+          "minimap2 >=2.26",
+          "multiqc",
+          "muscle 3.8.*",
+          "nanopolish >=0.14.0",
+          "pandas",
+          "pip",
+          "pyfaidx 0.6.0.*",
+          "pysam",
+          "pytest",
+          "python",
+          "pyvcf",
+          "requests",
+          "samtools",
+          "tqdm"
+        ],
+        "license": "MIT",
+        "noarch": "python",
+        "platform": null,
+        "subdir": "noarch",
+        "timestamp": 1702645896078
+      },
+      "upload_time": "2023-12-15 14:08:13.293000+00:00",
+      "md5": "3b9aa0e39df5086acd25f3a4ea496ec0",
+      "sha256": "",
+      "size": 42403,
+      "full_name": "bioconda/artic/1.2.4/noarch/artic-1.2.4-pyh7cba7a3_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/artic-1.2.4-pyh7cba7a3_1.tar.bz2",
+      "type": "conda",
+      "version": "1.2.4",
+      "ndownloads": 2681,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "noarch/artic-1.5.1-pyhdfd78af_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": null,
+        "machine": null,
+        "target-triplet": "None-any-None",
+        "has_prefix": true,
+        "subdir": "noarch",
+        "arch": null,
+        "build": "pyhdfd78af_0",
+        "build_number": 0,
+        "depends": [
+          "bcftools",
+          "biopython",
+          "bwa",
+          "clair3",
+          "clint",
+          "cyvcf2",
+          "htslib",
+          "minimap2",
+          "multiqc",
+          "muscle <5.1",
+          "pandas",
+          "pip",
+          "pyfaidx 0.6.0.*",
+          "pysam",
+          "pytest",
+          "python 3.9",
+          "requests",
+          "samtools",
+          "tqdm"
+        ],
+        "license": "MIT",
+        "noarch": "python",
+        "platform": null,
+        "timestamp": 1731513407614
+      },
+      "upload_time": "2024-11-13 16:09:17.704000+00:00",
+      "md5": "eab5dc28cb241f3ab4e7829d1d029c42",
+      "sha256": "8217e221b767ec15013f2820fa5acae0fb111e2dc932c0c5970ac7c84db0ddc4",
+      "size": 38376,
+      "full_name": "bioconda/artic/1.5.1/noarch/artic-1.5.1-pyhdfd78af_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/artic-1.5.1-pyhdfd78af_0.tar.bz2",
+      "type": "conda",
+      "version": "1.5.1",
+      "ndownloads": 877,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "noarch/artic-1.5.2-pyhdfd78af_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": null,
+        "machine": null,
+        "target-triplet": "None-any-None",
+        "has_prefix": false,
+        "subdir": "noarch",
+        "arch": null,
+        "build": "pyhdfd78af_0",
+        "build_number": 0,
+        "depends": [
+          "bcftools",
+          "biopython",
+          "bwa",
+          "clair3",
+          "clint",
+          "cyvcf2",
+          "htslib",
+          "minimap2",
+          "multiqc",
+          "muscle <5.1",
+          "pandas",
+          "pyfaidx 0.6.0.*",
+          "pysam",
+          "pytest",
+          "python 3.9",
+          "requests",
+          "samtools",
+          "tqdm"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "noarch": "python",
+        "platform": null,
+        "timestamp": 1731527080190
+      },
+      "upload_time": "2024-11-13 19:57:17.815000+00:00",
+      "md5": "9461d96379f86cafaee5442f19cb21d6",
+      "sha256": "7cc482e746a8149be40ce71c545ed7f108bebb988c5b526612628a5f9460d85e",
+      "size": 37729,
+      "full_name": "bioconda/artic/1.5.2/noarch/artic-1.5.2-pyhdfd78af_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/artic-1.5.2-pyhdfd78af_0.tar.bz2",
+      "type": "conda",
+      "version": "1.5.2",
+      "ndownloads": 874,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "noarch/artic-1.5.3-pyhdfd78af_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": null,
+        "machine": null,
+        "target-triplet": "None-any-None",
+        "has_prefix": false,
+        "subdir": "noarch",
+        "arch": null,
+        "build": "pyhdfd78af_0",
+        "build_number": 0,
+        "depends": [
+          "bcftools",
+          "biopython",
+          "bwa",
+          "clair3",
+          "clint",
+          "cyvcf2",
+          "htslib",
+          "minimap2",
+          "multiqc",
+          "muscle <5.1",
+          "pandas",
+          "pyfaidx 0.6.0.*",
+          "pysam",
+          "pytest",
+          "python 3.9",
+          "requests",
+          "samtools",
+          "tqdm"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "noarch": "python",
+        "platform": null,
+        "timestamp": 1731582999866
+      },
+      "upload_time": "2024-11-14 11:27:51.312000+00:00",
+      "md5": "ddfb7be3ee874223645ae96b5a254a68",
+      "sha256": "e71276dc14f03b330a8700df32f27619e2658ba2067d5779bf397093d6f2fb41",
+      "size": 37583,
+      "full_name": "bioconda/artic/1.5.3/noarch/artic-1.5.3-pyhdfd78af_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/artic-1.5.3-pyhdfd78af_0.tar.bz2",
+      "type": "conda",
+      "version": "1.5.3",
+      "ndownloads": 879,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "noarch/artic-1.5.4-pyhdfd78af_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": null,
+        "machine": null,
+        "target-triplet": "None-any-None",
+        "has_prefix": false,
+        "subdir": "noarch",
+        "arch": null,
+        "build": "pyhdfd78af_0",
+        "build_number": 0,
+        "depends": [
+          "bcftools",
+          "biopython",
+          "bwa",
+          "clair3",
+          "clint",
+          "cyvcf2",
+          "htslib",
+          "minimap2",
+          "multiqc",
+          "muscle <5.1",
+          "pandas",
+          "pyfaidx 0.6.0.*",
+          "pysam",
+          "pytest",
+          "python 3.9",
+          "requests",
+          "samtools",
+          "tqdm"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "noarch": "python",
+        "platform": null,
+        "timestamp": 1732191560307
+      },
+      "upload_time": "2024-11-21 13:07:06.096000+00:00",
+      "md5": "f165dcf688156ad13f4b0e102dc128fd",
+      "sha256": "619c9fbede1bee17c9223cb65f272e555b77dee88b9d7cf6787de18317bd91d8",
+      "size": 37575,
+      "full_name": "bioconda/artic/1.5.4/noarch/artic-1.5.4-pyhdfd78af_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/artic-1.5.4-pyhdfd78af_0.tar.bz2",
+      "type": "conda",
+      "version": "1.5.4",
+      "ndownloads": 855,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "noarch/artic-1.5.5-pyhdfd78af_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": null,
+        "machine": null,
+        "target-triplet": "None-any-None",
+        "has_prefix": false,
+        "subdir": "noarch",
+        "arch": null,
+        "build": "pyhdfd78af_0",
+        "build_number": 0,
+        "depends": [
+          "bcftools",
+          "biopython",
+          "bwa",
+          "clair3",
+          "clint",
+          "cyvcf2",
+          "htslib",
+          "mafft",
+          "minimap2",
+          "multiqc",
+          "pandas",
+          "pyfaidx 0.6.0.*",
+          "pysam",
+          "pytest",
+          "python 3.9",
+          "requests",
+          "samtools",
+          "tqdm"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "noarch": "python",
+        "platform": null,
+        "timestamp": 1732197082213
+      },
+      "upload_time": "2024-11-21 14:04:56.803000+00:00",
+      "md5": "45ca0d56cc7312cd17192b9976aed399",
+      "sha256": "e6711ff8c3b5c21de2cbd22291b838fa949c0b986d16a7224c87302c8bb4b9a6",
+      "size": 37585,
+      "full_name": "bioconda/artic/1.5.5/noarch/artic-1.5.5-pyhdfd78af_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/artic-1.5.5-pyhdfd78af_0.tar.bz2",
+      "type": "conda",
+      "version": "1.5.5",
+      "ndownloads": 229,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "noarch/artic-1.5.5-pyhdfd78af_1.tar.bz2",
+      "attrs": {
+        "operatingsystem": null,
+        "machine": null,
+        "target-triplet": "None-any-None",
+        "has_prefix": false,
+        "subdir": "noarch",
+        "arch": null,
+        "build": "pyhdfd78af_1",
+        "build_number": 1,
+        "depends": [
+          "bcftools",
+          "biopython",
+          "bwa",
+          "clair3",
+          "clint",
+          "cyvcf2",
+          "htslib",
+          "mafft",
+          "minimap2",
+          "multiqc",
+          "pandas",
+          "pysam",
+          "pytest",
+          "python 3.9",
+          "requests",
+          "samtools",
+          "tqdm"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "noarch": "python",
+        "platform": null,
+        "timestamp": 1732202285041
+      },
+      "upload_time": "2024-11-21 16:01:55.078000+00:00",
+      "md5": "c9764fea666febe050b0a644bb94a627",
+      "sha256": "dcf53423531cc4464ab4cf538a5a7cefd0dcd62e0cc5d56ff1fe3641923e3688",
+      "size": 37472,
+      "full_name": "bioconda/artic/1.5.5/noarch/artic-1.5.5-pyhdfd78af_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/artic-1.5.5-pyhdfd78af_1.tar.bz2",
+      "type": "conda",
+      "version": "1.5.5",
+      "ndownloads": 886,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "noarch/artic-1.5.6-pyhdfd78af_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": null,
+        "machine": null,
+        "target-triplet": "None-any-None",
+        "has_prefix": false,
+        "subdir": "noarch",
+        "arch": null,
+        "build": "pyhdfd78af_0",
+        "build_number": 0,
+        "depends": [
+          "bcftools",
+          "biopython",
+          "bwa",
+          "clair3",
+          "clint",
+          "cyvcf2",
+          "htslib",
+          "mafft",
+          "minimap2",
+          "multiqc",
+          "pandas",
+          "pysam",
+          "pytest",
+          "python 3.9",
+          "requests",
+          "samtools",
+          "tqdm"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "noarch": "python",
+        "platform": null,
+        "timestamp": 1732789538956
+      },
+      "upload_time": "2024-11-28 10:37:14.087000+00:00",
+      "md5": "022a8a5ff0fe32956e67e20f7897ef5a",
+      "sha256": "141a2dc7ef9e49e5145faf906ae0648cc40b1b266a5ff894de7b21189e9964e8",
+      "size": 37470,
+      "full_name": "bioconda/artic/1.5.6/noarch/artic-1.5.6-pyhdfd78af_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/artic-1.5.6-pyhdfd78af_0.tar.bz2",
+      "type": "conda",
+      "version": "1.5.6",
+      "ndownloads": 846,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "noarch/artic-1.5.7-pyhdfd78af_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": null,
+        "machine": null,
+        "target-triplet": "None-any-None",
+        "has_prefix": false,
+        "subdir": "noarch",
+        "arch": null,
+        "build": "pyhdfd78af_0",
+        "build_number": 0,
+        "depends": [
+          "bcftools",
+          "biopython",
+          "bwa",
+          "clair3 >=1.0.0",
+          "clint",
+          "cyvcf2",
+          "htslib",
+          "mafft",
+          "minimap2",
+          "multiqc",
+          "pandas",
+          "pysam",
+          "pytest",
+          "python >=3.7",
+          "requests",
+          "samtools",
+          "tqdm"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "noarch": "python",
+        "platform": null,
+        "timestamp": 1733316357737
+      },
+      "upload_time": "2024-12-04 13:00:17.402000+00:00",
+      "md5": "36d57ede255fb8ba78ea95f8a803a2f5",
+      "sha256": "6a879fd2a984ab6492f582e0c896e159be038ec62f15da208e8a920c0453c400",
+      "size": 39357,
+      "full_name": "bioconda/artic/1.5.7/noarch/artic-1.5.7-pyhdfd78af_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/artic-1.5.7-pyhdfd78af_0.tar.bz2",
+      "type": "conda",
+      "version": "1.5.7",
+      "ndownloads": 847,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "noarch/artic-1.5.8-pyhdfd78af_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": null,
+        "machine": null,
+        "target-triplet": "None-any-None",
+        "has_prefix": false,
+        "subdir": "noarch",
+        "arch": null,
+        "build": "pyhdfd78af_0",
+        "build_number": 0,
+        "depends": [
+          "bcftools",
+          "biopython",
+          "bwa",
+          "clair3 >=1.0.0",
+          "clint",
+          "cyvcf2",
+          "htslib",
+          "mafft",
+          "minimap2",
+          "multiqc",
+          "pandas",
+          "pysam",
+          "pytest",
+          "python >=3.7",
+          "requests",
+          "samtools",
+          "seqtk",
+          "tqdm"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "noarch": "python",
+        "platform": null,
+        "timestamp": 1733844729125
+      },
+      "upload_time": "2024-12-10 15:46:21.953000+00:00",
+      "md5": "c7778c57416def974c6c36671fea209d",
+      "sha256": "751ffb8994a913880b777a1fdcbc3541c094f9624693cf96ebf23d911544f049",
+      "size": 39374,
+      "full_name": "bioconda/artic/1.5.8/noarch/artic-1.5.8-pyhdfd78af_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/artic-1.5.8-pyhdfd78af_0.tar.bz2",
+      "type": "conda",
+      "version": "1.5.8",
+      "ndownloads": 867,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "noarch/artic-1.6.0-pyhdfd78af_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": null,
+        "machine": null,
+        "target-triplet": "None-any-None",
+        "has_prefix": false,
+        "subdir": "noarch",
+        "arch": null,
+        "build": "pyhdfd78af_0",
+        "build_number": 0,
+        "depends": [
+          "bcftools",
+          "biopython",
+          "bwa",
+          "clair3 >=1.0.0",
+          "clint",
+          "cyvcf2",
+          "htslib",
+          "mafft",
+          "minimap2",
+          "multiqc",
+          "pandas",
+          "pysam",
+          "pytest",
+          "python >=3.7",
+          "requests",
+          "samtools",
+          "seqtk",
+          "tqdm"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "noarch": "python",
+        "platform": null,
+        "timestamp": 1736184409624
+      },
+      "upload_time": "2025-01-06 17:46:27.414000+00:00",
+      "md5": "1b1cfe1c60ce07a5e5da0005d8a2e92a",
+      "sha256": "294f741ec721b596f57d00c108e0f7d73b7d2bbfebb4be7f99b55c82f3fc4fba",
+      "size": 39624,
+      "full_name": "bioconda/artic/1.6.0/noarch/artic-1.6.0-pyhdfd78af_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/artic-1.6.0-pyhdfd78af_0.tar.bz2",
+      "type": "conda",
+      "version": "1.6.0",
+      "ndownloads": 803,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "noarch/artic-1.6.1-pyhdfd78af_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": null,
+        "machine": null,
+        "target-triplet": "None-any-None",
+        "has_prefix": false,
+        "subdir": "noarch",
+        "arch": null,
+        "build": "pyhdfd78af_0",
+        "build_number": 0,
+        "depends": [
+          "bcftools",
+          "biopython",
+          "bwa",
+          "clair3 >=1.0.0",
+          "clint",
+          "cyvcf2",
+          "htslib",
+          "mafft",
+          "minimap2",
+          "multiqc",
+          "pandas",
+          "pysam",
+          "pytest",
+          "python >=3.7",
+          "requests",
+          "samtools",
+          "seqtk",
+          "tqdm"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "noarch": "python",
+        "platform": null,
+        "timestamp": 1737638376952
+      },
+      "upload_time": "2025-01-23 13:49:05.825000+00:00",
+      "md5": "aae01b3e6fde428d290d3402be975957",
+      "sha256": "f783bde6fdbc458c73189c3420d663cf87e60be43dbd0116765b3571e89ca229",
+      "size": 39703,
+      "full_name": "bioconda/artic/1.6.1/noarch/artic-1.6.1-pyhdfd78af_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/artic-1.6.1-pyhdfd78af_0.tar.bz2",
+      "type": "conda",
+      "version": "1.6.1",
+      "ndownloads": 820,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "noarch/artic-1.6.2-pyhdfd78af_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": null,
+        "machine": null,
+        "target-triplet": "None-any-None",
+        "has_prefix": false,
+        "subdir": "noarch",
+        "arch": null,
+        "build": "pyhdfd78af_0",
+        "build_number": 0,
+        "depends": [
+          "bcftools",
+          "biopython",
+          "bwa",
+          "clair3 >=1.0.0",
+          "clint",
+          "cyvcf2",
+          "htslib",
+          "mafft",
+          "minimap2",
+          "multiqc",
+          "pandas",
+          "pysam",
+          "pytest",
+          "python >=3.7",
+          "requests",
+          "samtools",
+          "seqtk",
+          "tqdm"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "noarch": "python",
+        "platform": null,
+        "timestamp": 1741508267130
+      },
+      "upload_time": "2025-03-09 09:09:29.108000+00:00",
+      "md5": "ec3efd7197e8db0f983bf1955513869f",
+      "sha256": "093a2d688251c6935f048e4edbb40ebe0b78ba8f34514ebfaa0e5bb357f0e09a",
+      "size": 39875,
+      "full_name": "bioconda/artic/1.6.2/noarch/artic-1.6.2-pyhdfd78af_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/artic-1.6.2-pyhdfd78af_0.tar.bz2",
+      "type": "conda",
+      "version": "1.6.2",
+      "ndownloads": 1265,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "noarch/artic-1.6.3-pyhdfd78af_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": null,
+        "machine": null,
+        "target-triplet": "None-any-None",
+        "has_prefix": false,
+        "subdir": "noarch",
+        "arch": null,
+        "build": "pyhdfd78af_0",
+        "build_number": 0,
+        "depends": [
+          "bcftools",
+          "biopython",
+          "bwa",
+          "clair3 >=1.0.0",
+          "clint",
+          "cyvcf2",
+          "htslib",
+          "mafft",
+          "minimap2",
+          "multiqc",
+          "pandas",
+          "pysam",
+          "pytest",
+          "python >=3.7",
+          "requests",
+          "samtools",
+          "seqtk",
+          "tqdm"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "noarch": "python",
+        "platform": null,
+        "timestamp": 1746776979113
+      },
+      "upload_time": "2025-05-09 08:00:08.721000+00:00",
+      "md5": "5355e5ec801ebc02e68404f46a85e53d",
+      "sha256": "cd4af99fc438fceba6252ba3d1590cab115f906ccdfec5820dbc95dbbbb116ad",
+      "size": 40940,
+      "full_name": "bioconda/artic/1.6.3/noarch/artic-1.6.3-pyhdfd78af_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/artic-1.6.3-pyhdfd78af_0.tar.bz2",
+      "type": "conda",
+      "version": "1.6.3",
+      "ndownloads": 595,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "noarch/artic-1.6.4-pyhdfd78af_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": null,
+        "machine": null,
+        "target-triplet": "None-any-None",
+        "has_prefix": false,
+        "subdir": "noarch",
+        "arch": null,
+        "build": "pyhdfd78af_0",
+        "build_number": 0,
+        "depends": [
+          "bcftools",
+          "biopython",
+          "bwa",
+          "clair3 >=1.0.0",
+          "clint",
+          "cyvcf2",
+          "htslib",
+          "mafft",
+          "minimap2",
+          "multiqc",
+          "pandas",
+          "pysam",
+          "pytest",
+          "python >=3.7",
+          "requests",
+          "samtools",
+          "seqtk",
+          "tqdm"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "noarch": "python",
+        "platform": null,
+        "timestamp": 1747905294464
+      },
+      "upload_time": "2025-05-22 09:41:04.346000+00:00",
+      "md5": "9961c4d9431b106fb2ca7c14c20a31c6",
+      "sha256": "91dfcaf4656a299b7a355ae6c8310db1ded20db2ebdcd2e4208f8cc969224780",
+      "size": 41127,
+      "full_name": "bioconda/artic/1.6.4/noarch/artic-1.6.4-pyhdfd78af_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/artic-1.6.4-pyhdfd78af_0.tar.bz2",
+      "type": "conda",
+      "version": "1.6.4",
+      "ndownloads": 611,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "noarch/artic-1.6.5-pyhdfd78af_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": null,
+        "machine": null,
+        "target-triplet": "None-any-None",
+        "has_prefix": false,
+        "subdir": "noarch",
+        "arch": null,
+        "build": "pyhdfd78af_0",
+        "build_number": 0,
+        "depends": [
+          "bcftools",
+          "biopython",
+          "bwa",
+          "clair3 >=1.0.0",
+          "clint",
+          "cyvcf2",
+          "htslib",
+          "mafft",
+          "minimap2",
+          "multiqc",
+          "pandas",
+          "pysam",
+          "pytest",
+          "python >=3.7",
+          "requests",
+          "samtools",
+          "seqtk",
+          "tqdm"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "noarch": "python",
+        "platform": null,
+        "timestamp": 1749216902917
+      },
+      "upload_time": "2025-06-06 13:50:28.290000+00:00",
+      "md5": "b9403938bc32277640af7409c2b1a8a2",
+      "sha256": "2e814b603ff652d51c4fbf8fd08dcda13bc339a247a89eee01baf7573cbd9fb6",
+      "size": 41173,
+      "full_name": "bioconda/artic/1.6.5/noarch/artic-1.6.5-pyhdfd78af_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/artic-1.6.5-pyhdfd78af_0.tar.bz2",
+      "type": "conda",
+      "version": "1.6.5",
+      "ndownloads": 592,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "noarch/artic-1.7.0-pyhdfd78af_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": null,
+        "machine": null,
+        "target-triplet": "None-any-None",
+        "has_prefix": false,
+        "subdir": "noarch",
+        "arch": null,
+        "build": "pyhdfd78af_0",
+        "build_number": 0,
+        "depends": [
+          "bcftools",
+          "biopython",
+          "bwa",
+          "clair3 >=1.0.0",
+          "clint",
+          "cyvcf2",
+          "htslib",
+          "mafft",
+          "minimap2",
+          "multiqc",
+          "pandas",
+          "pysam",
+          "pytest",
+          "python >=3.7",
+          "requests",
+          "samtools",
+          "seqtk",
+          "tqdm"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "noarch": "python",
+        "platform": null,
+        "timestamp": 1749223277495
+      },
+      "upload_time": "2025-06-06 15:36:10.708000+00:00",
+      "md5": "ca71b7ec46d504708bbbaa3feacf148a",
+      "sha256": "d7b0c98619df8a80e5da6836725e035aa44dd0d7859f0ad802ee139e047206b5",
+      "size": 41184,
+      "full_name": "bioconda/artic/1.7.0/noarch/artic-1.7.0-pyhdfd78af_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/artic-1.7.0-pyhdfd78af_0.tar.bz2",
+      "type": "conda",
+      "version": "1.7.0",
+      "ndownloads": 615,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "noarch/artic-1.7.1-pyhdfd78af_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": null,
+        "machine": null,
+        "target-triplet": "None-any-None",
+        "has_prefix": false,
+        "subdir": "noarch",
+        "arch": null,
+        "build": "pyhdfd78af_0",
+        "build_number": 0,
+        "depends": [
+          "bcftools",
+          "biopython",
+          "bwa",
+          "clair3 >=1.0.0",
+          "clint",
+          "cyvcf2",
+          "htslib",
+          "mafft",
+          "minimap2",
+          "multiqc",
+          "pandas",
+          "pysam",
+          "pytest",
+          "python >=3.7",
+          "requests",
+          "samtools",
+          "seqtk",
+          "tqdm"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "noarch": "python",
+        "platform": null,
+        "timestamp": 1749226824293
+      },
+      "upload_time": "2025-06-06 16:35:06.965000+00:00",
+      "md5": "21d68ac37c60b0ed6e3690dc56561936",
+      "sha256": "a9f3faebbba3c19826489792f9a4b810a073e7f21cbd1d1f06597e0fd166eef7",
+      "size": 41148,
+      "full_name": "bioconda/artic/1.7.1/noarch/artic-1.7.1-pyhdfd78af_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/artic-1.7.1-pyhdfd78af_0.tar.bz2",
+      "type": "conda",
+      "version": "1.7.1",
+      "ndownloads": 624,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "noarch/artic-1.7.2-pyhdfd78af_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": null,
+        "machine": null,
+        "target-triplet": "None-any-None",
+        "has_prefix": false,
+        "subdir": "noarch",
+        "arch": null,
+        "build": "pyhdfd78af_0",
+        "build_number": 0,
+        "depends": [
+          "bcftools",
+          "biopython",
+          "bwa",
+          "clair3 >=1.0.0",
+          "clint",
+          "cyvcf2",
+          "htslib",
+          "mafft",
+          "minimap2",
+          "multiqc",
+          "pandas",
+          "pysam",
+          "pytest",
+          "python >=3.7",
+          "requests",
+          "samtools",
+          "seqtk",
+          "tqdm"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "noarch": "python",
+        "platform": null,
+        "timestamp": 1749647927985
+      },
+      "upload_time": "2025-06-11 13:34:34.677000+00:00",
+      "md5": "a57bfc6b225216c0fdaa7781147b8314",
+      "sha256": "172010f326fdbca17d639f65635d356d1c2f6c9114e314c0915957c16cd6a715",
+      "size": 41196,
+      "full_name": "bioconda/artic/1.7.2/noarch/artic-1.7.2-pyhdfd78af_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/artic-1.7.2-pyhdfd78af_0.tar.bz2",
+      "type": "conda",
+      "version": "1.7.2",
+      "ndownloads": 609,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "noarch/artic-1.7.3-pyhdfd78af_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": null,
+        "machine": null,
+        "target-triplet": "None-any-None",
+        "has_prefix": false,
+        "subdir": "noarch",
+        "arch": null,
+        "build": "pyhdfd78af_0",
+        "build_number": 0,
+        "depends": [
+          "bcftools",
+          "biopython",
+          "bwa",
+          "clair3 >=1.0.0",
+          "clint",
+          "cyvcf2",
+          "htslib",
+          "mafft",
+          "minimap2",
+          "multiqc",
+          "pandas",
+          "pysam",
+          "pytest",
+          "python >=3.7",
+          "requests",
+          "samtools",
+          "seqtk",
+          "tqdm"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "noarch": "python",
+        "platform": null,
+        "timestamp": 1749734895224
+      },
+      "upload_time": "2025-06-12 13:44:14.550000+00:00",
+      "md5": "b8a04a7bcb201260e8a3c2fd254996e3",
+      "sha256": "4d1c984a3557326b7744eeee800bec5bf15065f7b736299cc0a36200dd24abee",
+      "size": 41111,
+      "full_name": "bioconda/artic/1.7.3/noarch/artic-1.7.3-pyhdfd78af_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/artic-1.7.3-pyhdfd78af_0.tar.bz2",
+      "type": "conda",
+      "version": "1.7.3",
+      "ndownloads": 703,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "noarch/artic-1.7.4-pyhdfd78af_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": null,
+        "machine": null,
+        "target-triplet": "None-any-None",
+        "has_prefix": false,
+        "subdir": "noarch",
+        "arch": null,
+        "build": "pyhdfd78af_0",
+        "build_number": 0,
+        "depends": [
+          "bcftools",
+          "biopython",
+          "bwa",
+          "clair3 >=1.0.0",
+          "clint",
+          "cyvcf2",
+          "htslib",
+          "mafft",
+          "minimap2",
+          "multiqc",
+          "pandas",
+          "pysam",
+          "pytest",
+          "python >=3.7",
+          "requests",
+          "samtools",
+          "seqtk",
+          "tqdm"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "noarch": "python",
+        "platform": null,
+        "timestamp": 1752592812450
+      },
+      "upload_time": "2025-07-15 15:36:11.575000+00:00",
+      "md5": "97dca3f126495c458a24137d80f0f8d3",
+      "sha256": "4cc67ad1bd151d483951822afc694d62e3a65d091fbc79b9251b8d26f3ba6734",
+      "size": 41343,
+      "full_name": "bioconda/artic/1.7.4/noarch/artic-1.7.4-pyhdfd78af_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/artic-1.7.4-pyhdfd78af_0.tar.bz2",
+      "type": "conda",
+      "version": "1.7.4",
+      "ndownloads": 636,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "noarch/artic-1.7.5-pyhdfd78af_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": null,
+        "machine": null,
+        "target-triplet": "None-any-None",
+        "has_prefix": false,
+        "subdir": "noarch",
+        "arch": null,
+        "build": "pyhdfd78af_0",
+        "build_number": 0,
+        "depends": [
+          "bcftools",
+          "biopython",
+          "bwa",
+          "clair3 >=1.0.0",
+          "clint",
+          "cyvcf2",
+          "htslib",
+          "mafft",
+          "minimap2",
+          "multiqc",
+          "pandas",
+          "pysam",
+          "pytest",
+          "python >=3.7",
+          "requests",
+          "samtools",
+          "seqtk",
+          "tqdm"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "noarch": "python",
+        "platform": null,
+        "timestamp": 1752754434911
+      },
+      "upload_time": "2025-07-17 12:39:07.540000+00:00",
+      "md5": "16ce6434ce80c4b52c14688a9851cb36",
+      "sha256": "e97b6e72262c1fe31794de0646f902e90b2c8535333f01a35be2c64b54850275",
+      "size": 41303,
+      "full_name": "bioconda/artic/1.7.5/noarch/artic-1.7.5-pyhdfd78af_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/artic-1.7.5-pyhdfd78af_0.tar.bz2",
+      "type": "conda",
+      "version": "1.7.5",
+      "ndownloads": 647,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "noarch/artic-1.8.0-pyhdfd78af_0.conda",
+      "attrs": {
+        "operatingsystem": null,
+        "machine": null,
+        "target-triplet": "None-any-None",
+        "has_prefix": false,
+        "subdir": "noarch",
+        "arch": null,
+        "build": "pyhdfd78af_0",
+        "build_number": 0,
+        "depends": [
+          "align_trim",
+          "bcftools",
+          "biopython",
+          "bwa",
+          "clair3 >=1.0.0",
+          "clint",
+          "cyvcf2",
+          "htslib",
+          "mafft",
+          "minimap2",
+          "multiqc",
+          "pandas",
+          "primalbedtools >=0.10.1",
+          "pysam",
+          "pytest",
+          "python >=3.7",
+          "requests",
+          "samtools",
+          "seqtk",
+          "tqdm"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "noarch": "python",
+        "platform": null,
+        "timestamp": 1756211089037
+      },
+      "upload_time": "2025-08-26 12:47:30.202000+00:00",
+      "md5": "8bf0bbd9604a2aa1ea9654994a4a9787",
+      "sha256": "55fe90aaffec3687420b67b129f38f31978d3d18b7d9e00641f23f2f33520757",
+      "size": 36427,
+      "full_name": "bioconda/artic/1.8.0/noarch/artic-1.8.0-pyhdfd78af_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/artic-1.8.0-pyhdfd78af_0.conda",
+      "type": "conda",
+      "version": "1.8.0",
+      "ndownloads": 241,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "noarch/artic-1.8.0-pyhdfd78af_1.conda",
+      "attrs": {
+        "operatingsystem": null,
+        "machine": null,
+        "target-triplet": "None-any-None",
+        "has_prefix": false,
+        "subdir": "noarch",
+        "arch": null,
+        "build": "pyhdfd78af_1",
+        "build_number": 1,
+        "depends": [
+          "align_trim",
+          "bcftools",
+          "biopython",
+          "bwa",
+          "clair3 >=1.0.0",
+          "clint",
+          "cyvcf2",
+          "htslib",
+          "mafft",
+          "minimap2",
+          "multiqc",
+          "pandas",
+          "primalbedtools >=0.10.1",
+          "pysam",
+          "pytest",
+          "python >=3.7",
+          "requests",
+          "samtools",
+          "seqtk",
+          "tqdm"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "noarch": "python",
+        "platform": null,
+        "timestamp": 1756218611399
+      },
+      "upload_time": "2025-08-27 13:13:04.730000+00:00",
+      "md5": "eda83f805482458a08957333280c5305",
+      "sha256": "eba8dc804a701778ffc367a0f779ca4bdb1f867d2b9adfce9d090ff8cd159d9b",
+      "size": 36296,
+      "full_name": "bioconda/artic/1.8.0/noarch/artic-1.8.0-pyhdfd78af_1.conda",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/artic-1.8.0-pyhdfd78af_1.conda",
+      "type": "conda",
+      "version": "1.8.0",
+      "ndownloads": 254,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "noarch/artic-1.8.1-pyhdfd78af_0.conda",
+      "attrs": {
+        "operatingsystem": null,
+        "machine": null,
+        "target-triplet": "None-any-None",
+        "has_prefix": false,
+        "subdir": "noarch",
+        "arch": null,
+        "build": "pyhdfd78af_0",
+        "build_number": 0,
+        "depends": [
+          "align_trim >=1.0.2",
+          "bcftools",
+          "biopython",
+          "bwa",
+          "clair3 >=1.0.0",
+          "clint",
+          "cyvcf2",
+          "htslib",
+          "mafft",
+          "minimap2",
+          "multiqc",
+          "pandas",
+          "primalbedtools >=0.10.1",
+          "pysam",
+          "pytest",
+          "python >=3.7",
+          "requests",
+          "samtools",
+          "seqtk",
+          "tqdm"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "noarch": "python",
+        "platform": null,
+        "timestamp": 1756470853426
+      },
+      "upload_time": "2025-08-29 12:50:20.741000+00:00",
+      "md5": "2c236ebb19e3e3416acb465bad79c2ca",
+      "sha256": "63b724b87c0997b5c48b07ef795c1916ec4be121282798c2d4deff21b16bad11",
+      "size": 36279,
+      "full_name": "bioconda/artic/1.8.1/noarch/artic-1.8.1-pyhdfd78af_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/artic-1.8.1-pyhdfd78af_0.conda",
+      "type": "conda",
+      "version": "1.8.1",
+      "ndownloads": 256,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "noarch/artic-1.8.2-pyhdfd78af_0.conda",
+      "attrs": {
+        "operatingsystem": null,
+        "machine": null,
+        "target-triplet": "None-any-None",
+        "has_prefix": false,
+        "subdir": "noarch",
+        "arch": null,
+        "build": "pyhdfd78af_0",
+        "build_number": 0,
+        "depends": [
+          "align_trim >=1.0.2",
+          "bcftools",
+          "biopython",
+          "bwa",
+          "clair3 >=1.0.0",
+          "clint",
+          "cyvcf2",
+          "htslib",
+          "mafft",
+          "minimap2",
+          "multiqc",
+          "pandas",
+          "primalbedtools >=0.10.1",
+          "pysam",
+          "pytest",
+          "python >=3.7",
+          "requests",
+          "samtools",
+          "seqtk",
+          "tqdm"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "noarch": "python",
+        "platform": null,
+        "timestamp": 1757507100536
+      },
+      "upload_time": "2025-09-10 12:41:11.483000+00:00",
+      "md5": "aaa5be21e2b682755de8ce776ff64483",
+      "sha256": "222b58fc746354c4e286ece5dcfc0c328d1b4a03264b963a318e044fbcf7798f",
+      "size": 36444,
+      "full_name": "bioconda/artic/1.8.2/noarch/artic-1.8.2-pyhdfd78af_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/artic-1.8.2-pyhdfd78af_0.conda",
+      "type": "conda",
+      "version": "1.8.2",
+      "ndownloads": 240,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "noarch/artic-1.8.3-pyhdfd78af_0.conda",
+      "attrs": {
+        "operatingsystem": null,
+        "machine": null,
+        "target-triplet": "None-any-None",
+        "has_prefix": false,
+        "subdir": "noarch",
+        "arch": null,
+        "build": "pyhdfd78af_0",
+        "build_number": 0,
+        "depends": [
+          "align_trim >=1.0.2",
+          "bcftools",
+          "biopython",
+          "bwa",
+          "clair3 >=1.0.0",
+          "clint",
+          "cyvcf2",
+          "htslib",
+          "mafft",
+          "minimap2",
+          "multiqc",
+          "pandas",
+          "primalbedtools >=0.10.1",
+          "pysam",
+          "pytest",
+          "python >=3.7",
+          "requests",
+          "samtools",
+          "seqtk",
+          "tqdm"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "noarch": "python",
+        "platform": null,
+        "timestamp": 1757575569712
+      },
+      "upload_time": "2025-09-11 07:42:54.399000+00:00",
+      "md5": "1a12165ec79516e742f814fc3ab1cbf5",
+      "sha256": "68157d3b468029d820c669f5496f9b27e539d1b49e21fe6eaa1675f8f68178b3",
+      "size": 36573,
+      "full_name": "bioconda/artic/1.8.3/noarch/artic-1.8.3-pyhdfd78af_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/artic-1.8.3-pyhdfd78af_0.conda",
+      "type": "conda",
+      "version": "1.8.3",
+      "ndownloads": 231,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "noarch/artic-1.8.4-pyhdfd78af_0.conda",
+      "attrs": {
+        "operatingsystem": null,
+        "machine": null,
+        "target-triplet": "None-any-None",
+        "has_prefix": false,
+        "subdir": "noarch",
+        "arch": null,
+        "build": "pyhdfd78af_0",
+        "build_number": 0,
+        "depends": [
+          "align_trim >=1.0.2",
+          "bcftools",
+          "biopython",
+          "bwa",
+          "clair3 >=1.0.0",
+          "clint",
+          "cyvcf2",
+          "htslib",
+          "mafft",
+          "minimap2",
+          "multiqc",
+          "pandas",
+          "primalbedtools >=0.10.1",
+          "pysam",
+          "pytest",
+          "python >=3.7",
+          "requests",
+          "samtools",
+          "seqtk",
+          "tqdm"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "noarch": "python",
+        "platform": null,
+        "timestamp": 1757585911969
+      },
+      "upload_time": "2025-09-11 10:34:05.357000+00:00",
+      "md5": "c3d6ee722ec3b3b120de5ef416801a58",
+      "sha256": "4b2cd55e03911bf3f48028968016fe1304877869a4dbe7d2cbba5075e032210e",
+      "size": 36613,
+      "full_name": "bioconda/artic/1.8.4/noarch/artic-1.8.4-pyhdfd78af_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/artic-1.8.4-pyhdfd78af_0.conda",
+      "type": "conda",
+      "version": "1.8.4",
+      "ndownloads": 291,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "noarch/artic-1.8.5-pyhdfd78af_0.conda",
+      "attrs": {
+        "operatingsystem": null,
+        "machine": null,
+        "target-triplet": "None-any-None",
+        "has_prefix": false,
+        "subdir": "noarch",
+        "arch": null,
+        "build": "pyhdfd78af_0",
+        "build_number": 0,
+        "depends": [
+          "align_trim >=1.0.2",
+          "bcftools",
+          "biopython",
+          "bwa",
+          "clair3 >=1.0.0",
+          "clint",
+          "cyvcf2",
+          "htslib",
+          "mafft",
+          "minimap2",
+          "multiqc",
+          "pandas",
+          "primalbedtools >=0.10.1",
+          "pysam",
+          "pytest",
+          "python >=3.7",
+          "requests",
+          "samtools",
+          "seqtk",
+          "tqdm"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "noarch": "python",
+        "platform": null,
+        "timestamp": 1760703932128
+      },
+      "upload_time": "2025-10-17 12:41:34.798000+00:00",
+      "md5": "d06a231d308c6c42fcc586fc9dedee23",
+      "sha256": "f4b86e8ce60249036cc15a922e3f196403a8c9cce9ef719d4da8459f35a543a8",
+      "size": 36706,
+      "full_name": "bioconda/artic/1.8.5/noarch/artic-1.8.5-pyhdfd78af_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/artic-1.8.5-pyhdfd78af_0.conda",
+      "type": "conda",
+      "version": "1.8.5",
+      "ndownloads": 391,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "noarch/artic-1.9.0-pyhdfd78af_0.conda",
+      "attrs": {
+        "operatingsystem": null,
+        "machine": null,
+        "target-triplet": "None-any-None",
+        "has_prefix": false,
+        "subdir": "noarch",
+        "arch": null,
+        "build": "pyhdfd78af_0",
+        "build_number": 0,
+        "depends": [
+          "align_trim >=1.0.2",
+          "bcftools",
+          "biopython",
+          "bwa",
+          "clair3 >=1.0.0",
+          "clint",
+          "cyvcf2",
+          "htslib",
+          "mafft",
+          "minimap2",
+          "multiqc",
+          "pandas",
+          "primalbedtools >=0.10.1",
+          "pysam",
+          "pytest",
+          "python >=3.7",
+          "requests",
+          "samtools",
+          "seqtk",
+          "tqdm"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "noarch": "python",
+        "platform": null,
+        "timestamp": 1771953766846
+      },
+      "upload_time": "2026-02-24 18:07:41.554000+00:00",
+      "md5": "38076f5063f0e5bfd3503bc76daa2b3e",
+      "sha256": "76e3a492ac81618c30c858ba33a52e4be5d2d316624e749841f46ea600e67d6c",
+      "size": 37863,
+      "full_name": "bioconda/artic/1.9.0/noarch/artic-1.9.0-pyhdfd78af_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/artic-1.9.0-pyhdfd78af_0.conda",
+      "type": "conda",
+      "version": "1.9.0",
+      "ndownloads": 233,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "noarch/artic-1.9.0-pyhdfd78af_1.conda",
+      "attrs": {
+        "operatingsystem": null,
+        "machine": null,
+        "target-triplet": "None-any-None",
+        "has_prefix": false,
+        "subdir": "noarch",
+        "arch": null,
+        "build": "pyhdfd78af_1",
+        "build_number": 1,
+        "depends": [
+          "align_trim >=1.0.2",
+          "bcftools",
+          "biopython",
+          "bwa",
+          "clair3 >=1.0.0,<2.0.0",
+          "clint",
+          "cyvcf2",
+          "htslib",
+          "mafft",
+          "minimap2",
+          "multiqc",
+          "pandas",
+          "primalbedtools >=0.10.1",
+          "pysam",
+          "pytest",
+          "python >=3.7",
+          "requests",
+          "samtools",
+          "seqtk",
+          "tqdm"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "noarch": "python",
+        "platform": null,
+        "timestamp": 1773913596496
+      },
+      "upload_time": "2026-03-19 10:04:32.669000+00:00",
+      "md5": "6d759f1394834297ec51fe5fb909a492",
+      "sha256": "06876a159d911efa029512167b2c39af91f49972cd742718a2bd2c2ffa09efc4",
+      "size": 37867,
+      "full_name": "bioconda/artic/1.9.0/noarch/artic-1.9.0-pyhdfd78af_1.conda",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/artic-1.9.0-pyhdfd78af_1.conda",
+      "type": "conda",
+      "version": "1.9.0",
+      "ndownloads": 160,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "noarch/artic-1.9.1-pyhdfd78af_0.conda",
+      "attrs": {
+        "operatingsystem": null,
+        "machine": null,
+        "target-triplet": "None-any-None",
+        "has_prefix": false,
+        "subdir": "noarch",
+        "arch": null,
+        "build": "pyhdfd78af_0",
+        "build_number": 0,
+        "depends": [
+          "align_trim >=1.0.2",
+          "bcftools",
+          "biopython",
+          "bwa",
+          "clair3 >=1.0.0,<2.0.0",
+          "clint",
+          "cyvcf2",
+          "htslib",
+          "mafft",
+          "minimap2",
+          "multiqc",
+          "pandas",
+          "primalbedtools >=0.10.1",
+          "pysam",
+          "pytest",
+          "python >=3.7",
+          "requests",
+          "samtools",
+          "seqtk",
+          "tqdm"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "noarch": "python",
+        "platform": null,
+        "timestamp": 1773915908298
+      },
+      "upload_time": "2026-03-19 11:18:19.714000+00:00",
+      "md5": "151f26cbd565e2cf843a7a6551a8a7f9",
+      "sha256": "9c133d8cb055a8fea5986a25b337aa3f019a24669d70e3cfdf5d87e1eca53b7c",
+      "size": 37685,
+      "full_name": "bioconda/artic/1.9.1/noarch/artic-1.9.1-pyhdfd78af_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/artic-1.9.1-pyhdfd78af_0.conda",
+      "type": "conda",
+      "version": "1.9.1",
+      "ndownloads": 267,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "noarch/artic-1.10.0-pyhdfd78af_0.conda",
+      "attrs": {
+        "operatingsystem": null,
+        "machine": null,
+        "target-triplet": "None-any-None",
+        "has_prefix": false,
+        "subdir": "noarch",
+        "arch": null,
+        "build": "pyhdfd78af_0",
+        "build_number": 0,
+        "depends": [
+          "align_trim >=1.0.2",
+          "bcftools",
+          "biopython",
+          "bwa",
+          "clair3 >=2.0.0",
+          "clint",
+          "cyvcf2",
+          "htslib",
+          "mafft",
+          "minimap2",
+          "multiqc",
+          "pandas",
+          "primalbedtools >=0.10.1",
+          "pysam",
+          "pytest",
+          "python >=3.7",
+          "requests",
+          "samtools",
+          "seqtk",
+          "tqdm"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "noarch": "python",
+        "platform": null,
+        "timestamp": 1775813317380
+      },
+      "upload_time": "2026-04-10 09:43:09.930000+00:00",
+      "md5": "817188b02ca15caf7bbf410477e03602",
+      "sha256": "a4f695f20a9a77968bb68c52df76e2ed9b4f295a1b72fcc20f4b7847cd66994c",
+      "size": 37682,
+      "full_name": "bioconda/artic/1.10.0/noarch/artic-1.10.0-pyhdfd78af_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/artic-1.10.0-pyhdfd78af_0.conda",
+      "type": "conda",
+      "version": "1.10.0",
+      "ndownloads": 208,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "noarch/artic-1.10.1-pyhdfd78af_0.conda",
+      "attrs": {
+        "operatingsystem": null,
+        "machine": null,
+        "target-triplet": "None-any-None",
+        "has_prefix": false,
+        "subdir": "noarch",
+        "arch": null,
+        "build": "pyhdfd78af_0",
+        "build_number": 0,
+        "depends": [
+          "align_trim >=1.1.0",
+          "bcftools",
+          "biopython",
+          "bwa",
+          "clair3 >=2.0.1",
+          "clint",
+          "cyvcf2",
+          "htslib",
+          "mafft",
+          "minimap2",
+          "multiqc",
+          "pandas",
+          "primalbedtools >=0.10.1",
+          "pysam",
+          "pytest",
+          "python >=3.7",
+          "requests",
+          "samtools",
+          "seqtk",
+          "tqdm"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "noarch": "python",
+        "platform": null,
+        "timestamp": 1777393585065
+      },
+      "upload_time": "2026-04-28 16:40:02.858000+00:00",
+      "md5": "aa3813179cb5937f23dcef21e5505395",
+      "sha256": "17f488c4938820c5e53dbebb0812c4abb6b90cfc95e53589a1d309a88f207d78",
+      "size": 38606,
+      "full_name": "bioconda/artic/1.10.1/noarch/artic-1.10.1-pyhdfd78af_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/artic-1.10.1-pyhdfd78af_0.conda",
+      "type": "conda",
+      "version": "1.10.1",
+      "ndownloads": 227,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "noarch/artic-1.10.2-pyhdfd78af_0.conda",
+      "attrs": {
+        "operatingsystem": null,
+        "machine": null,
+        "target-triplet": "None-any-None",
+        "has_prefix": false,
+        "subdir": "noarch",
+        "arch": null,
+        "build": "pyhdfd78af_0",
+        "build_number": 0,
+        "depends": [
+          "align_trim >=1.1.0",
+          "bcftools",
+          "biopython",
+          "bwa",
+          "clair3 >=2.0.1",
+          "clint",
+          "cyvcf2",
+          "htslib",
+          "mafft",
+          "minimap2",
+          "multiqc",
+          "pandas",
+          "primalbedtools >=0.10.1",
+          "pysam",
+          "pytest",
+          "python >=3.7",
+          "requests",
+          "samtools",
+          "seqtk",
+          "tqdm"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "noarch": "python",
+        "platform": null,
+        "timestamp": 1781091398305
+      },
+      "upload_time": "2026-06-10 13:33:32.878000+00:00",
+      "md5": "e5338e3c907afa6eb1c4814a718334ad",
+      "sha256": "2d3281901066909cdf464bde7f1830d3eec364b91b60be85c1c07bee2daa278e",
+      "size": 38973,
+      "full_name": "bioconda/artic/1.10.2/noarch/artic-1.10.2-pyhdfd78af_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/artic-1.10.2-pyhdfd78af_0.conda",
+      "type": "conda",
+      "version": "1.10.2",
+      "ndownloads": 120,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "noarch/artic-1.10.3-pyhdfd78af_0.conda",
+      "attrs": {
+        "operatingsystem": null,
+        "machine": null,
+        "target-triplet": "None-any-None",
+        "has_prefix": false,
+        "subdir": "noarch",
+        "arch": null,
+        "build": "pyhdfd78af_0",
+        "build_number": 0,
+        "depends": [
+          "align_trim >=1.1.0",
+          "bcftools",
+          "biopython",
+          "bwa",
+          "clair3 >=2.0.1",
+          "clint",
+          "cyvcf2",
+          "htslib",
+          "mafft",
+          "minimap2",
+          "multiqc",
+          "pandas",
+          "primalbedtools >=0.10.1",
+          "pysam",
+          "pytest",
+          "python >=3.7",
+          "requests",
+          "samtools",
+          "seqtk",
+          "tqdm"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "noarch": "python",
+        "platform": null,
+        "timestamp": 1781540141875
+      },
+      "upload_time": "2026-06-15 16:34:49.274000+00:00",
+      "md5": "a809c54e0bb8ac368eac31eb98707ff0",
+      "sha256": "57144f529282dd18647663d6a92995027d8b0219dbb71df545d2470504080293",
+      "size": 38925,
+      "full_name": "bioconda/artic/1.10.3/noarch/artic-1.10.3-pyhdfd78af_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/artic-1.10.3-pyhdfd78af_0.conda",
+      "type": "conda",
+      "version": "1.10.3",
+      "ndownloads": 148,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "noarch/artic-1.11.0-pyhdfd78af_0.conda",
+      "attrs": {
+        "operatingsystem": null,
+        "machine": null,
+        "target-triplet": "None-any-None",
+        "has_prefix": false,
+        "subdir": "noarch",
+        "arch": null,
+        "build": "pyhdfd78af_0",
+        "build_number": 0,
+        "depends": [
+          "align_trim >=1.2.0",
+          "bcftools",
+          "biopython",
+          "bwa",
+          "clair3 >=2.0.1",
+          "clint",
+          "cyvcf2",
+          "htslib",
+          "mafft",
+          "minimap2",
+          "multiqc",
+          "pandas",
+          "primalbedtools >=0.10.1",
+          "pysam",
+          "pytest",
+          "python >=3.7",
+          "requests",
+          "samtools",
+          "seqtk",
+          "tqdm"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "noarch": "python",
+        "platform": null,
+        "timestamp": 1782737121982
+      },
+      "upload_time": "2026-06-29 13:22:43.109000+00:00",
+      "md5": "bfa6f29d297b611078b1dfd8a1edcb4d",
+      "sha256": "3aa91bf276f941aa439d40c2c38b199fd34acd61fde4ae1f156bb1666a166dc6",
+      "size": 38908,
+      "full_name": "bioconda/artic/1.11.0/noarch/artic-1.11.0-pyhdfd78af_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/artic-1.11.0-pyhdfd78af_0.conda",
+      "type": "conda",
+      "version": "1.11.0",
+      "ndownloads": 273,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "noarch/artic-1.11.1-pyhdfd78af_0.conda",
+      "attrs": {
+        "operatingsystem": null,
+        "machine": null,
+        "target-triplet": "None-any-None",
+        "has_prefix": false,
+        "subdir": "noarch",
+        "arch": null,
+        "build": "pyhdfd78af_0",
+        "build_number": 0,
+        "depends": [
+          "align_trim >=1.2.0",
+          "bcftools",
+          "biopython",
+          "bwa",
+          "clair3 >=2.0.1",
+          "clint",
+          "cyvcf2",
+          "htslib",
+          "mafft",
+          "minimap2",
+          "multiqc",
+          "pandas",
+          "primalbedtools >=0.10.1",
+          "pysam",
+          "pytest",
+          "python >=3.7",
+          "requests",
+          "samtools",
+          "seqtk",
+          "tqdm"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "noarch": "python",
+        "platform": null,
+        "timestamp": 1784215741960
+      },
+      "upload_time": "2026-07-16 21:33:26.819000+00:00",
+      "md5": "4b57dadd14f0913fd81145f948defc9e",
+      "sha256": "092f0c5618938a60459d84a790bafb1265d946fb2fdfe5f83a7212cd2fe1c988",
+      "size": 40056,
+      "full_name": "bioconda/artic/1.11.1/noarch/artic-1.11.1-pyhdfd78af_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/artic-1.11.1-pyhdfd78af_0.conda",
+      "type": "conda",
+      "version": "1.11.1",
+      "ndownloads": 261,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "noarch/artic-1.11.2-pyhdfd78af_0.conda",
+      "attrs": {
+        "operatingsystem": null,
+        "machine": null,
+        "target-triplet": "None-any-None",
+        "has_prefix": false,
+        "subdir": "noarch",
+        "arch": null,
+        "build": "pyhdfd78af_0",
+        "build_number": 0,
+        "depends": [
+          "align_trim >=1.2.0",
+          "bcftools",
+          "biopython",
+          "bwa",
+          "clair3 >=2.0.1",
+          "clint",
+          "cyvcf2",
+          "htslib",
+          "mafft",
+          "minimap2",
+          "multiqc",
+          "pandas",
+          "primalbedtools >=0.10.1",
+          "pysam",
+          "pytest",
+          "python >=3.7",
+          "requests",
+          "samtools",
+          "seqtk",
+          "tqdm"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "noarch": "python",
+        "platform": null,
+        "timestamp": 1787763387052
+      },
+      "upload_time": "2026-08-26 17:13:58.139000+00:00",
+      "md5": "661580572e2fe3176f6a2019fe2db25a",
+      "sha256": "4cece5c3021e0c86604c36d73d5d650f2bfd4f40752853ba6987d05c6580805d",
+      "size": 40662,
+      "full_name": "bioconda/artic/1.11.2/noarch/artic-1.11.2-pyhdfd78af_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/artic-1.11.2-pyhdfd78af_0.conda",
+      "type": "conda",
+      "version": "1.11.2",
+      "ndownloads": 236,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "noarch/artic-1.12.0-pyhdfd78af_0.conda",
+      "attrs": {
+        "operatingsystem": null,
+        "machine": null,
+        "target-triplet": "None-any-None",
+        "has_prefix": false,
+        "subdir": "noarch",
+        "arch": null,
+        "build": "pyhdfd78af_0",
+        "build_number": 0,
+        "depends": [
+          "align_trim >=2.0.0",
+          "bcftools",
+          "biopython",
+          "bwa",
+          "clair3 >=2.0.5",
+          "clint",
+          "cyvcf2",
+          "htslib",
+          "mafft",
+          "minimap2",
+          "multiqc",
+          "pandas",
+          "primalbedtools >=0.10.1",
+          "pysam",
+          "pytest",
+          "python >=3.7",
+          "requests",
+          "samtools",
+          "seqtk",
+          "tqdm"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "noarch": "python",
+        "platform": null,
+        "timestamp": 1795105955776
+      },
+      "upload_time": "2026-11-19 16:49:05.157000+00:00",
+      "md5": "8170575bb084b6a94b214b8e96eabd2f",
+      "sha256": "ab977f064a34a49acb440be80613abbf4d8059401d90dffd83d7d68453cec9a2",
+      "size": 40897,
+      "full_name": "bioconda/artic/1.12.0/noarch/artic-1.12.0-pyhdfd78af_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/artic-1.12.0-pyhdfd78af_0.conda",
+      "type": "conda",
+      "version": "1.12.0",
+      "ndownloads": 43,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "noarch/artic-1.12.1-pyhdfd78af_0.conda",
+      "attrs": {
+        "operatingsystem": null,
+        "machine": null,
+        "target-triplet": "None-any-None",
+        "has_prefix": false,
+        "subdir": "noarch",
+        "arch": null,
+        "build": "pyhdfd78af_0",
+        "build_number": 0,
+        "depends": [
+          "align_trim >=2.0.0",
+          "bcftools",
+          "biopython",
+          "bwa",
+          "clair3 >=2.0.5",
+          "clint",
+          "cyvcf2",
+          "htslib",
+          "mafft",
+          "minimap2",
+          "multiqc",
+          "pandas",
+          "primalbedtools >=0.10.1",
+          "pysam",
+          "pytest",
+          "python >=3.7",
+          "requests",
+          "samtools",
+          "seqtk",
+          "tqdm"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "noarch": "python",
+        "platform": null,
+        "timestamp": 1795529082928
+      },
+      "upload_time": "2026-12-01 13:36:41.990000+00:00",
+      "md5": "09bdfb4d5512dfec8f36db7033f34e49",
+      "sha256": "c2fefe4ba2fc1eaac214790cea63a94889b1b14f37b99ca1efb2da09890e18fe",
+      "size": 41167,
+      "full_name": "bioconda/artic/1.12.1/noarch/artic-1.12.1-pyhdfd78af_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/artic-1.12.1-pyhdfd78af_0.conda",
+      "type": "conda",
+      "version": "1.12.1",
+      "ndownloads": 4,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+name: nf-core-rnaseq-benchmark
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - bioconda::bbmap=39.18
+  - pigz=2.8
+  - bioconda::bedtools=2.31.1
+  - bioconda::bowtie2=2.5.5=*_2
+  - bioconda::htslib=1.24
+  - bioconda::samtools=1.24

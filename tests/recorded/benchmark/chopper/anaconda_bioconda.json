@@ -1,0 +1,2816 @@
+{
+  "name": "chopper",
+  "id": "63bd7e5714201bfa45eda91c",
+  "package_types": [
+    "conda"
+  ],
+  "summary": "A rust command line for filtering and trimming long reads.",
+  "description": "",
+  "home": "https://github.com/wdecoster/chopper",
+  "public": true,
+  "access": "public",
+  "owner": {
+    "company": "",
+    "location": "",
+    "login": "bioconda",
+    "name": "bioconda",
+    "url": "",
+    "description": "Bioconda is a distribution of bioinformatics software realized as a channel for the versatile Conda package manager.",
+    "created_at": "2015-09-11 22:59:20.880000+00:00",
+    "user_type": "org"
+  },
+  "full_name": "bioconda/chopper",
+  "url": "http://api.anaconda.org/packages/bioconda/chopper",
+  "html_url": "http://anaconda.org/bioconda/chopper",
+  "versions": [
+    "0.2.0",
+    "0.3.0",
+    "0.4.0",
+    "0.5.0",
+    "0.6.0",
+    "0.7.0",
+    "0.8.0",
+    "0.9.0",
+    "0.9.1",
+    "0.9.2",
+    "0.10.0",
+    "0.11.0",
+    "0.12.0",
+    "0.12.0b",
+    "0.13.0",
+    "0.14.0",
+    "0.14.1",
+    "0.15.0"
+  ],
+  "latest_version": "0.15.0",
+  "platforms": {
+    "linux-64": "0.15.0",
+    "osx-64": "0.15.0",
+    "linux-aarch64": "0.14.1",
+    "osx-arm64": "0.15.0"
+  },
+  "conda_platforms": [
+    "linux-64",
+    "linux-aarch64",
+    "osx-64",
+    "osx-arm64"
+  ],
+  "revision": 81,
+  "license": "MIT",
+  "license_url": null,
+  "dev_url": "https://github.com/wdecoster/chopper",
+  "doc_url": "https://github.com/wdecoster/chopper#readme",
+  "source_git_url": null,
+  "source_git_tag": null,
+  "app_entry": {},
+  "app_type": {},
+  "app_summary": {},
+  "builds": [
+    "hdcf5f25_0",
+    "h447d7a5_0",
+    "h0f629a9_0",
+    "hdf58011_1",
+    "hdcadc20_0",
+    "ha2fee11_0",
+    "h447d7a5_1",
+    "hdcf5f25_2",
+    "h4cf5d62_0",
+    "hee01168_0",
+    "h7f49ad2_0",
+    "hc8a4ca3_0",
+    "hdf58011_2",
+    "hdcf5f25_1",
+    "hdf58011_0",
+    "ha700a2f_0",
+    "h66d0458_0",
+    "hcdda2d0_0",
+    "h095e6a0_0",
+    "hd03093a_1",
+    "hd03093a_0"
+  ],
+  "ndownloads": 66345,
+  "releases": [
+    {
+      "version": "0.2.0",
+      "distributions": [],
+      "full_name": "bioconda/chopper/0.2.0"
+    },
+    {
+      "version": "0.3.0",
+      "distributions": [],
+      "full_name": "bioconda/chopper/0.3.0"
+    },
+    {
+      "version": "0.4.0",
+      "distributions": [],
+      "full_name": "bioconda/chopper/0.4.0"
+    },
+    {
+      "version": "0.5.0",
+      "distributions": [],
+      "full_name": "bioconda/chopper/0.5.0"
+    },
+    {
+      "version": "0.6.0",
+      "distributions": [],
+      "full_name": "bioconda/chopper/0.6.0"
+    },
+    {
+      "version": "0.7.0",
+      "distributions": [],
+      "full_name": "bioconda/chopper/0.7.0"
+    },
+    {
+      "version": "0.8.0",
+      "distributions": [],
+      "full_name": "bioconda/chopper/0.8.0"
+    },
+    {
+      "version": "0.9.0",
+      "distributions": [],
+      "full_name": "bioconda/chopper/0.9.0"
+    },
+    {
+      "version": "0.9.1",
+      "distributions": [],
+      "full_name": "bioconda/chopper/0.9.1"
+    },
+    {
+      "version": "0.9.2",
+      "distributions": [],
+      "full_name": "bioconda/chopper/0.9.2"
+    },
+    {
+      "version": "0.10.0",
+      "distributions": [],
+      "full_name": "bioconda/chopper/0.10.0"
+    },
+    {
+      "version": "0.11.0",
+      "distributions": [],
+      "full_name": "bioconda/chopper/0.11.0"
+    },
+    {
+      "version": "0.12.0",
+      "distributions": [],
+      "full_name": "bioconda/chopper/0.12.0"
+    },
+    {
+      "version": "0.12.0b",
+      "distributions": [],
+      "full_name": "bioconda/chopper/0.12.0b"
+    },
+    {
+      "version": "0.13.0",
+      "distributions": [],
+      "full_name": "bioconda/chopper/0.13.0"
+    },
+    {
+      "version": "0.14.0",
+      "distributions": [],
+      "full_name": "bioconda/chopper/0.14.0"
+    },
+    {
+      "version": "0.14.1",
+      "distributions": [],
+      "full_name": "bioconda/chopper/0.14.1"
+    },
+    {
+      "version": "0.15.0",
+      "distributions": [],
+      "full_name": "bioconda/chopper/0.15.0"
+    }
+  ],
+  "watchers": 1,
+  "upvoted": 0,
+  "created_at": "2023-01-10 15:03:51.406000+00:00",
+  "modified_at": "2026-11-01 20:29:15.098000+00:00",
+  "files": [
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "linux-64/chopper-0.2.0-hd03093a_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "MIT",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "clang",
+          "libgcc-ng >=12",
+          "libstdcxx-ng >=12",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "zlib >=1.2.13,<1.3.0a0"
+        ],
+        "build": "hd03093a_0",
+        "timestamp": 1673362867688,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2023-01-10 15:03:54.361000+00:00",
+      "md5": "732bd49b2e35145c38160f81d2b1efd3",
+      "sha256": "",
+      "size": 1337569,
+      "full_name": "bioconda/chopper/0.2.0/linux-64/chopper-0.2.0-hd03093a_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/chopper-0.2.0-hd03093a_0.tar.bz2",
+      "type": "conda",
+      "version": "0.2.0",
+      "ndownloads": 380,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "osx-64/chopper-0.2.0-h66d0458_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "MIT",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "clang",
+          "libcxx >=14.0.6",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "zlib >=1.2.13,<1.3.0a0"
+        ],
+        "build": "h66d0458_0",
+        "timestamp": 1673363319630,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2023-01-10 15:09:24.498000+00:00",
+      "md5": "77793769d3eee47f18996d5a7de77000",
+      "sha256": "",
+      "size": 570331,
+      "full_name": "bioconda/chopper/0.2.0/osx-64/chopper-0.2.0-h66d0458_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/chopper-0.2.0-h66d0458_0.tar.bz2",
+      "type": "conda",
+      "version": "0.2.0",
+      "ndownloads": 2057,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "linux-64/chopper-0.3.0-hd03093a_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "MIT",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "clang",
+          "libgcc-ng >=12",
+          "libstdcxx-ng >=12",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "zlib >=1.2.13,<1.3.0a0"
+        ],
+        "build": "hd03093a_0",
+        "timestamp": 1678138414190,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2023-03-08 08:35:35.337000+00:00",
+      "md5": "639f3eeec6f504066f45e6d3d5f5a97a",
+      "sha256": "",
+      "size": 1353411,
+      "full_name": "bioconda/chopper/0.3.0/linux-64/chopper-0.3.0-hd03093a_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/chopper-0.3.0-hd03093a_0.tar.bz2",
+      "type": "conda",
+      "version": "0.3.0",
+      "ndownloads": 489,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "osx-64/chopper-0.3.0-h66d0458_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "MIT",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "clang",
+          "libcxx >=14.0.6",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "zlib >=1.2.13,<1.3.0a0"
+        ],
+        "build": "h66d0458_0",
+        "timestamp": 1678140029244,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2023-03-08 08:36:11.546000+00:00",
+      "md5": "cf2256696c6759661aff22ca659a633e",
+      "sha256": "",
+      "size": 581932,
+      "full_name": "bioconda/chopper/0.3.0/osx-64/chopper-0.3.0-h66d0458_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/chopper-0.3.0-h66d0458_0.tar.bz2",
+      "type": "conda",
+      "version": "0.3.0",
+      "ndownloads": 1946,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "linux-64/chopper-0.4.0-hd03093a_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "MIT",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "clang",
+          "libgcc-ng >=12",
+          "libstdcxx-ng >=12",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "zlib >=1.2.13,<1.3.0a0"
+        ],
+        "build": "hd03093a_0",
+        "timestamp": 1680470651020,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2023-04-02 21:56:51.604000+00:00",
+      "md5": "f424abcbca27105115c5b398d21a5ef0",
+      "sha256": "",
+      "size": 1356364,
+      "full_name": "bioconda/chopper/0.4.0/linux-64/chopper-0.4.0-hd03093a_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/chopper-0.4.0-hd03093a_0.tar.bz2",
+      "type": "conda",
+      "version": "0.4.0",
+      "ndownloads": 277,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "osx-64/chopper-0.4.0-h66d0458_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "MIT",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "clang",
+          "libcxx >=14.0.6",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "zlib >=1.2.13,<1.3.0a0"
+        ],
+        "build": "h66d0458_0",
+        "timestamp": 1680472139341,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2023-04-02 21:59:08.893000+00:00",
+      "md5": "0332028bf00541553f4cd5a2b3b86110",
+      "sha256": "",
+      "size": 584276,
+      "full_name": "bioconda/chopper/0.4.0/osx-64/chopper-0.4.0-h66d0458_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/chopper-0.4.0-h66d0458_0.tar.bz2",
+      "type": "conda",
+      "version": "0.4.0",
+      "ndownloads": 1877,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "linux-64/chopper-0.5.0-hd03093a_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "MIT",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "clang",
+          "libgcc-ng >=12",
+          "libstdcxx-ng >=12",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "zlib >=1.2.13,<1.3.0a0"
+        ],
+        "build": "hd03093a_0",
+        "timestamp": 1680640059118,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2023-04-04 21:01:13.997000+00:00",
+      "md5": "501f8acefd6a046945f4e59e1d839d46",
+      "sha256": "",
+      "size": 1356393,
+      "full_name": "bioconda/chopper/0.5.0/linux-64/chopper-0.5.0-hd03093a_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/chopper-0.5.0-hd03093a_0.tar.bz2",
+      "type": "conda",
+      "version": "0.5.0",
+      "ndownloads": 430,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "osx-64/chopper-0.5.0-h66d0458_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "MIT",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "clang",
+          "libcxx >=14.0.6",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "zlib >=1.2.13,<1.3.0a0"
+        ],
+        "build": "h66d0458_0",
+        "timestamp": 1680641609036,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2023-04-04 21:09:18.438000+00:00",
+      "md5": "43cfdd54f54b6b53eb0b44ac326268cc",
+      "sha256": "",
+      "size": 584486,
+      "full_name": "bioconda/chopper/0.5.0/osx-64/chopper-0.5.0-h66d0458_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/chopper-0.5.0-h66d0458_0.tar.bz2",
+      "type": "conda",
+      "version": "0.5.0",
+      "ndownloads": 161,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "linux-64/chopper-0.5.0-hd03093a_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "MIT",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "clang",
+          "libgcc-ng >=12",
+          "libstdcxx-ng >=12",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "zlib >=1.2.13,<1.3.0a0"
+        ],
+        "build": "hd03093a_1",
+        "timestamp": 1684015348194,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2023-05-13 22:05:13.343000+00:00",
+      "md5": "34cd0b85f237691836c9dced35781144",
+      "sha256": "",
+      "size": 1366069,
+      "full_name": "bioconda/chopper/0.5.0/linux-64/chopper-0.5.0-hd03093a_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/chopper-0.5.0-hd03093a_1.tar.bz2",
+      "type": "conda",
+      "version": "0.5.0",
+      "ndownloads": 240,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "osx-64/chopper-0.5.0-hdf58011_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "MIT",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "clang",
+          "libcxx >=15.0.7",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "zlib"
+        ],
+        "build": "hdf58011_1",
+        "timestamp": 1684145485341,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2023-05-15 10:12:04.789000+00:00",
+      "md5": "fc76a107fe78c4e253e42e7430cb1196",
+      "sha256": "",
+      "size": 588133,
+      "full_name": "bioconda/chopper/0.5.0/osx-64/chopper-0.5.0-hdf58011_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/chopper-0.5.0-hdf58011_1.tar.bz2",
+      "type": "conda",
+      "version": "0.5.0",
+      "ndownloads": 74,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "linux-64/chopper-0.5.0-hdcf5f25_2.tar.bz2",
+      "attrs": {
+        "build_number": 2,
+        "license": "MIT",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "clang",
+          "libgcc-ng >=12",
+          "libstdcxx-ng >=12",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "zlib"
+        ],
+        "build": "hdcf5f25_2",
+        "timestamp": 1684187607111,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2023-05-15 21:56:10.829000+00:00",
+      "md5": "a86bd6e452c5c25cf3ee517b812c7256",
+      "sha256": "",
+      "size": 1368740,
+      "full_name": "bioconda/chopper/0.5.0/linux-64/chopper-0.5.0-hdcf5f25_2.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/chopper-0.5.0-hdcf5f25_2.tar.bz2",
+      "type": "conda",
+      "version": "0.5.0",
+      "ndownloads": 961,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "osx-64/chopper-0.5.0-hdf58011_2.tar.bz2",
+      "attrs": {
+        "build_number": 2,
+        "license": "MIT",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "clang",
+          "libcxx >=15.0.7",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "zlib"
+        ],
+        "build": "hdf58011_2",
+        "timestamp": 1684218398593,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2023-05-16 06:27:21.784000+00:00",
+      "md5": "8f39922ccc1a4b45cda7ccc75e5dcc09",
+      "sha256": "",
+      "size": 588212,
+      "full_name": "bioconda/chopper/0.5.0/osx-64/chopper-0.5.0-hdf58011_2.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/chopper-0.5.0-hdf58011_2.tar.bz2",
+      "type": "conda",
+      "version": "0.5.0",
+      "ndownloads": 1934,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/chopper-0.6.0-hdcf5f25_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "MIT",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "clang",
+          "libgcc-ng >=12",
+          "libstdcxx-ng >=12",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "zlib"
+        ],
+        "build": "hdcf5f25_0",
+        "timestamp": 1692275382752,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2023-08-17 13:01:19.360000+00:00",
+      "md5": "1ce8751d308c6800de30e8a2bc9381bc",
+      "sha256": "",
+      "size": 1360683,
+      "full_name": "bioconda/chopper/0.6.0/linux-64/chopper-0.6.0-hdcf5f25_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/chopper-0.6.0-hdcf5f25_0.tar.bz2",
+      "type": "conda",
+      "version": "0.6.0",
+      "ndownloads": 1500,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-64/chopper-0.6.0-hdf58011_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "MIT",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "clang",
+          "libcxx >=15.0.7",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "zlib"
+        ],
+        "build": "hdf58011_0",
+        "timestamp": 1692276795683,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2023-08-17 13:08:52.271000+00:00",
+      "md5": "e9eeb3ed9ddc8d70616a88c709b61d07",
+      "sha256": "",
+      "size": 559395,
+      "full_name": "bioconda/chopper/0.6.0/osx-64/chopper-0.6.0-hdf58011_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/chopper-0.6.0-hdf58011_0.tar.bz2",
+      "type": "conda",
+      "version": "0.6.0",
+      "ndownloads": 2068,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/chopper-0.7.0-hdcf5f25_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "MIT",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "clang",
+          "libgcc-ng >=12",
+          "libstdcxx-ng >=12",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "zlib"
+        ],
+        "build": "hdcf5f25_0",
+        "timestamp": 1699562625975,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2023-11-10 01:10:49.971000+00:00",
+      "md5": "e86e15daa2f9e8283de3e4624bc08694",
+      "sha256": "",
+      "size": 1429906,
+      "full_name": "bioconda/chopper/0.7.0/linux-64/chopper-0.7.0-hdcf5f25_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/chopper-0.7.0-hdcf5f25_0.tar.bz2",
+      "type": "conda",
+      "version": "0.7.0",
+      "ndownloads": 2706,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-64/chopper-0.7.0-hdf58011_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-darwin",
+        "has_prefix": false,
+        "arch": "x86_64",
+        "build": "hdf58011_0",
+        "build_number": 0,
+        "depends": [
+          "__osx >=10.9",
+          "clang",
+          "libcxx >=15.0.7",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "platform": "osx",
+        "subdir": "osx-64",
+        "timestamp": 1699564247248
+      },
+      "upload_time": "2023-11-10 01:15:37.228000+00:00",
+      "md5": "05df7594aa33e783e7c9adca57fd8051",
+      "sha256": "",
+      "size": 577893,
+      "full_name": "bioconda/chopper/0.7.0/osx-64/chopper-0.7.0-hdf58011_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/chopper-0.7.0-hdf58011_0.tar.bz2",
+      "type": "conda",
+      "version": "0.7.0",
+      "ndownloads": 1712,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/chopper-0.8.0-hdcf5f25_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "hdcf5f25_0",
+        "build_number": 0,
+        "depends": [
+          "clang",
+          "libgcc-ng >=12",
+          "libstdcxx-ng >=12",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "platform": "linux",
+        "timestamp": 1713561940274
+      },
+      "upload_time": "2024-04-19 22:03:15.501000+00:00",
+      "md5": "22c4e6de7429b4dfbfefdc61dddf0eda",
+      "sha256": "662a17682b5dd74b96927929947c4fd12920e4496de05b24b387b87ae64d5e59",
+      "size": 654126,
+      "full_name": "bioconda/chopper/0.8.0/linux-64/chopper-0.8.0-hdcf5f25_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/chopper-0.8.0-hdcf5f25_0.tar.bz2",
+      "type": "conda",
+      "version": "0.8.0",
+      "ndownloads": 1992,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-64/chopper-0.8.0-hdf58011_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "build": "hdf58011_0",
+        "build_number": 0,
+        "depends": [
+          "clang",
+          "libcxx >=14",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "platform": "osx",
+        "timestamp": 1713563110645
+      },
+      "upload_time": "2024-04-19 22:08:45.188000+00:00",
+      "md5": "054206e9e40e39a3e2ff9a97517bf517",
+      "sha256": "16e7d52ffd7f2f96674ba8299a4de42fa7219d9766ab5d439d8d8851bf91b432",
+      "size": 607549,
+      "full_name": "bioconda/chopper/0.8.0/osx-64/chopper-0.8.0-hdf58011_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/chopper-0.8.0-hdf58011_0.tar.bz2",
+      "type": "conda",
+      "version": "0.8.0",
+      "ndownloads": 1301,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/chopper-0.9.0-hdcf5f25_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "hdcf5f25_0",
+        "build_number": 0,
+        "depends": [
+          "clang",
+          "libgcc-ng >=12",
+          "libstdcxx-ng >=12",
+          "libzlib >=1.2.13,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "platform": "linux",
+        "timestamp": 1724102605637
+      },
+      "upload_time": "2024-08-19 21:43:50.363000+00:00",
+      "md5": "006ac6314eba91b1df6179375366bd3d",
+      "sha256": "73b7065b9454050a32990ff11507b325cb5f9bb4b6bf57f86baf6002f8723f50",
+      "size": 715151,
+      "full_name": "bioconda/chopper/0.9.0/linux-64/chopper-0.9.0-hdcf5f25_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/chopper-0.9.0-hdcf5f25_0.tar.bz2",
+      "type": "conda",
+      "version": "0.9.0",
+      "ndownloads": 1758,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-64/chopper-0.9.0-h447d7a5_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "build": "h447d7a5_0",
+        "build_number": 0,
+        "constrains": [
+          "__osx >=10.13"
+        ],
+        "depends": [
+          "clang",
+          "libcxx >=16",
+          "libzlib >=1.2.13,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "platform": "osx",
+        "timestamp": 1724103563658
+      },
+      "upload_time": "2024-08-19 21:45:05.952000+00:00",
+      "md5": "6dc6e07be77fa58e023e08e01caa0aac",
+      "sha256": "55739643bdcc30de86fc28b649a26acdaf54b17305dd9b52be5eb4833693abe1",
+      "size": 664854,
+      "full_name": "bioconda/chopper/0.9.0/osx-64/chopper-0.9.0-h447d7a5_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/chopper-0.9.0-h447d7a5_0.tar.bz2",
+      "type": "conda",
+      "version": "0.9.0",
+      "ndownloads": 321,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/chopper-0.9.0-hdcf5f25_1.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "hdcf5f25_1",
+        "build_number": 1,
+        "depends": [
+          "clang",
+          "libgcc >=12",
+          "libstdcxx >=12",
+          "libzlib >=1.2.13,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "platform": "linux",
+        "timestamp": 1730208645018
+      },
+      "upload_time": "2024-10-29 14:54:27.516000+00:00",
+      "md5": "fbac98f8076044aa0e149ff4692f80b2",
+      "sha256": "83e8e644dbc0cb7f685815ad202a2778f86945fcc72131309d690f182b5e22a9",
+      "size": 713891,
+      "full_name": "bioconda/chopper/0.9.0/linux-64/chopper-0.9.0-hdcf5f25_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/chopper-0.9.0-hdcf5f25_1.tar.bz2",
+      "type": "conda",
+      "version": "0.9.0",
+      "ndownloads": 4073,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-64/chopper-0.9.0-h447d7a5_1.tar.bz2",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "build": "h447d7a5_1",
+        "build_number": 1,
+        "constrains": [
+          "__osx >=10.13"
+        ],
+        "depends": [
+          "clang",
+          "libcxx >=16",
+          "libzlib >=1.2.13,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "platform": "osx",
+        "timestamp": 1730209508435
+      },
+      "upload_time": "2024-10-29 14:57:41.131000+00:00",
+      "md5": "34b91823b5333f3246ce4f2e36a834cf",
+      "sha256": "2b0a0ab5a8448871eb3b89fa0a733cb15591446059aa6e6a1f5f6c5f15ba82c1",
+      "size": 681072,
+      "full_name": "bioconda/chopper/0.9.0/osx-64/chopper-0.9.0-h447d7a5_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/chopper-0.9.0-h447d7a5_1.tar.bz2",
+      "type": "conda",
+      "version": "0.9.0",
+      "ndownloads": 1056,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-aarch64/chopper-0.9.1-h095e6a0_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "aarch64",
+        "target-triplet": "aarch64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-aarch64",
+        "arch": "aarch64",
+        "build": "h095e6a0_0",
+        "build_number": 0,
+        "constrains": [
+          "__glibc >=2.17"
+        ],
+        "depends": [
+          "clang",
+          "libgcc >=13",
+          "libstdcxx >=13",
+          "libzlib >=1.3.1,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "platform": "linux",
+        "timestamp": 1739570384784
+      },
+      "upload_time": "2025-02-15 05:52:26.500000+00:00",
+      "md5": "3f326ab22cc091afa897e7a384a109eb",
+      "sha256": "02bcdb41671adf69c9f35b47f69e18e6e6ac25b1a2c42fd1db527fcf72ae5730",
+      "size": 787916,
+      "full_name": "bioconda/chopper/0.9.1/linux-aarch64/chopper-0.9.1-h095e6a0_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-aarch64/chopper-0.9.1-h095e6a0_0.tar.bz2",
+      "type": "conda",
+      "version": "0.9.1",
+      "ndownloads": 125,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/chopper-0.9.1-hcdda2d0_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "hcdda2d0_0",
+        "build_number": 0,
+        "constrains": [
+          "__glibc >=2.17"
+        ],
+        "depends": [
+          "clang",
+          "libgcc >=13",
+          "libstdcxx >=13",
+          "libzlib >=1.3.1,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "platform": "linux",
+        "timestamp": 1739570629407
+      },
+      "upload_time": "2025-02-15 05:53:03.168000+00:00",
+      "md5": "742cb2c7564a2d99e346a7dc0216c7a5",
+      "sha256": "9596f4734fdb2cff5f2e39938696c66c9753a2668f892bc1e2676347b8e73677",
+      "size": 775732,
+      "full_name": "bioconda/chopper/0.9.1/linux-64/chopper-0.9.1-hcdda2d0_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/chopper-0.9.1-hcdda2d0_0.tar.bz2",
+      "type": "conda",
+      "version": "0.9.1",
+      "ndownloads": 582,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-64/chopper-0.9.1-h4cf5d62_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "build": "h4cf5d62_0",
+        "build_number": 0,
+        "constrains": [
+          "__osx >=10.13"
+        ],
+        "depends": [
+          "clang",
+          "libcxx >=14",
+          "libzlib >=1.3.1,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "platform": "osx",
+        "timestamp": 1739571686071
+      },
+      "upload_time": "2025-02-15 05:54:45.418000+00:00",
+      "md5": "8c8cd71b505651e2e4233dedf600c8a4",
+      "sha256": "1c09c0b5515401f0d44c1274aadea0c26d213e3a8c73a8592e8e2890e6491184",
+      "size": 742682,
+      "full_name": "bioconda/chopper/0.9.1/osx-64/chopper-0.9.1-h4cf5d62_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/chopper-0.9.1-h4cf5d62_0.tar.bz2",
+      "type": "conda",
+      "version": "0.9.1",
+      "ndownloads": 640,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-arm64/chopper-0.9.1-h0f629a9_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "arm64",
+        "target-triplet": "arm64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-arm64",
+        "arch": "arm64",
+        "build": "h0f629a9_0",
+        "build_number": 0,
+        "constrains": [
+          "__osx >=11.0"
+        ],
+        "depends": [
+          "clang",
+          "libcxx >=14",
+          "libzlib >=1.3.1,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "platform": "osx",
+        "timestamp": 1739570370532
+      },
+      "upload_time": "2025-02-15 05:57:21.158000+00:00",
+      "md5": "3073360f66202b9ebb1a16a4cd32550f",
+      "sha256": "a3509f323e665e4a140e12796f2e75576174eac74e935ab44b62311dddaa6311",
+      "size": 705300,
+      "full_name": "bioconda/chopper/0.9.1/osx-arm64/chopper-0.9.1-h0f629a9_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-arm64/chopper-0.9.1-h0f629a9_0.tar.bz2",
+      "type": "conda",
+      "version": "0.9.1",
+      "ndownloads": 85,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-aarch64/chopper-0.9.2-h095e6a0_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "aarch64",
+        "target-triplet": "aarch64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-aarch64",
+        "arch": "aarch64",
+        "build": "h095e6a0_0",
+        "build_number": 0,
+        "constrains": [
+          "__glibc >=2.17"
+        ],
+        "depends": [
+          "clang",
+          "libgcc >=13",
+          "libstdcxx >=13",
+          "libzlib >=1.3.1,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "platform": "linux",
+        "timestamp": 1742818779064
+      },
+      "upload_time": "2025-03-24 13:54:18.260000+00:00",
+      "md5": "62367385c3b6de563ceef2a0613a2867",
+      "sha256": "827bf579cbe0cbd0b7a0434a6a5439b9d9675146997f322bc3c5a15c7c380d41",
+      "size": 787475,
+      "full_name": "bioconda/chopper/0.9.2/linux-aarch64/chopper-0.9.2-h095e6a0_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-aarch64/chopper-0.9.2-h095e6a0_0.tar.bz2",
+      "type": "conda",
+      "version": "0.9.2",
+      "ndownloads": 114,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/chopper-0.9.2-hcdda2d0_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "hcdda2d0_0",
+        "build_number": 0,
+        "constrains": [
+          "__glibc >=2.17"
+        ],
+        "depends": [
+          "clang",
+          "libgcc >=13",
+          "libstdcxx >=13",
+          "libzlib >=1.3.1,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "platform": "linux",
+        "timestamp": 1742818865521
+      },
+      "upload_time": "2025-03-24 13:54:39.127000+00:00",
+      "md5": "92b87bf32e9bf1ad93920294802244b4",
+      "sha256": "50e6c1070cc4190f38bab03394f7d28357a818c5bdfafdc259d0cde94a24fc31",
+      "size": 774176,
+      "full_name": "bioconda/chopper/0.9.2/linux-64/chopper-0.9.2-hcdda2d0_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/chopper-0.9.2-hcdda2d0_0.tar.bz2",
+      "type": "conda",
+      "version": "0.9.2",
+      "ndownloads": 891,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-arm64/chopper-0.9.2-h0f629a9_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "arm64",
+        "target-triplet": "arm64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-arm64",
+        "arch": "arm64",
+        "build": "h0f629a9_0",
+        "build_number": 0,
+        "constrains": [
+          "__osx >=11.0"
+        ],
+        "depends": [
+          "clang",
+          "libcxx >=14",
+          "libzlib >=1.3.1,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "platform": "osx",
+        "timestamp": 1742818762608
+      },
+      "upload_time": "2025-03-24 13:55:59.220000+00:00",
+      "md5": "18737e517caf35a37e855afc3aa9c16d",
+      "sha256": "72740adc83dacb787f86a4cd7d17ee774a47c4bae35e2d65b00c7e1d0f099b31",
+      "size": 705017,
+      "full_name": "bioconda/chopper/0.9.2/osx-arm64/chopper-0.9.2-h0f629a9_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-arm64/chopper-0.9.2-h0f629a9_0.tar.bz2",
+      "type": "conda",
+      "version": "0.9.2",
+      "ndownloads": 93,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-64/chopper-0.9.2-h4cf5d62_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "build": "h4cf5d62_0",
+        "build_number": 0,
+        "constrains": [
+          "__osx >=10.13"
+        ],
+        "depends": [
+          "clang",
+          "libcxx >=14",
+          "libzlib >=1.3.1,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "platform": "osx",
+        "timestamp": 1742819850764
+      },
+      "upload_time": "2025-03-24 13:57:08.388000+00:00",
+      "md5": "33712f41b30c42ffb06e23758a008d03",
+      "sha256": "693824efd78638a86a8aad424de8dbf3b98c44950bf1b1b78a51dbe0ae8bf0a4",
+      "size": 742554,
+      "full_name": "bioconda/chopper/0.9.2/osx-64/chopper-0.9.2-h4cf5d62_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/chopper-0.9.2-h4cf5d62_0.tar.bz2",
+      "type": "conda",
+      "version": "0.9.2",
+      "ndownloads": 570,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-aarch64/chopper-0.10.0-h095e6a0_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "aarch64",
+        "target-triplet": "aarch64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-aarch64",
+        "arch": "aarch64",
+        "build": "h095e6a0_0",
+        "build_number": 0,
+        "constrains": [
+          "__glibc >=2.17"
+        ],
+        "depends": [
+          "clang",
+          "libgcc >=13",
+          "libstdcxx >=13",
+          "libzlib >=1.3.1,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "platform": "linux",
+        "timestamp": 1745486505737
+      },
+      "upload_time": "2025-04-24 09:46:11.569000+00:00",
+      "md5": "1ec26a63912f6c3ff57a0d0a858c6688",
+      "sha256": "09949745ba33b7b9e8b1364989bbf6252fbbf0f9daccb4c9bb10296faefbd0d6",
+      "size": 796417,
+      "full_name": "bioconda/chopper/0.10.0/linux-aarch64/chopper-0.10.0-h095e6a0_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-aarch64/chopper-0.10.0-h095e6a0_0.tar.bz2",
+      "type": "conda",
+      "version": "0.10.0",
+      "ndownloads": 114,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/chopper-0.10.0-hcdda2d0_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "hcdda2d0_0",
+        "build_number": 0,
+        "constrains": [
+          "__glibc >=2.17"
+        ],
+        "depends": [
+          "clang",
+          "libgcc >=13",
+          "libstdcxx >=13",
+          "libzlib >=1.3.1,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "platform": "linux",
+        "timestamp": 1745486587918
+      },
+      "upload_time": "2025-04-24 09:46:38.609000+00:00",
+      "md5": "f6260d1077f67e68aded2650605c080c",
+      "sha256": "f53ead1ff5e86a68f5d15ff30bf7c7e3d98d660a3060e2ec854b3e148e54bdca",
+      "size": 778364,
+      "full_name": "bioconda/chopper/0.10.0/linux-64/chopper-0.10.0-hcdda2d0_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/chopper-0.10.0-hcdda2d0_0.tar.bz2",
+      "type": "conda",
+      "version": "0.10.0",
+      "ndownloads": 2328,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-arm64/chopper-0.10.0-h0f629a9_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "arm64",
+        "target-triplet": "arm64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-arm64",
+        "arch": "arm64",
+        "build": "h0f629a9_0",
+        "build_number": 0,
+        "constrains": [
+          "__osx >=11.0"
+        ],
+        "depends": [
+          "clang",
+          "libcxx >=14",
+          "libzlib >=1.3.1,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "platform": "osx",
+        "timestamp": 1745486591247
+      },
+      "upload_time": "2025-04-24 09:47:49.873000+00:00",
+      "md5": "1dd1b8098caaa246973b11eddc6aa059",
+      "sha256": "0101c621bf4773f2a64e13a6bc7288b9540225a39f1d9279ea8374b80ef3c727",
+      "size": 708141,
+      "full_name": "bioconda/chopper/0.10.0/osx-arm64/chopper-0.10.0-h0f629a9_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-arm64/chopper-0.10.0-h0f629a9_0.tar.bz2",
+      "type": "conda",
+      "version": "0.10.0",
+      "ndownloads": 147,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-64/chopper-0.10.0-h4cf5d62_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "build": "h4cf5d62_0",
+        "build_number": 0,
+        "constrains": [
+          "__osx >=10.13"
+        ],
+        "depends": [
+          "clang",
+          "libcxx >=14",
+          "libzlib >=1.3.1,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "platform": "osx",
+        "timestamp": 1745487668399
+      },
+      "upload_time": "2025-04-24 09:48:11.751000+00:00",
+      "md5": "dded82d42a71e7d86cafc6d1b7d1d09d",
+      "sha256": "84c66b1a30872e126926f51da0b59642e33de7cad2e9d4ee155728f0d4f01fa3",
+      "size": 746732,
+      "full_name": "bioconda/chopper/0.10.0/osx-64/chopper-0.10.0-h4cf5d62_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/chopper-0.10.0-h4cf5d62_0.tar.bz2",
+      "type": "conda",
+      "version": "0.10.0",
+      "ndownloads": 614,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-aarch64/chopper-0.11.0-h095e6a0_0.conda",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "aarch64",
+        "target-triplet": "aarch64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-aarch64",
+        "arch": "aarch64",
+        "build": "h095e6a0_0",
+        "build_number": 0,
+        "constrains": [
+          "__glibc >=2.17"
+        ],
+        "depends": [
+          "clang",
+          "libgcc >=13",
+          "libstdcxx >=13",
+          "libzlib >=1.3.1,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "platform": "linux",
+        "timestamp": 1758280854283
+      },
+      "upload_time": "2025-09-19 11:50:25.833000+00:00",
+      "md5": "d38916bc1602c76a414f057f34a8cea6",
+      "sha256": "53b4b4f2b2528bbf47d2a68fb5861c4f63edebd324ed043128acd38364e7c867",
+      "size": 706677,
+      "full_name": "bioconda/chopper/0.11.0/linux-aarch64/chopper-0.11.0-h095e6a0_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/linux-aarch64/chopper-0.11.0-h095e6a0_0.conda",
+      "type": "conda",
+      "version": "0.11.0",
+      "ndownloads": 173,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/chopper-0.11.0-hcdda2d0_0.conda",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "hcdda2d0_0",
+        "build_number": 0,
+        "constrains": [
+          "__glibc >=2.17"
+        ],
+        "depends": [
+          "clang",
+          "libgcc >=13",
+          "libstdcxx >=13",
+          "libzlib >=1.3.1,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "platform": "linux",
+        "timestamp": 1758281489401
+      },
+      "upload_time": "2025-09-19 11:50:38.158000+00:00",
+      "md5": "abc49157c624401e95a3b06e5e7ae65e",
+      "sha256": "9d5b3ae6bd5ae44c5b8489f8193b638b9d0d2a8a6162e51e65fa095c8fa4d9f9",
+      "size": 718519,
+      "full_name": "bioconda/chopper/0.11.0/linux-64/chopper-0.11.0-hcdda2d0_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/chopper-0.11.0-hcdda2d0_0.conda",
+      "type": "conda",
+      "version": "0.11.0",
+      "ndownloads": 1616,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-arm64/chopper-0.11.0-h0f629a9_0.conda",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "arm64",
+        "target-triplet": "arm64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-arm64",
+        "arch": "arm64",
+        "build": "h0f629a9_0",
+        "build_number": 0,
+        "constrains": [
+          "__osx >=11.0"
+        ],
+        "depends": [
+          "clang",
+          "libcxx >=14",
+          "libzlib >=1.3.1,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "platform": "osx",
+        "timestamp": 1758280825960
+      },
+      "upload_time": "2025-09-19 11:51:14.562000+00:00",
+      "md5": "fdc7eeb6bbb5558c771c80b54ec2b82b",
+      "sha256": "707f1c8c6fb8951b9a8fc9f92612572f5ed564ef1b4ec71c760ce00b9a7a36dc",
+      "size": 638955,
+      "full_name": "bioconda/chopper/0.11.0/osx-arm64/chopper-0.11.0-h0f629a9_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/osx-arm64/chopper-0.11.0-h0f629a9_0.conda",
+      "type": "conda",
+      "version": "0.11.0",
+      "ndownloads": 186,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-64/chopper-0.11.0-h4cf5d62_0.conda",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "build": "h4cf5d62_0",
+        "build_number": 0,
+        "constrains": [
+          "__osx >=10.13"
+        ],
+        "depends": [
+          "clang",
+          "libcxx >=14",
+          "libzlib >=1.3.1,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "platform": "osx",
+        "timestamp": 1758282341249
+      },
+      "upload_time": "2025-09-19 11:54:40.186000+00:00",
+      "md5": "71a40c84e757312c09a3cc5e2e1ad809",
+      "sha256": "bbadb7ca1edeaf57fbb6451d51e613716f6fccf6f900801ffa0b2c0ca434275e",
+      "size": 688057,
+      "full_name": "bioconda/chopper/0.11.0/osx-64/chopper-0.11.0-h4cf5d62_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/chopper-0.11.0-h4cf5d62_0.conda",
+      "type": "conda",
+      "version": "0.11.0",
+      "ndownloads": 120,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/chopper-0.12.0-hcdda2d0_0.conda",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "hcdda2d0_0",
+        "build_number": 0,
+        "constrains": [
+          "__glibc >=2.17"
+        ],
+        "depends": [
+          "clang",
+          "libgcc >=13",
+          "libstdcxx >=13",
+          "libzlib >=1.3.1,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "platform": "linux",
+        "timestamp": 1762974932872
+      },
+      "upload_time": "2025-11-13 08:30:18.861000+00:00",
+      "md5": "9cab97086d33361d25fa847ae7730547",
+      "sha256": "ef2aa6fdc4979ba3ff219756d4d1c28cf59aede227d252dfc5019ab8ac5fb76e",
+      "size": 769268,
+      "full_name": "bioconda/chopper/0.12.0/linux-64/chopper-0.12.0-hcdda2d0_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/chopper-0.12.0-hcdda2d0_0.conda",
+      "type": "conda",
+      "version": "0.12.0",
+      "ndownloads": 4669,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-aarch64/chopper-0.12.0-h095e6a0_0.conda",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "aarch64",
+        "target-triplet": "aarch64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-aarch64",
+        "arch": "aarch64",
+        "build": "h095e6a0_0",
+        "build_number": 0,
+        "constrains": [
+          "__glibc >=2.17"
+        ],
+        "depends": [
+          "clang",
+          "libgcc >=13",
+          "libstdcxx >=13",
+          "libzlib >=1.3.1,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "platform": "linux",
+        "timestamp": 1762974755352
+      },
+      "upload_time": "2025-11-13 08:30:47.661000+00:00",
+      "md5": "d5eb2f36ee0bd30dbbea81b57af369f4",
+      "sha256": "d31b14be56c63c5838d31962a10bc0e16e39eacb65b2437766f7eb1b2a155acf",
+      "size": 728325,
+      "full_name": "bioconda/chopper/0.12.0/linux-aarch64/chopper-0.12.0-h095e6a0_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/linux-aarch64/chopper-0.12.0-h095e6a0_0.conda",
+      "type": "conda",
+      "version": "0.12.0",
+      "ndownloads": 679,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-arm64/chopper-0.12.0-h0f629a9_0.conda",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "arm64",
+        "target-triplet": "arm64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-arm64",
+        "arch": "arm64",
+        "build": "h0f629a9_0",
+        "build_number": 0,
+        "constrains": [
+          "__osx >=11.0"
+        ],
+        "depends": [
+          "clang",
+          "libcxx >=14",
+          "libzlib >=1.3.1,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "platform": "osx",
+        "timestamp": 1762975454711
+      },
+      "upload_time": "2025-11-13 08:32:10.994000+00:00",
+      "md5": "5a85e066132db70164a699a9f61c7a40",
+      "sha256": "54d95faa542fda9a4608f8f2a5bd7042a58a1fca92446dd62656942085a06131",
+      "size": 661952,
+      "full_name": "bioconda/chopper/0.12.0/osx-arm64/chopper-0.12.0-h0f629a9_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/osx-arm64/chopper-0.12.0-h0f629a9_0.conda",
+      "type": "conda",
+      "version": "0.12.0",
+      "ndownloads": 378,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-64/chopper-0.12.0-h4cf5d62_0.conda",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "build": "h4cf5d62_0",
+        "build_number": 0,
+        "constrains": [
+          "__osx >=10.13"
+        ],
+        "depends": [
+          "clang",
+          "libcxx >=14",
+          "libzlib >=1.3.1,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "platform": "osx",
+        "timestamp": 1762976298917
+      },
+      "upload_time": "2025-11-13 08:33:12+00:00",
+      "md5": "30e7165c17062bd4b8012760f1f4eb5e",
+      "sha256": "27dae60f16c1b4966264a753578cf5ea72283ba52de62da32d05c3da70f77771",
+      "size": 711741,
+      "full_name": "bioconda/chopper/0.12.0/osx-64/chopper-0.12.0-h4cf5d62_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/chopper-0.12.0-h4cf5d62_0.conda",
+      "type": "conda",
+      "version": "0.12.0",
+      "ndownloads": 635,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-aarch64/chopper-0.12.0b-hc8a4ca3_0.conda",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "aarch64",
+        "target-triplet": "aarch64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-aarch64",
+        "arch": "aarch64",
+        "build": "hc8a4ca3_0",
+        "build_number": 0,
+        "constrains": [
+          "__glibc >=2.17"
+        ],
+        "depends": [
+          "clang",
+          "libgcc >=14",
+          "libstdcxx >=14",
+          "libzlib >=1.3.1,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "platform": "linux",
+        "timestamp": 1773325669516
+      },
+      "upload_time": "2026-03-16 15:34:40.092000+00:00",
+      "md5": "47686786b17fe7d604c2685bf3657953",
+      "sha256": "717b6b9126814da4993f53be1782ecb02d6cb37f76c522e970b06a4fe87833bc",
+      "size": 757420,
+      "full_name": "bioconda/chopper/0.12.0b/linux-aarch64/chopper-0.12.0b-hc8a4ca3_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/linux-aarch64/chopper-0.12.0b-hc8a4ca3_0.conda",
+      "type": "conda",
+      "version": "0.12.0b",
+      "ndownloads": 280,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-arm64/chopper-0.12.0b-h0f629a9_0.conda",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "arm64",
+        "target-triplet": "arm64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-arm64",
+        "arch": "arm64",
+        "build": "h0f629a9_0",
+        "build_number": 0,
+        "constrains": [
+          "__osx >=11.0"
+        ],
+        "depends": [
+          "clang",
+          "libcxx >=14",
+          "libzlib >=1.3.1,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "platform": "osx",
+        "timestamp": 1773325448614
+      },
+      "upload_time": "2026-03-16 15:34:49.070000+00:00",
+      "md5": "88fccb3753bf556fbead2ae7948f2959",
+      "sha256": "2fdce67583bb114c387e9f22bb72322fa0d1725aac86ed7b8e537dabe9894a3a",
+      "size": 657872,
+      "full_name": "bioconda/chopper/0.12.0b/osx-arm64/chopper-0.12.0b-h0f629a9_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/osx-arm64/chopper-0.12.0b-h0f629a9_0.conda",
+      "type": "conda",
+      "version": "0.12.0b",
+      "ndownloads": 105,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/chopper-0.12.0b-hdcadc20_0.conda",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "hdcadc20_0",
+        "build_number": 0,
+        "constrains": [
+          "__glibc >=2.17"
+        ],
+        "depends": [
+          "clang",
+          "libgcc >=14",
+          "libstdcxx >=14",
+          "libzlib >=1.3.1,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "platform": "linux",
+        "timestamp": 1773325880335
+      },
+      "upload_time": "2026-03-16 15:35:13.697000+00:00",
+      "md5": "d464691dcb518f826e2bd0d2ee72f279",
+      "sha256": "47e6f4f0313771b6f438c2af4289b783312022af5ef1566c167c1976e985ab6b",
+      "size": 767403,
+      "full_name": "bioconda/chopper/0.12.0b/linux-64/chopper-0.12.0b-hdcadc20_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/chopper-0.12.0b-hdcadc20_0.conda",
+      "type": "conda",
+      "version": "0.12.0b",
+      "ndownloads": 465,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-64/chopper-0.12.0b-h4cf5d62_0.conda",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "build": "h4cf5d62_0",
+        "build_number": 0,
+        "constrains": [
+          "__osx >=10.13"
+        ],
+        "depends": [
+          "clang",
+          "libcxx >=14",
+          "libzlib >=1.3.1,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "platform": "osx",
+        "timestamp": 1773327074239
+      },
+      "upload_time": "2026-03-16 18:01:35.814000+00:00",
+      "md5": "0e760ef4fd4a62a44d8e741ea03049dd",
+      "sha256": "a280626b4f7255408f137783fd9aeefb76eb57effe3a13e581f98b9c1e829ce3",
+      "size": 710274,
+      "full_name": "bioconda/chopper/0.12.0b/osx-64/chopper-0.12.0b-h4cf5d62_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/chopper-0.12.0b-h4cf5d62_0.conda",
+      "type": "conda",
+      "version": "0.12.0b",
+      "ndownloads": 127,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-aarch64/chopper-0.13.0-ha2fee11_0.conda",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "aarch64",
+        "target-triplet": "aarch64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-aarch64",
+        "arch": "aarch64",
+        "build": "ha2fee11_0",
+        "build_number": 0,
+        "constrains": [
+          "__glibc >=2.17"
+        ],
+        "depends": [
+          "clang",
+          "libgcc >=14",
+          "libstdcxx >=14",
+          "libzlib >=1.3.2,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "platform": "linux",
+        "timestamp": 1780468041929
+      },
+      "upload_time": "2026-06-03 07:00:13.854000+00:00",
+      "md5": "6696d201adef5d9880466d9b93000716",
+      "sha256": "a01521d08e0b7dfd42e60f94317c79db7d1f5b5748f802cb267a3461caf0f9ae",
+      "size": 754883,
+      "full_name": "bioconda/chopper/0.13.0/linux-aarch64/chopper-0.13.0-ha2fee11_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/linux-aarch64/chopper-0.13.0-ha2fee11_0.conda",
+      "type": "conda",
+      "version": "0.13.0",
+      "ndownloads": 193,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-arm64/chopper-0.13.0-hee01168_0.conda",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "arm64",
+        "target-triplet": "arm64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-arm64",
+        "arch": "arm64",
+        "build": "hee01168_0",
+        "build_number": 0,
+        "constrains": [
+          "__osx >=11.0"
+        ],
+        "depends": [
+          "__osx >=11.0",
+          "clang",
+          "libcxx >=14",
+          "libzlib >=1.3.2,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "platform": "osx",
+        "timestamp": 1780467850329
+      },
+      "upload_time": "2026-06-03 07:00:29.967000+00:00",
+      "md5": "a73f34dd26b4dff9b0d1152787ca3ac9",
+      "sha256": "cda1ec9933965054c49f1ed1946f3e015226f9fa81d8f49d514a48331eba09e9",
+      "size": 654159,
+      "full_name": "bioconda/chopper/0.13.0/osx-arm64/chopper-0.13.0-hee01168_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/osx-arm64/chopper-0.13.0-hee01168_0.conda",
+      "type": "conda",
+      "version": "0.13.0",
+      "ndownloads": 460,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/chopper-0.13.0-h7f49ad2_0.conda",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "h7f49ad2_0",
+        "build_number": 0,
+        "constrains": [
+          "__glibc >=2.17"
+        ],
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "clang",
+          "libgcc >=14",
+          "libstdcxx >=14",
+          "libzlib >=1.3.2,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "platform": "linux",
+        "timestamp": 1780468316904
+      },
+      "upload_time": "2026-06-03 07:00:51.887000+00:00",
+      "md5": "d2a851fa140041a8f25b7bec070fa5d5",
+      "sha256": "f434021a0e6c998b48cca46e2fe8715660460e17d74cc107ebba7b48029023b4",
+      "size": 760613,
+      "full_name": "bioconda/chopper/0.13.0/linux-64/chopper-0.13.0-h7f49ad2_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/chopper-0.13.0-h7f49ad2_0.conda",
+      "type": "conda",
+      "version": "0.13.0",
+      "ndownloads": 4386,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-64/chopper-0.13.0-ha700a2f_0.conda",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "build": "ha700a2f_0",
+        "build_number": 0,
+        "constrains": [
+          "__osx >=10.13"
+        ],
+        "depends": [
+          "__osx >=10.13",
+          "clang",
+          "libcxx >=14",
+          "libzlib >=1.3.2,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "platform": "osx",
+        "timestamp": 1780469580095
+      },
+      "upload_time": "2026-06-03 07:04:29.606000+00:00",
+      "md5": "690df4f5dfdfdfb8d3b9864e28bdc91b",
+      "sha256": "b76c084ef7d0d5fbd22b080364a5572707c2c21dc727b6af6979177fc2709889",
+      "size": 701932,
+      "full_name": "bioconda/chopper/0.13.0/osx-64/chopper-0.13.0-ha700a2f_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/chopper-0.13.0-ha700a2f_0.conda",
+      "type": "conda",
+      "version": "0.13.0",
+      "ndownloads": 159,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/chopper-0.14.0-h7f49ad2_0.conda",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "h7f49ad2_0",
+        "build_number": 0,
+        "constrains": [
+          "__glibc >=2.17"
+        ],
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "clang",
+          "libgcc >=14",
+          "libstdcxx >=14",
+          "libzlib >=1.3.2,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "platform": "linux",
+        "timestamp": 1789154676425
+      },
+      "upload_time": "2026-09-12 07:39:08.405000+00:00",
+      "md5": "92a5b77e16379ece6b4b70609445c666",
+      "sha256": "d36f05da556ed0b4b8978a63e4faed4d0b2ae6eb359ef0aa042b9a2f98b1a06e",
+      "size": 655769,
+      "full_name": "bioconda/chopper/0.14.0/linux-64/chopper-0.14.0-h7f49ad2_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/chopper-0.14.0-h7f49ad2_0.conda",
+      "type": "conda",
+      "version": "0.14.0",
+      "ndownloads": 1121,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-aarch64/chopper-0.14.0-ha2fee11_0.conda",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "aarch64",
+        "target-triplet": "aarch64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-aarch64",
+        "arch": "aarch64",
+        "build": "ha2fee11_0",
+        "build_number": 0,
+        "constrains": [
+          "__glibc >=2.17"
+        ],
+        "depends": [
+          "clang",
+          "libgcc >=14",
+          "libstdcxx >=14",
+          "libzlib >=1.3.2,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "platform": "linux",
+        "timestamp": 1789152812321
+      },
+      "upload_time": "2026-09-12 07:39:09.760000+00:00",
+      "md5": "4b680babfc4b950cdae5c33a5dadab73",
+      "sha256": "1ae12646635e11e61f8f01ea3c89ba6282e493b6a526e7a7c9d1bd9c5ed3edc7",
+      "size": 630585,
+      "full_name": "bioconda/chopper/0.14.0/linux-aarch64/chopper-0.14.0-ha2fee11_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/linux-aarch64/chopper-0.14.0-ha2fee11_0.conda",
+      "type": "conda",
+      "version": "0.14.0",
+      "ndownloads": 1088,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-64/chopper-0.14.0-ha700a2f_0.conda",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "build": "ha700a2f_0",
+        "build_number": 0,
+        "constrains": [
+          "__osx >=10.13"
+        ],
+        "depends": [
+          "__osx >=10.13",
+          "clang",
+          "libcxx >=14",
+          "libzlib >=1.3.2,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "platform": "osx",
+        "timestamp": 1789162697402
+      },
+      "upload_time": "2026-09-12 07:42:04.332000+00:00",
+      "md5": "b2cf5558240ce1cd0a30e41bb158deed",
+      "sha256": "a5552cab0cc065a278f08372229c41502f031969153f25e525f0d1e9d65d22a4",
+      "size": 640674,
+      "full_name": "bioconda/chopper/0.14.0/osx-64/chopper-0.14.0-ha700a2f_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/chopper-0.14.0-ha700a2f_0.conda",
+      "type": "conda",
+      "version": "0.14.0",
+      "ndownloads": 2135,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-arm64/chopper-0.14.0-hee01168_0.conda",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "arm64",
+        "target-triplet": "arm64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-arm64",
+        "arch": "arm64",
+        "build": "hee01168_0",
+        "build_number": 0,
+        "constrains": [
+          "__osx >=11.0"
+        ],
+        "depends": [
+          "__osx >=11.0",
+          "clang",
+          "libcxx >=14",
+          "libzlib >=1.3.2,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "platform": "osx",
+        "timestamp": 1789158711506
+      },
+      "upload_time": "2026-09-12 08:10:49.559000+00:00",
+      "md5": "849acba3c94ddca509894a3fe7b6fbde",
+      "sha256": "c4a9709853e88cd17ab09bae3b8a8fbddbdf16f6cdfcb5845d5f7cd91debada1",
+      "size": 574147,
+      "full_name": "bioconda/chopper/0.14.0/osx-arm64/chopper-0.14.0-hee01168_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/osx-arm64/chopper-0.14.0-hee01168_0.conda",
+      "type": "conda",
+      "version": "0.14.0",
+      "ndownloads": 2144,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-arm64/chopper-0.14.1-hee01168_0.conda",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "arm64",
+        "target-triplet": "arm64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-arm64",
+        "arch": "arm64",
+        "build": "hee01168_0",
+        "build_number": 0,
+        "constrains": [
+          "__osx >=11.0"
+        ],
+        "depends": [
+          "__osx >=11.0",
+          "clang",
+          "libcxx >=14",
+          "libzlib >=1.3.2,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "platform": "osx",
+        "timestamp": 1789323916035
+      },
+      "upload_time": "2026-09-13 19:17:58.445000+00:00",
+      "md5": "1505cf5c70c427ce0814b887ee9745f2",
+      "sha256": "89858c47deb5e43e6719887e5a5747b56678f412ffa86b1e9e733f752602e8fe",
+      "size": 573753,
+      "full_name": "bioconda/chopper/0.14.1/osx-arm64/chopper-0.14.1-hee01168_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/osx-arm64/chopper-0.14.1-hee01168_0.conda",
+      "type": "conda",
+      "version": "0.14.1",
+      "ndownloads": 2258,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-aarch64/chopper-0.14.1-ha2fee11_0.conda",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "aarch64",
+        "target-triplet": "aarch64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-aarch64",
+        "arch": "aarch64",
+        "build": "ha2fee11_0",
+        "build_number": 0,
+        "constrains": [
+          "__glibc >=2.17"
+        ],
+        "depends": [
+          "clang",
+          "libgcc >=14",
+          "libstdcxx >=14",
+          "libzlib >=1.3.2,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "platform": "linux",
+        "timestamp": 1789324133095
+      },
+      "upload_time": "2026-09-13 19:18:26.624000+00:00",
+      "md5": "fa1770a0da86031270916d5cae5082f7",
+      "sha256": "35f486e8a0aa02f2eea3567a11f0af606b27b8f9c0275e3ff9a710ff252d069e",
+      "size": 630514,
+      "full_name": "bioconda/chopper/0.14.1/linux-aarch64/chopper-0.14.1-ha2fee11_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/linux-aarch64/chopper-0.14.1-ha2fee11_0.conda",
+      "type": "conda",
+      "version": "0.14.1",
+      "ndownloads": 1049,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/chopper-0.14.1-h7f49ad2_0.conda",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "h7f49ad2_0",
+        "build_number": 0,
+        "constrains": [
+          "__glibc >=2.17"
+        ],
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "clang",
+          "libgcc >=14",
+          "libstdcxx >=14",
+          "libzlib >=1.3.2,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "platform": "linux",
+        "timestamp": 1789324368354
+      },
+      "upload_time": "2026-09-13 19:18:50.959000+00:00",
+      "md5": "53b45a931c837974cb06bcaf87c86729",
+      "sha256": "a87e095a37312adc57157f8e19801d39d9312a9278e46ac63ef2f15f64b597ef",
+      "size": 655625,
+      "full_name": "bioconda/chopper/0.14.1/linux-64/chopper-0.14.1-h7f49ad2_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/chopper-0.14.1-h7f49ad2_0.conda",
+      "type": "conda",
+      "version": "0.14.1",
+      "ndownloads": 3058,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-64/chopper-0.14.1-ha700a2f_0.conda",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "build": "ha700a2f_0",
+        "build_number": 0,
+        "constrains": [
+          "__osx >=10.13"
+        ],
+        "depends": [
+          "__osx >=10.13",
+          "clang",
+          "libcxx >=14",
+          "libzlib >=1.3.2,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "platform": "osx",
+        "timestamp": 1789326375916
+      },
+      "upload_time": "2026-09-13 19:22:37.817000+00:00",
+      "md5": "6b7d16e6818ec00161658355e447c8cb",
+      "sha256": "64fff27eef3c7f4b1d3e6e65dc4b6a7a1d3172982c684c9f938b813cb8b28e2f",
+      "size": 640716,
+      "full_name": "bioconda/chopper/0.14.1/osx-64/chopper-0.14.1-ha700a2f_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/chopper-0.14.1-ha700a2f_0.conda",
+      "type": "conda",
+      "version": "0.14.1",
+      "ndownloads": 2057,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-arm64/chopper-0.15.0-hee01168_0.conda",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "arm64",
+        "target-triplet": "arm64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-arm64",
+        "arch": "arm64",
+        "build": "hee01168_0",
+        "build_number": 0,
+        "constrains": [
+          "__osx >=11.0"
+        ],
+        "depends": [
+          "__osx >=11.0",
+          "clang",
+          "libcxx >=14",
+          "libzlib >=1.3.2,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "platform": "osx",
+        "timestamp": 1793311119927
+      },
+      "upload_time": "2026-11-01 20:22:39.523000+00:00",
+      "md5": "168163b9e39087992abb6c614834ddba",
+      "sha256": "d8c2c2458b18a4f1faf40651d3279e6fefa6acc35a0de2645916a0763860d953",
+      "size": 719128,
+      "full_name": "bioconda/chopper/0.15.0/osx-arm64/chopper-0.15.0-hee01168_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/osx-arm64/chopper-0.15.0-hee01168_0.conda",
+      "type": "conda",
+      "version": "0.15.0",
+      "ndownloads": 129,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-aarch64/chopper-0.15.0-ha2fee11_0.conda",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "aarch64",
+        "target-triplet": "aarch64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-aarch64",
+        "arch": "aarch64",
+        "build": "ha2fee11_0",
+        "build_number": 0,
+        "constrains": [
+          "__glibc >=2.17"
+        ],
+        "depends": [
+          "clang",
+          "libgcc >=14",
+          "libstdcxx >=14",
+          "libzlib >=1.3.2,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "platform": "linux",
+        "timestamp": 1793311242017
+      },
+      "upload_time": "2026-11-01 20:22:39.959000+00:00",
+      "md5": "b6838fc9d3088b7a9e4f7042274bf769",
+      "sha256": "d2843480fd7b0076a61653d47c1c856b090427bab9371f150978f051e8137e55",
+      "size": 798470,
+      "full_name": "bioconda/chopper/0.15.0/linux-aarch64/chopper-0.15.0-ha2fee11_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/linux-aarch64/chopper-0.15.0-ha2fee11_0.conda",
+      "type": "conda",
+      "version": "0.15.0",
+      "ndownloads": 47,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/chopper-0.15.0-h7f49ad2_0.conda",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "h7f49ad2_0",
+        "build_number": 0,
+        "constrains": [
+          "__glibc >=2.17"
+        ],
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "clang",
+          "libgcc >=14",
+          "libstdcxx >=14",
+          "libzlib >=1.3.2,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "platform": "linux",
+        "timestamp": 1793311634972
+      },
+      "upload_time": "2026-11-01 20:23:13.066000+00:00",
+      "md5": "06f166c3bdfc152a5970775d3688bbe3",
+      "sha256": "67a7a1f9e7bdbc00177c6ed060d0b44887a5336780571c42bfda5a26250b2025",
+      "size": 817038,
+      "full_name": "bioconda/chopper/0.15.0/linux-64/chopper-0.15.0-h7f49ad2_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/chopper-0.15.0-h7f49ad2_0.conda",
+      "type": "conda",
+      "version": "0.15.0",
+      "ndownloads": 969,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-64/chopper-0.15.0-ha700a2f_0.conda",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "build": "ha700a2f_0",
+        "build_number": 0,
+        "constrains": [
+          "__osx >=10.13"
+        ],
+        "depends": [
+          "__osx >=10.13",
+          "clang",
+          "libcxx >=14",
+          "libzlib >=1.3.2,<2.0a0",
+          "zlib"
+        ],
+        "license": "MIT",
+        "platform": "osx",
+        "timestamp": 1793564269485
+      },
+      "upload_time": "2026-11-01 20:29:12.397000+00:00",
+      "md5": "be99e1b996991d0ec34c03cbfc2a6da1",
+      "sha256": "9832283488191cae56091504e8e3164c9dcb8b9e5c1fecb7dd492c677f7d778e",
+      "size": 796044,
+      "full_name": "bioconda/chopper/0.15.0/osx-64/chopper-0.15.0-ha700a2f_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/chopper-0.15.0-ha700a2f_0.conda",
+      "type": "conda",
+      "version": "0.15.0",
+      "ndownloads": 43,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    }
+  ]
+}

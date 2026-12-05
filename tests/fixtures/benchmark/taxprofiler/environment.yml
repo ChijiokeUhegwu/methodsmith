@@ -1,0 +1,11 @@
+name: nf-core-taxprofiler-benchmark
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - bioconda::adapterremoval=2.3.2
+  - bioconda::bbmap=39.18
+  - pigz=2.8
+  - bioconda::bowtie2=2.5.4
+  - bioconda::htslib=1.21
+  - bioconda::samtools=1.21

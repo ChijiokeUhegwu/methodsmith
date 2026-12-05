@@ -1,0 +1,11 @@
+name: nf-core-mag-benchmark
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - bioconda::adapterremoval=2.3.2
+  - bioconda::ale=20180904
+  - bioconda::bbmap=39.18
+  - pigz=2.8
+  - bioconda::htslib=1.22.1
+  - bioconda::bcftools=1.22

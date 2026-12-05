@@ -1,0 +1,4784 @@
+{
+  "name": "sra-tools",
+  "id": "573a65847860ba232f8824f8",
+  "package_types": [
+    "conda"
+  ],
+  "summary": "The SRA Toolkit and SDK from NCBI.",
+  "description": "\"The SRA Toolkit and SDK from NCBI is a collection of tools and libraries\nfor using data in the INSDC Sequence Read Archives.\"\n",
+  "home": "https://github.com/ncbi/sra-tools",
+  "public": true,
+  "access": "public",
+  "owner": {
+    "company": "",
+    "location": "",
+    "login": "bioconda",
+    "name": "bioconda",
+    "url": "",
+    "description": "Bioconda is a distribution of bioinformatics software realized as a channel for the versatile Conda package manager.",
+    "created_at": "2015-09-11 22:59:20.880000+00:00",
+    "user_type": "org"
+  },
+  "full_name": "bioconda/sra-tools",
+  "url": "http://api.anaconda.org/packages/bioconda/sra-tools",
+  "html_url": "http://anaconda.org/bioconda/sra-tools",
+  "versions": [
+    "2.6.2",
+    "2.6.3",
+    "2.7.0",
+    "2.8.0",
+    "2.8.1",
+    "2.8.2",
+    "2.9.0",
+    "2.9.1",
+    "2.9.1_1",
+    "2.9.6",
+    "2.10.0",
+    "2.10.1",
+    "2.10.3",
+    "2.10.7",
+    "2.10.8",
+    "2.10.9",
+    "2.11.0",
+    "3.0.0",
+    "3.0.3",
+    "3.0.5",
+    "3.0.6",
+    "3.0.7",
+    "3.0.8",
+    "3.0.9",
+    "3.0.10",
+    "3.1.0",
+    "3.1.1",
+    "3.2.0",
+    "3.2.1",
+    "3.4.1"
+  ],
+  "latest_version": "3.4.1",
+  "platforms": {
+    "linux-64": "3.4.1",
+    "osx-64": "3.4.1",
+    "linux-aarch64": "3.4.1",
+    "osx-arm64": "3.4.1"
+  },
+  "conda_platforms": [
+    "linux-64",
+    "linux-aarch64",
+    "osx-64",
+    "osx-arm64"
+  ],
+  "revision": 84,
+  "license": "Public Domain",
+  "license_url": null,
+  "dev_url": "https://github.com/ncbi/sra-tools",
+  "doc_url": "https://github.com/ncbi/sra-tools/wiki",
+  "source_git_url": null,
+  "source_git_tag": null,
+  "app_entry": {},
+  "app_type": {},
+  "app_summary": {},
+  "builds": [
+    "pl5262h314213e_1",
+    "pl5321h37d2149_2",
+    "h5fa12a8_0",
+    "h87f3376_0",
+    "2_osx_64",
+    "h550f44e_1",
+    "pl5321hf91ccc4_3",
+    "2_linux_64",
+    "pl526h6de7cb9_0",
+    "pl526h9f37e31_0",
+    "h9f5acd7_0",
+    "2_osx_arm64",
+    "pl526he1b5a44_0",
+    "pl5262h314213e_0",
+    "pl5321h82fc9b8_1",
+    "h4304569_0",
+    "pl5321h7b1b570_0",
+    "pl5262h37d2149_0",
+    "h0a44026_0",
+    "pl526haddd2b5_1",
+    "pl526haddd2b5_0",
+    "h470a237_0",
+    "pl5321hd0d85c6_1",
+    "habe25ba_1",
+    "h5fa12a8_1",
+    "hb3ea9af_0",
+    "hb3ea9af_1",
+    "h4675bf2_1",
+    "pl5321h314213e_2",
+    "hf484d3e_0",
+    "h9f5acd7_1",
+    "pl5321ha49a11a_3",
+    "0",
+    "pl526haddd2b5_2",
+    "pl5321h773bf64_0",
+    "h4304569_2",
+    "h4304569_1",
+    "pl5262h37d2149_1",
+    "habe25ba_0",
+    "hb3ea9af_2",
+    "h470a237_1"
+  ],
+  "ndownloads": 864148,
+  "releases": [
+    {
+      "version": "2.6.2",
+      "distributions": [
+        "linux-64/sra-tools-2.6.2-0.tar.bz2",
+        "osx-64/sra-tools-2.6.2-0.tar.bz2"
+      ],
+      "full_name": "bioconda/sra-tools/2.6.2"
+    },
+    {
+      "version": "2.6.3",
+      "distributions": [
+        "linux-64/sra-tools-2.6.3-0.tar.bz2",
+        "osx-64/sra-tools-2.6.3-0.tar.bz2"
+      ],
+      "full_name": "bioconda/sra-tools/2.6.3"
+    },
+    {
+      "version": "2.7.0",
+      "distributions": [],
+      "full_name": "bioconda/sra-tools/2.7.0"
+    },
+    {
+      "version": "2.8.0",
+      "distributions": [],
+      "full_name": "bioconda/sra-tools/2.8.0"
+    },
+    {
+      "version": "2.8.1",
+      "distributions": [],
+      "full_name": "bioconda/sra-tools/2.8.1"
+    },
+    {
+      "version": "2.8.2",
+      "distributions": [],
+      "full_name": "bioconda/sra-tools/2.8.2"
+    },
+    {
+      "version": "2.9.0",
+      "distributions": [],
+      "full_name": "bioconda/sra-tools/2.9.0"
+    },
+    {
+      "version": "2.9.1",
+      "distributions": [],
+      "full_name": "bioconda/sra-tools/2.9.1"
+    },
+    {
+      "version": "2.9.1_1",
+      "distributions": [],
+      "full_name": "bioconda/sra-tools/2.9.1_1"
+    },
+    {
+      "version": "2.9.6",
+      "distributions": [],
+      "full_name": "bioconda/sra-tools/2.9.6"
+    },
+    {
+      "version": "2.10.0",
+      "distributions": [],
+      "full_name": "bioconda/sra-tools/2.10.0"
+    },
+    {
+      "version": "2.10.1",
+      "distributions": [],
+      "full_name": "bioconda/sra-tools/2.10.1"
+    },
+    {
+      "version": "2.10.3",
+      "distributions": [],
+      "full_name": "bioconda/sra-tools/2.10.3"
+    },
+    {
+      "version": "2.10.7",
+      "distributions": [],
+      "full_name": "bioconda/sra-tools/2.10.7"
+    },
+    {
+      "version": "2.10.8",
+      "distributions": [],
+      "full_name": "bioconda/sra-tools/2.10.8"
+    },
+    {
+      "version": "2.10.9",
+      "distributions": [],
+      "full_name": "bioconda/sra-tools/2.10.9"
+    },
+    {
+      "version": "2.11.0",
+      "distributions": [],
+      "full_name": "bioconda/sra-tools/2.11.0"
+    },
+    {
+      "version": "3.0.0",
+      "distributions": [],
+      "full_name": "bioconda/sra-tools/3.0.0"
+    },
+    {
+      "version": "3.0.3",
+      "distributions": [],
+      "full_name": "bioconda/sra-tools/3.0.3"
+    },
+    {
+      "version": "3.0.5",
+      "distributions": [],
+      "full_name": "bioconda/sra-tools/3.0.5"
+    },
+    {
+      "version": "3.0.6",
+      "distributions": [],
+      "full_name": "bioconda/sra-tools/3.0.6"
+    },
+    {
+      "version": "3.0.7",
+      "distributions": [],
+      "full_name": "bioconda/sra-tools/3.0.7"
+    },
+    {
+      "version": "3.0.8",
+      "distributions": [],
+      "full_name": "bioconda/sra-tools/3.0.8"
+    },
+    {
+      "version": "3.0.9",
+      "distributions": [],
+      "full_name": "bioconda/sra-tools/3.0.9"
+    },
+    {
+      "version": "3.0.10",
+      "distributions": [],
+      "full_name": "bioconda/sra-tools/3.0.10"
+    },
+    {
+      "version": "3.1.0",
+      "distributions": [],
+      "full_name": "bioconda/sra-tools/3.1.0"
+    },
+    {
+      "version": "3.1.1",
+      "distributions": [],
+      "full_name": "bioconda/sra-tools/3.1.1"
+    },
+    {
+      "version": "3.2.0",
+      "distributions": [],
+      "full_name": "bioconda/sra-tools/3.2.0"
+    },
+    {
+      "version": "3.2.1",
+      "distributions": [],
+      "full_name": "bioconda/sra-tools/3.2.1"
+    },
+    {
+      "version": "3.4.1",
+      "distributions": [],
+      "full_name": "bioconda/sra-tools/3.4.1"
+    }
+  ],
+  "watchers": 1,
+  "upvoted": 0,
+  "created_at": "2016-05-17 00:27:48.154000+00:00",
+  "modified_at": "2026-04-19 02:55:44.928000+00:00",
+  "files": [
+    {
+      "description": null,
+      "dependencies": {
+        "depends": []
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/sra-tools-2.8.1-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "Public Domain",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [],
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "build": "0"
+      },
+      "upload_time": "2017-02-28 07:32:33.846000+00:00",
+      "md5": "bab1c20edde855e0cdfb3ff548a406af",
+      "sha256": "",
+      "size": 120894118,
+      "full_name": "bioconda/sra-tools/2.8.1/osx-64/sra-tools-2.8.1-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/sra-tools-2.8.1-0.tar.bz2",
+      "type": "conda",
+      "version": "2.8.1",
+      "ndownloads": 5562,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": []
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/sra-tools-2.6.2-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "Public Domain",
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [],
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "build": "0"
+      },
+      "upload_time": "2016-05-17 00:27:49.058000+00:00",
+      "md5": "a2b878a19f2212c9cb8b60b9a97eeb6a",
+      "sha256": "",
+      "size": 93966876,
+      "full_name": "bioconda/sra-tools/2.6.2/linux-64/sra-tools-2.6.2-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/sra-tools-2.6.2-0.tar.bz2",
+      "type": "conda",
+      "version": "2.6.2",
+      "ndownloads": 1813,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": []
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/sra-tools-2.6.2-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "Public Domain",
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [],
+        "build": "0",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2016-05-17 00:29:58.513000+00:00",
+      "md5": "df9798b5acaf27f923ecfe294497f7b3",
+      "sha256": "",
+      "size": 96769811,
+      "full_name": "bioconda/sra-tools/2.6.2/osx-64/sra-tools-2.6.2-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/sra-tools-2.6.2-0.tar.bz2",
+      "type": "conda",
+      "version": "2.6.2",
+      "ndownloads": 5126,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": []
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/sra-tools-2.6.3-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "Public Domain",
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [],
+        "build": "0",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2016-06-15 07:30:37.300000+00:00",
+      "md5": "7bb312bc06964bc27586721078e906f1",
+      "sha256": "",
+      "size": 94746227,
+      "full_name": "bioconda/sra-tools/2.6.3/linux-64/sra-tools-2.6.3-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/sra-tools-2.6.3-0.tar.bz2",
+      "type": "conda",
+      "version": "2.6.3",
+      "ndownloads": 1419,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": []
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/sra-tools-2.6.3-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "Public Domain",
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [],
+        "build": "0",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2016-06-15 07:45:13.390000+00:00",
+      "md5": "d86839a9e47dfcdd6fbc7fe2ca737b8d",
+      "sha256": "",
+      "size": 97630845,
+      "full_name": "bioconda/sra-tools/2.6.3/osx-64/sra-tools-2.6.3-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/sra-tools-2.6.3-0.tar.bz2",
+      "type": "conda",
+      "version": "2.6.3",
+      "ndownloads": 9948,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": []
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/sra-tools-2.7.0-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "Public Domain",
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [],
+        "build": "0",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2016-07-19 07:44:36.340000+00:00",
+      "md5": "1cb3039c7dacd83c949530b98987853a",
+      "sha256": "",
+      "size": 87346068,
+      "full_name": "bioconda/sra-tools/2.7.0/linux-64/sra-tools-2.7.0-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/sra-tools-2.7.0-0.tar.bz2",
+      "type": "conda",
+      "version": "2.7.0",
+      "ndownloads": 1884,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": []
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/sra-tools-2.7.0-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "Public Domain",
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [],
+        "build": "0",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2016-07-19 07:45:08.292000+00:00",
+      "md5": "cb0435e4f9da114fbbf6a472e3d0cee7",
+      "sha256": "",
+      "size": 91378655,
+      "full_name": "bioconda/sra-tools/2.7.0/osx-64/sra-tools-2.7.0-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/sra-tools-2.7.0-0.tar.bz2",
+      "type": "conda",
+      "version": "2.7.0",
+      "ndownloads": 9991,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "4.9"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/sra-tools-2.8.2-h550f44e_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "Public Domain",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=4.9"
+        ],
+        "build": "h550f44e_1",
+        "timestamp": 1529170165791,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2018-06-16 17:32:53.120000+00:00",
+      "md5": "25019c2266fbeb66ee6e5e8bbe5802c2",
+      "sha256": "",
+      "size": 106762653,
+      "full_name": "bioconda/sra-tools/2.8.2/linux-64/sra-tools-2.8.2-h550f44e_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/sra-tools-2.8.2-h550f44e_1.tar.bz2",
+      "type": "conda",
+      "version": "2.8.2",
+      "ndownloads": 2320,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "4.9"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/sra-tools-2.9.1-h470a237_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "Public Domain",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=4.9"
+        ],
+        "build": "h470a237_0",
+        "timestamp": 1530026344197,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2018-06-26 15:21:06.294000+00:00",
+      "md5": "6e1b0611f051684a67b8f264a6d061d3",
+      "sha256": "",
+      "size": 38538522,
+      "full_name": "bioconda/sra-tools/2.9.1/linux-64/sra-tools-2.9.1-h470a237_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/sra-tools-2.9.1-h470a237_0.tar.bz2",
+      "type": "conda",
+      "version": "2.9.1",
+      "ndownloads": 936,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": []
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/sra-tools-2.9.1-h470a237_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "Public Domain",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [],
+        "build": "h470a237_0",
+        "timestamp": 1530026805552,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2018-06-26 15:27:43.437000+00:00",
+      "md5": "7555bc40e7a6d978e9055bf4a08d882a",
+      "sha256": "",
+      "size": 46890697,
+      "full_name": "bioconda/sra-tools/2.9.1/osx-64/sra-tools-2.9.1-h470a237_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/sra-tools-2.9.1-h470a237_0.tar.bz2",
+      "type": "conda",
+      "version": "2.9.1",
+      "ndownloads": 4922,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": []
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/sra-tools-2.8.0-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "Public Domain",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [],
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "build": "0"
+      },
+      "upload_time": "2016-12-07 13:14:39.076000+00:00",
+      "md5": "eadb3754e866d2259844e79fc16118e3",
+      "sha256": "",
+      "size": 104592114,
+      "full_name": "bioconda/sra-tools/2.8.0/linux-64/sra-tools-2.8.0-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/sra-tools-2.8.0-0.tar.bz2",
+      "type": "conda",
+      "version": "2.8.0",
+      "ndownloads": 51627,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": []
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/sra-tools-2.8.0-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "Public Domain",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [],
+        "build": "0",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2016-12-07 13:31:25.534000+00:00",
+      "md5": "f6e5e7f102c363e88d782aa53cb007ad",
+      "sha256": "",
+      "size": 120931967,
+      "full_name": "bioconda/sra-tools/2.8.0/osx-64/sra-tools-2.8.0-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/sra-tools-2.8.0-0.tar.bz2",
+      "type": "conda",
+      "version": "2.8.0",
+      "ndownloads": 13104,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": []
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/sra-tools-2.8.2-h550f44e_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "Public Domain",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [],
+        "build": "h550f44e_1",
+        "timestamp": 1529018581898,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2018-06-14 23:25:09.041000+00:00",
+      "md5": "82951d44ace254505d144d2f2a787958",
+      "sha256": "",
+      "size": 124574178,
+      "full_name": "bioconda/sra-tools/2.8.2/osx-64/sra-tools-2.8.2-h550f44e_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/sra-tools-2.8.2-h550f44e_1.tar.bz2",
+      "type": "conda",
+      "version": "2.8.2",
+      "ndownloads": 4979,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "ncbi-ngs-sdk",
+            "specs": []
+          },
+          {
+            "name": "ncbi-vdb",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/sra-tools-2.9.0-h470a237_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "Public Domain",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "ncbi-ngs-sdk",
+          "ncbi-vdb"
+        ],
+        "build": "h470a237_1",
+        "timestamp": 1529439660477,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2018-06-19 20:21:53.187000+00:00",
+      "md5": "feafa93f86c32843ceafcc9f57cf749b",
+      "sha256": "",
+      "size": 47831077,
+      "full_name": "bioconda/sra-tools/2.9.0/osx-64/sra-tools-2.9.0-h470a237_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/sra-tools-2.9.0-h470a237_1.tar.bz2",
+      "type": "conda",
+      "version": "2.9.0",
+      "ndownloads": 4936,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": []
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/sra-tools-2.8.2-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "Public Domain",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [],
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "build": "0"
+      },
+      "upload_time": "2017-08-29 17:11:26.503000+00:00",
+      "md5": "a3bbc495d7de348e9a6947e0a7972f79",
+      "sha256": "",
+      "size": 123528608,
+      "full_name": "bioconda/sra-tools/2.8.2/osx-64/sra-tools-2.8.2-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/sra-tools-2.8.2-0.tar.bz2",
+      "type": "conda",
+      "version": "2.8.2",
+      "ndownloads": 1356,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": []
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/sra-tools-2.8.2-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "Public Domain",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [],
+        "build": "0",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2017-08-29 16:12:11.273000+00:00",
+      "md5": "7f8bcab69b2e9f9a87682dc0a68a2146",
+      "sha256": "",
+      "size": 107091972,
+      "full_name": "bioconda/sra-tools/2.8.2/linux-64/sra-tools-2.8.2-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/sra-tools-2.8.2-0.tar.bz2",
+      "type": "conda",
+      "version": "2.8.2",
+      "ndownloads": 9449,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": []
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/sra-tools-2.8.1-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "Public Domain",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [],
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "build": "0"
+      },
+      "upload_time": "2017-02-28 07:21:55.336000+00:00",
+      "md5": "8ad133be3965669006b15417bad2dc3b",
+      "sha256": "",
+      "size": 104596669,
+      "full_name": "bioconda/sra-tools/2.8.1/linux-64/sra-tools-2.8.1-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/sra-tools-2.8.1-0.tar.bz2",
+      "type": "conda",
+      "version": "2.8.1",
+      "ndownloads": 6138,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "4.9"
+              ]
+            ]
+          },
+          {
+            "name": "ncbi-ngs-sdk",
+            "specs": []
+          },
+          {
+            "name": "ncbi-vdb",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/sra-tools-2.9.0-h470a237_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "Public Domain",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=4.9",
+          "ncbi-ngs-sdk",
+          "ncbi-vdb"
+        ],
+        "build": "h470a237_1",
+        "timestamp": 1529439427836,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2018-06-19 20:19:14.259000+00:00",
+      "md5": "5c85986a8127c2928a01d0f3b8cdd9ed",
+      "sha256": "",
+      "size": 39097821,
+      "full_name": "bioconda/sra-tools/2.9.0/linux-64/sra-tools-2.9.0-h470a237_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/sra-tools-2.9.0-h470a237_1.tar.bz2",
+      "type": "conda",
+      "version": "2.9.0",
+      "ndownloads": 1263,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "4.9"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/sra-tools-2.9.1_1-h470a237_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "Public Domain",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=4.9"
+        ],
+        "build": "h470a237_0",
+        "timestamp": 1530573232139,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2018-07-02 23:17:24.411000+00:00",
+      "md5": "ed5f34daa4a75ebfd60c2a955b46bd8d",
+      "sha256": "",
+      "size": 39815251,
+      "full_name": "bioconda/sra-tools/2.9.1_1/linux-64/sra-tools-2.9.1_1-h470a237_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/sra-tools-2.9.1_1-h470a237_0.tar.bz2",
+      "type": "conda",
+      "version": "2.9.1_1",
+      "ndownloads": 19930,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": []
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/sra-tools-2.9.1_1-h470a237_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "Public Domain",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [],
+        "build": "h470a237_0",
+        "timestamp": 1530580732120,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2018-07-03 01:19:57.512000+00:00",
+      "md5": "b36a690675f2f5bee802bc6c92c76bce",
+      "sha256": "",
+      "size": 48230661,
+      "full_name": "bioconda/sra-tools/2.9.1_1/osx-64/sra-tools-2.9.1_1-h470a237_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/sra-tools-2.9.1_1-h470a237_0.tar.bz2",
+      "type": "conda",
+      "version": "2.9.1_1",
+      "ndownloads": 7661,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "7.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "libstdcxx-ng",
+            "specs": [
+              [
+                ">=",
+                "7.3.0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/sra-tools-2.9.6-hf484d3e_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "Public Domain",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=7.3.0",
+          "libstdcxx-ng >=7.3.0"
+        ],
+        "build": "hf484d3e_0",
+        "timestamp": 1560371984656,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2019-06-12 20:43:33.936000+00:00",
+      "md5": "010360b3ab732be603d3798b5d1bacc4",
+      "sha256": "",
+      "size": 47261941,
+      "full_name": "bioconda/sra-tools/2.9.6/linux-64/sra-tools-2.9.6-hf484d3e_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/sra-tools-2.9.6-hf484d3e_0.tar.bz2",
+      "type": "conda",
+      "version": "2.9.6",
+      "ndownloads": 40885,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libcxx",
+            "specs": [
+              [
+                ">=",
+                "4.0.1"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/sra-tools-2.9.6-h0a44026_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "Public Domain",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "libcxx >=4.0.1"
+        ],
+        "build": "h0a44026_0",
+        "timestamp": 1560372369180,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2019-06-12 20:47:38.040000+00:00",
+      "md5": "8ac81ef7ea03101fa0748572d596c369",
+      "sha256": "",
+      "size": 49572252,
+      "full_name": "bioconda/sra-tools/2.9.6/osx-64/sra-tools-2.9.6-h0a44026_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/sra-tools-2.9.6-h0a44026_0.tar.bz2",
+      "type": "conda",
+      "version": "2.9.6",
+      "ndownloads": 8052,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "7.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "libstdcxx-ng",
+            "specs": [
+              [
+                ">=",
+                "7.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "ncbi-ngs-sdk",
+            "specs": []
+          },
+          {
+            "name": "perl",
+            "specs": [
+              [
+                ">=",
+                "5.26.2,<5.26.3.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "perl-uri",
+            "specs": []
+          },
+          {
+            "name": "perl-xml-libxml",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/sra-tools-2.10.0-pl526he1b5a44_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "Public Domain",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=7.3.0",
+          "libstdcxx-ng >=7.3.0",
+          "ncbi-ngs-sdk",
+          "perl >=5.26.2,<5.26.3.0a0",
+          "perl-uri",
+          "perl-xml-libxml"
+        ],
+        "build": "pl526he1b5a44_0",
+        "timestamp": 1566370184368,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2019-08-21 06:53:55.204000+00:00",
+      "md5": "4fa63a77ca7de673be36c22791106fca",
+      "sha256": "",
+      "size": 49600142,
+      "full_name": "bioconda/sra-tools/2.10.0/linux-64/sra-tools-2.10.0-pl526he1b5a44_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/sra-tools-2.10.0-pl526he1b5a44_0.tar.bz2",
+      "type": "conda",
+      "version": "2.10.0",
+      "ndownloads": 24731,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libcxx",
+            "specs": [
+              [
+                ">=",
+                "4.0.1"
+              ]
+            ]
+          },
+          {
+            "name": "ncbi-ngs-sdk",
+            "specs": []
+          },
+          {
+            "name": "perl",
+            "specs": [
+              [
+                ">=",
+                "5.26.2,<5.26.3.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "perl-uri",
+            "specs": []
+          },
+          {
+            "name": "perl-xml-libxml",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/sra-tools-2.10.0-pl526h6de7cb9_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "Public Domain",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "libcxx >=4.0.1",
+          "ncbi-ngs-sdk",
+          "perl >=5.26.2,<5.26.3.0a0",
+          "perl-uri",
+          "perl-xml-libxml"
+        ],
+        "build": "pl526h6de7cb9_0",
+        "timestamp": 1566370474448,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2019-08-21 06:56:03.788000+00:00",
+      "md5": "8732eae0fdbe2f49e12b09decf4a7178",
+      "sha256": "",
+      "size": 50507105,
+      "full_name": "bioconda/sra-tools/2.10.0/osx-64/sra-tools-2.10.0-pl526h6de7cb9_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/sra-tools-2.10.0-pl526h6de7cb9_0.tar.bz2",
+      "type": "conda",
+      "version": "2.10.0",
+      "ndownloads": 7102,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "hdf5",
+            "specs": [
+              [
+                ">=",
+                "1.10.5,<1.10.6.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "7.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "libstdcxx-ng",
+            "specs": [
+              [
+                ">=",
+                "7.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "libxml2",
+            "specs": [
+              [
+                ">=",
+                "2.9.10,<2.10.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "ncbi-ngs-sdk",
+            "specs": []
+          },
+          {
+            "name": "perl",
+            "specs": [
+              [
+                ">=",
+                "5.26.2,<5.26.3.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "perl-uri",
+            "specs": []
+          },
+          {
+            "name": "perl-xml-libxml",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/sra-tools-2.10.1-pl526haddd2b5_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "Public Domain",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "hdf5 >=1.10.5,<1.10.6.0a0",
+          "libgcc-ng >=7.3.0",
+          "libstdcxx-ng >=7.3.0",
+          "libxml2 >=2.9.10,<2.10.0a0",
+          "ncbi-ngs-sdk",
+          "perl >=5.26.2,<5.26.3.0a0",
+          "perl-uri",
+          "perl-xml-libxml"
+        ],
+        "build": "pl526haddd2b5_0",
+        "timestamp": 1576759884956,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2019-12-19 13:19:26.008000+00:00",
+      "md5": "5e5fa3072e60b4dd0c30d40147ea8921",
+      "sha256": "",
+      "size": 49588638,
+      "full_name": "bioconda/sra-tools/2.10.1/linux-64/sra-tools-2.10.1-pl526haddd2b5_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/sra-tools-2.10.1-pl526haddd2b5_0.tar.bz2",
+      "type": "conda",
+      "version": "2.10.1",
+      "ndownloads": 12788,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "hdf5",
+            "specs": [
+              [
+                ">=",
+                "1.10.5,<1.10.6.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "libcxx",
+            "specs": [
+              [
+                ">=",
+                "4.0.1"
+              ]
+            ]
+          },
+          {
+            "name": "libxml2",
+            "specs": [
+              [
+                ">=",
+                "2.9.10,<2.10.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "ncbi-ngs-sdk",
+            "specs": []
+          },
+          {
+            "name": "perl",
+            "specs": [
+              [
+                ">=",
+                "5.26.2,<5.26.3.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "perl-uri",
+            "specs": []
+          },
+          {
+            "name": "perl-xml-libxml",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/sra-tools-2.10.1-pl526h9f37e31_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "Public Domain",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "hdf5 >=1.10.5,<1.10.6.0a0",
+          "libcxx >=4.0.1",
+          "libxml2 >=2.9.10,<2.10.0a0",
+          "ncbi-ngs-sdk",
+          "perl >=5.26.2,<5.26.3.0a0",
+          "perl-uri",
+          "perl-xml-libxml"
+        ],
+        "build": "pl526h9f37e31_0",
+        "timestamp": 1576760897344,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2019-12-19 13:19:30.139000+00:00",
+      "md5": "ebd160361eafee7dd39f81c188561690",
+      "sha256": "",
+      "size": 50486671,
+      "full_name": "bioconda/sra-tools/2.10.1/osx-64/sra-tools-2.10.1-pl526h9f37e31_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/sra-tools-2.10.1-pl526h9f37e31_0.tar.bz2",
+      "type": "conda",
+      "version": "2.10.1",
+      "ndownloads": 8004,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "hdf5",
+            "specs": [
+              [
+                ">=",
+                "1.10.5,<1.10.6.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "7.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "libstdcxx-ng",
+            "specs": [
+              [
+                ">=",
+                "7.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "libxml2",
+            "specs": [
+              [
+                ">=",
+                "2.9.10,<2.10.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "ncbi-ngs-sdk",
+            "specs": []
+          },
+          {
+            "name": "perl",
+            "specs": [
+              [
+                ">=",
+                "5.26.2,<5.26.3.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "perl-uri",
+            "specs": []
+          },
+          {
+            "name": "perl-xml-libxml",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/sra-tools-2.10.3-pl526haddd2b5_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "Public Domain",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "hdf5 >=1.10.5,<1.10.6.0a0",
+          "libgcc-ng >=7.3.0",
+          "libstdcxx-ng >=7.3.0",
+          "libxml2 >=2.9.10,<2.10.0a0",
+          "ncbi-ngs-sdk",
+          "perl >=5.26.2,<5.26.3.0a0",
+          "perl-uri",
+          "perl-xml-libxml"
+        ],
+        "build": "pl526haddd2b5_0",
+        "timestamp": 1583170677044,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2020-03-02 18:22:41.312000+00:00",
+      "md5": "83339db179c7e656976bd83880c459cd",
+      "sha256": "",
+      "size": 53223467,
+      "full_name": "bioconda/sra-tools/2.10.3/linux-64/sra-tools-2.10.3-pl526haddd2b5_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/sra-tools-2.10.3-pl526haddd2b5_0.tar.bz2",
+      "type": "conda",
+      "version": "2.10.3",
+      "ndownloads": 12601,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "hdf5",
+            "specs": [
+              [
+                ">=",
+                "1.10.5,<1.10.6.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "7.5.0"
+              ]
+            ]
+          },
+          {
+            "name": "libstdcxx-ng",
+            "specs": [
+              [
+                ">=",
+                "7.5.0"
+              ]
+            ]
+          },
+          {
+            "name": "libxml2",
+            "specs": [
+              [
+                ">=",
+                "2.9.10,<2.10.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "ncbi-ngs-sdk",
+            "specs": []
+          },
+          {
+            "name": "ossuuid",
+            "specs": []
+          },
+          {
+            "name": "perl",
+            "specs": [
+              [
+                ">=",
+                "5.26.2,<5.26.3.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "perl-uri",
+            "specs": []
+          },
+          {
+            "name": "perl-xml-libxml",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/sra-tools-2.10.7-pl526haddd2b5_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "Public Domain",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "hdf5 >=1.10.5,<1.10.6.0a0",
+          "libgcc-ng >=7.5.0",
+          "libstdcxx-ng >=7.5.0",
+          "libxml2 >=2.9.10,<2.10.0a0",
+          "ncbi-ngs-sdk",
+          "ossuuid",
+          "perl >=5.26.2,<5.26.3.0a0",
+          "perl-uri",
+          "perl-xml-libxml"
+        ],
+        "build": "pl526haddd2b5_0",
+        "timestamp": 1591128487066,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2020-06-02 20:30:40.773000+00:00",
+      "md5": "767cd6c86662ac26fc0d4a16590e229e",
+      "sha256": "",
+      "size": 63340669,
+      "full_name": "bioconda/sra-tools/2.10.7/linux-64/sra-tools-2.10.7-pl526haddd2b5_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/sra-tools-2.10.7-pl526haddd2b5_0.tar.bz2",
+      "type": "conda",
+      "version": "2.10.7",
+      "ndownloads": 425,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "hdf5",
+            "specs": [
+              [
+                ">=",
+                "1.10.5,<1.10.6.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "7.5.0"
+              ]
+            ]
+          },
+          {
+            "name": "libstdcxx-ng",
+            "specs": [
+              [
+                ">=",
+                "7.5.0"
+              ]
+            ]
+          },
+          {
+            "name": "libxml2",
+            "specs": [
+              [
+                ">=",
+                "2.9.10,<2.10.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "ncbi-ngs-sdk",
+            "specs": []
+          },
+          {
+            "name": "ossuuid",
+            "specs": []
+          },
+          {
+            "name": "perl",
+            "specs": [
+              [
+                ">=",
+                "5.26.2,<5.26.3.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "perl-uri",
+            "specs": []
+          },
+          {
+            "name": "perl-xml-libxml",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/sra-tools-2.10.7-pl526haddd2b5_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "Public Domain",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "hdf5 >=1.10.5,<1.10.6.0a0",
+          "libgcc-ng >=7.5.0",
+          "libstdcxx-ng >=7.5.0",
+          "libxml2 >=2.9.10,<2.10.0a0",
+          "ncbi-ngs-sdk",
+          "ossuuid",
+          "perl >=5.26.2,<5.26.3.0a0",
+          "perl-uri",
+          "perl-xml-libxml"
+        ],
+        "build": "pl526haddd2b5_1",
+        "timestamp": 1591133643535,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2020-06-02 21:47:02.048000+00:00",
+      "md5": "4849b9bd635c65678ba7862796e880cc",
+      "sha256": "",
+      "size": 63194180,
+      "full_name": "bioconda/sra-tools/2.10.7/linux-64/sra-tools-2.10.7-pl526haddd2b5_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/sra-tools-2.10.7-pl526haddd2b5_1.tar.bz2",
+      "type": "conda",
+      "version": "2.10.7",
+      "ndownloads": 3358,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "curl",
+            "specs": []
+          },
+          {
+            "name": "hdf5",
+            "specs": [
+              [
+                ">=",
+                "1.10.5,<1.10.6.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "7.5.0"
+              ]
+            ]
+          },
+          {
+            "name": "libstdcxx-ng",
+            "specs": [
+              [
+                ">=",
+                "7.5.0"
+              ]
+            ]
+          },
+          {
+            "name": "libxml2",
+            "specs": [
+              [
+                ">=",
+                "2.9.10,<2.10.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "ncbi-ngs-sdk",
+            "specs": []
+          },
+          {
+            "name": "ossuuid",
+            "specs": []
+          },
+          {
+            "name": "perl",
+            "specs": [
+              [
+                ">=",
+                "5.26.2,<5.26.3.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "perl-uri",
+            "specs": []
+          },
+          {
+            "name": "perl-xml-libxml",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/sra-tools-2.10.7-pl526haddd2b5_2.tar.bz2",
+      "attrs": {
+        "build_number": 2,
+        "license": "Public Domain",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "curl",
+          "hdf5 >=1.10.5,<1.10.6.0a0",
+          "libgcc-ng >=7.5.0",
+          "libstdcxx-ng >=7.5.0",
+          "libxml2 >=2.9.10,<2.10.0a0",
+          "ncbi-ngs-sdk",
+          "ossuuid",
+          "perl >=5.26.2,<5.26.3.0a0",
+          "perl-uri",
+          "perl-xml-libxml"
+        ],
+        "build": "pl526haddd2b5_2",
+        "timestamp": 1593598803350,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2020-07-02 19:17:18.223000+00:00",
+      "md5": "1aa9fddef8b079cd57ff5a8e58b45da8",
+      "sha256": "",
+      "size": 63337311,
+      "full_name": "bioconda/sra-tools/2.10.7/linux-64/sra-tools-2.10.7-pl526haddd2b5_2.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/sra-tools-2.10.7-pl526haddd2b5_2.tar.bz2",
+      "type": "conda",
+      "version": "2.10.7",
+      "ndownloads": 4502,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "curl",
+            "specs": []
+          },
+          {
+            "name": "hdf5",
+            "specs": [
+              [
+                ">=",
+                "1.10.5,<1.10.6.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "7.5.0"
+              ]
+            ]
+          },
+          {
+            "name": "libstdcxx-ng",
+            "specs": [
+              [
+                ">=",
+                "7.5.0"
+              ]
+            ]
+          },
+          {
+            "name": "libxml2",
+            "specs": [
+              [
+                ">=",
+                "2.9.10,<2.10.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "ncbi-ngs-sdk",
+            "specs": []
+          },
+          {
+            "name": "ossuuid",
+            "specs": []
+          },
+          {
+            "name": "perl",
+            "specs": [
+              [
+                ">=",
+                "5.26.2,<5.26.3.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "perl-uri",
+            "specs": []
+          },
+          {
+            "name": "perl-xml-libxml",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/sra-tools-2.10.8-pl526haddd2b5_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "Public Domain",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "curl",
+          "hdf5 >=1.10.5,<1.10.6.0a0",
+          "libgcc-ng >=7.5.0",
+          "libstdcxx-ng >=7.5.0",
+          "libxml2 >=2.9.10,<2.10.0a0",
+          "ncbi-ngs-sdk",
+          "ossuuid",
+          "perl >=5.26.2,<5.26.3.0a0",
+          "perl-uri",
+          "perl-xml-libxml"
+        ],
+        "build": "pl526haddd2b5_0",
+        "timestamp": 1593724394805,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2020-07-03 15:52:51.288000+00:00",
+      "md5": "2f630479c7211345be24622b4bb9e621",
+      "sha256": "",
+      "size": 63438298,
+      "full_name": "bioconda/sra-tools/2.10.8/linux-64/sra-tools-2.10.8-pl526haddd2b5_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/sra-tools-2.10.8-pl526haddd2b5_0.tar.bz2",
+      "type": "conda",
+      "version": "2.10.8",
+      "ndownloads": 14550,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "curl",
+            "specs": []
+          },
+          {
+            "name": "hdf5",
+            "specs": [
+              [
+                ">=",
+                "1.10.5,<1.10.6.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "7.5.0"
+              ]
+            ]
+          },
+          {
+            "name": "libstdcxx-ng",
+            "specs": [
+              [
+                ">=",
+                "7.5.0"
+              ]
+            ]
+          },
+          {
+            "name": "libxml2",
+            "specs": [
+              [
+                ">=",
+                "2.9.10,<2.10.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "ncbi-ngs-sdk",
+            "specs": []
+          },
+          {
+            "name": "ossuuid",
+            "specs": []
+          },
+          {
+            "name": "perl",
+            "specs": [
+              [
+                ">=",
+                "5.26.2,<5.26.3.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "perl-uri",
+            "specs": []
+          },
+          {
+            "name": "perl-xml-libxml",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/sra-tools-2.10.9-pl526haddd2b5_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "Public Domain",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "curl",
+          "hdf5 >=1.10.5,<1.10.6.0a0",
+          "libgcc-ng >=7.5.0",
+          "libstdcxx-ng >=7.5.0",
+          "libxml2 >=2.9.10,<2.10.0a0",
+          "ncbi-ngs-sdk",
+          "ossuuid",
+          "perl >=5.26.2,<5.26.3.0a0",
+          "perl-uri",
+          "perl-xml-libxml"
+        ],
+        "build": "pl526haddd2b5_0",
+        "timestamp": 1608146297425,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2020-12-16 22:51:22.437000+00:00",
+      "md5": "533ad8f4100c1c714ab8e123d3384cb6",
+      "sha256": "",
+      "size": 64915338,
+      "full_name": "bioconda/sra-tools/2.10.9/linux-64/sra-tools-2.10.9-pl526haddd2b5_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/sra-tools-2.10.9-pl526haddd2b5_0.tar.bz2",
+      "type": "conda",
+      "version": "2.10.9",
+      "ndownloads": 12411,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "ca-certificates",
+            "specs": []
+          },
+          {
+            "name": "curl",
+            "specs": []
+          },
+          {
+            "name": "hdf5",
+            "specs": [
+              [
+                ">=",
+                "1.10.6,<1.10.7.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "9.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "libstdcxx-ng",
+            "specs": [
+              [
+                ">=",
+                "9.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "libxml2",
+            "specs": [
+              [
+                ">=",
+                "2.9.10,<2.10.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "ncbi-ngs-sdk",
+            "specs": []
+          },
+          {
+            "name": "ossuuid",
+            "specs": []
+          },
+          {
+            "name": "perl",
+            "specs": [
+              [
+                ">=",
+                "5.26.2,<5.26.3.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "perl-uri",
+            "specs": []
+          },
+          {
+            "name": "perl-xml-libxml",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/sra-tools-2.11.0-pl5262h314213e_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "Public Domain",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "ca-certificates",
+          "curl",
+          "hdf5 >=1.10.6,<1.10.7.0a0",
+          "libgcc-ng >=9.3.0",
+          "libstdcxx-ng >=9.3.0",
+          "libxml2 >=2.9.10,<2.10.0a0",
+          "ncbi-ngs-sdk",
+          "ossuuid",
+          "perl >=5.26.2,<5.26.3.0a0",
+          "perl-uri",
+          "perl-xml-libxml"
+        ],
+        "build": "pl5262h314213e_0",
+        "timestamp": 1619507528626,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2021-04-27 07:40:40.762000+00:00",
+      "md5": "1c2d2b6dafa5fc5cc758392d5cca742e",
+      "sha256": "",
+      "size": 67680411,
+      "full_name": "bioconda/sra-tools/2.11.0/linux-64/sra-tools-2.11.0-pl5262h314213e_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/sra-tools-2.11.0-pl5262h314213e_0.tar.bz2",
+      "type": "conda",
+      "version": "2.11.0",
+      "ndownloads": 13123,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "ca-certificates",
+            "specs": []
+          },
+          {
+            "name": "curl",
+            "specs": []
+          },
+          {
+            "name": "hdf5",
+            "specs": [
+              [
+                ">=",
+                "1.10.6,<1.10.7.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "libcxx",
+            "specs": [
+              [
+                ">=",
+                "11.1.0"
+              ]
+            ]
+          },
+          {
+            "name": "libxml2",
+            "specs": [
+              [
+                ">=",
+                "2.9.10,<2.10.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "ncbi-ngs-sdk",
+            "specs": []
+          },
+          {
+            "name": "ossuuid",
+            "specs": []
+          },
+          {
+            "name": "perl",
+            "specs": [
+              [
+                ">=",
+                "5.26.2,<5.26.3.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "perl-uri",
+            "specs": []
+          },
+          {
+            "name": "perl-xml-libxml",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/sra-tools-2.11.0-pl5262h37d2149_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "Public Domain",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "ca-certificates",
+          "curl",
+          "hdf5 >=1.10.6,<1.10.7.0a0",
+          "libcxx >=11.1.0",
+          "libxml2 >=2.9.10,<2.10.0a0",
+          "ncbi-ngs-sdk",
+          "ossuuid",
+          "perl >=5.26.2,<5.26.3.0a0",
+          "perl-uri",
+          "perl-xml-libxml"
+        ],
+        "build": "pl5262h37d2149_0",
+        "timestamp": 1619509023939,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2021-04-27 07:40:53.844000+00:00",
+      "md5": "e151b5777d817c645884ebc2ff8c6ddb",
+      "sha256": "",
+      "size": 64240758,
+      "full_name": "bioconda/sra-tools/2.11.0/osx-64/sra-tools-2.11.0-pl5262h37d2149_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/sra-tools-2.11.0-pl5262h37d2149_0.tar.bz2",
+      "type": "conda",
+      "version": "2.11.0",
+      "ndownloads": 1911,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "ca-certificates",
+            "specs": []
+          },
+          {
+            "name": "curl",
+            "specs": []
+          },
+          {
+            "name": "hdf5",
+            "specs": [
+              [
+                ">=",
+                "1.10.6,<1.10.7.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "9.4.0"
+              ]
+            ]
+          },
+          {
+            "name": "libstdcxx-ng",
+            "specs": [
+              [
+                ">=",
+                "9.4.0"
+              ]
+            ]
+          },
+          {
+            "name": "libxml2",
+            "specs": [
+              [
+                ">=",
+                "2.9.12,<2.10.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "ncbi-ngs-sdk",
+            "specs": []
+          },
+          {
+            "name": "ossuuid",
+            "specs": []
+          },
+          {
+            "name": "perl",
+            "specs": [
+              [
+                ">=",
+                "5.26.2,<5.26.3.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "perl-uri",
+            "specs": []
+          },
+          {
+            "name": "perl-xml-libxml",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/sra-tools-2.11.0-pl5262h314213e_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "Public Domain",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "ca-certificates",
+          "curl",
+          "hdf5 >=1.10.6,<1.10.7.0a0",
+          "libgcc-ng >=9.4.0",
+          "libstdcxx-ng >=9.4.0",
+          "libxml2 >=2.9.12,<2.10.0a0",
+          "ncbi-ngs-sdk",
+          "ossuuid",
+          "perl >=5.26.2,<5.26.3.0a0",
+          "perl-uri",
+          "perl-xml-libxml"
+        ],
+        "build": "pl5262h314213e_1",
+        "timestamp": 1636572938118,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2021-11-10 21:31:41.356000+00:00",
+      "md5": "cdb98fb37f739dceee16c72dd851abb8",
+      "sha256": "",
+      "size": 67693488,
+      "full_name": "bioconda/sra-tools/2.11.0/linux-64/sra-tools-2.11.0-pl5262h314213e_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/sra-tools-2.11.0-pl5262h314213e_1.tar.bz2",
+      "type": "conda",
+      "version": "2.11.0",
+      "ndownloads": 4376,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "ca-certificates",
+            "specs": []
+          },
+          {
+            "name": "curl",
+            "specs": []
+          },
+          {
+            "name": "hdf5",
+            "specs": [
+              [
+                ">=",
+                "1.10.6,<1.10.7.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "libcxx",
+            "specs": [
+              [
+                ">=",
+                "11.1.0"
+              ]
+            ]
+          },
+          {
+            "name": "libxml2",
+            "specs": [
+              [
+                ">=",
+                "2.9.12,<2.10.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "ncbi-ngs-sdk",
+            "specs": []
+          },
+          {
+            "name": "ossuuid",
+            "specs": []
+          },
+          {
+            "name": "perl",
+            "specs": [
+              [
+                ">=",
+                "5.26.2,<5.26.3.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "perl-uri",
+            "specs": []
+          },
+          {
+            "name": "perl-xml-libxml",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/sra-tools-2.11.0-pl5262h37d2149_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "Public Domain",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "ca-certificates",
+          "curl",
+          "hdf5 >=1.10.6,<1.10.7.0a0",
+          "libcxx >=11.1.0",
+          "libxml2 >=2.9.12,<2.10.0a0",
+          "ncbi-ngs-sdk",
+          "ossuuid",
+          "perl >=5.26.2,<5.26.3.0a0",
+          "perl-uri",
+          "perl-xml-libxml"
+        ],
+        "build": "pl5262h37d2149_1",
+        "timestamp": 1636574672808,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2021-11-10 21:31:47.592000+00:00",
+      "md5": "e1e70ef459dd750d6c4bea5945e4def7",
+      "sha256": "",
+      "size": 64258832,
+      "full_name": "bioconda/sra-tools/2.11.0/osx-64/sra-tools-2.11.0-pl5262h37d2149_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/sra-tools-2.11.0-pl5262h37d2149_1.tar.bz2",
+      "type": "conda",
+      "version": "2.11.0",
+      "ndownloads": 638,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "ca-certificates",
+            "specs": []
+          },
+          {
+            "name": "curl",
+            "specs": []
+          },
+          {
+            "name": "hdf5",
+            "specs": [
+              [
+                ">=",
+                "1.10.6,<1.10.7.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "9.4.0"
+              ]
+            ]
+          },
+          {
+            "name": "libstdcxx-ng",
+            "specs": [
+              [
+                ">=",
+                "9.4.0"
+              ]
+            ]
+          },
+          {
+            "name": "libxml2",
+            "specs": [
+              [
+                ">=",
+                "2.9.12,<2.10.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "ncbi-ngs-sdk",
+            "specs": []
+          },
+          {
+            "name": "ossuuid",
+            "specs": []
+          },
+          {
+            "name": "perl",
+            "specs": [
+              [
+                ">=",
+                "5.32.1,<5.33.0a0 *_perl5"
+              ]
+            ]
+          },
+          {
+            "name": "perl-uri",
+            "specs": []
+          },
+          {
+            "name": "perl-xml-libxml",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/sra-tools-2.11.0-pl5321h314213e_2.tar.bz2",
+      "attrs": {
+        "build_number": 2,
+        "license": "Public Domain",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "ca-certificates",
+          "curl",
+          "hdf5 >=1.10.6,<1.10.7.0a0",
+          "libgcc-ng >=9.4.0",
+          "libstdcxx-ng >=9.4.0",
+          "libxml2 >=2.9.12,<2.10.0a0",
+          "ncbi-ngs-sdk",
+          "ossuuid",
+          "perl >=5.32.1,<5.33.0a0 *_perl5",
+          "perl-uri",
+          "perl-xml-libxml"
+        ],
+        "build": "pl5321h314213e_2",
+        "timestamp": 1642420002448,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2022-01-17 11:54:13.978000+00:00",
+      "md5": "edc4933f1cc34e4035e39aa486f04c97",
+      "sha256": "",
+      "size": 67674705,
+      "full_name": "bioconda/sra-tools/2.11.0/linux-64/sra-tools-2.11.0-pl5321h314213e_2.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/sra-tools-2.11.0-pl5321h314213e_2.tar.bz2",
+      "type": "conda",
+      "version": "2.11.0",
+      "ndownloads": 861,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "ca-certificates",
+            "specs": []
+          },
+          {
+            "name": "curl",
+            "specs": []
+          },
+          {
+            "name": "hdf5",
+            "specs": [
+              [
+                ">=",
+                "1.10.6,<1.10.7.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "libcxx",
+            "specs": [
+              [
+                ">=",
+                "11.1.0"
+              ]
+            ]
+          },
+          {
+            "name": "libxml2",
+            "specs": [
+              [
+                ">=",
+                "2.9.12,<2.10.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "ncbi-ngs-sdk",
+            "specs": []
+          },
+          {
+            "name": "ossuuid",
+            "specs": []
+          },
+          {
+            "name": "perl",
+            "specs": [
+              [
+                ">=",
+                "5.32.1,<5.33.0a0 *_perl5"
+              ]
+            ]
+          },
+          {
+            "name": "perl-uri",
+            "specs": []
+          },
+          {
+            "name": "perl-xml-libxml",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/sra-tools-2.11.0-pl5321h37d2149_2.tar.bz2",
+      "attrs": {
+        "build_number": 2,
+        "license": "Public Domain",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "ca-certificates",
+          "curl",
+          "hdf5 >=1.10.6,<1.10.7.0a0",
+          "libcxx >=11.1.0",
+          "libxml2 >=2.9.12,<2.10.0a0",
+          "ncbi-ngs-sdk",
+          "ossuuid",
+          "perl >=5.32.1,<5.33.0a0 *_perl5",
+          "perl-uri",
+          "perl-xml-libxml"
+        ],
+        "build": "pl5321h37d2149_2",
+        "timestamp": 1642422132688,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2022-01-17 12:24:30.091000+00:00",
+      "md5": "1ff029fc7fd1b063607269d218ae021e",
+      "sha256": "",
+      "size": 64299712,
+      "full_name": "bioconda/sra-tools/2.11.0/osx-64/sra-tools-2.11.0-pl5321h37d2149_2.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/sra-tools-2.11.0-pl5321h37d2149_2.tar.bz2",
+      "type": "conda",
+      "version": "2.11.0",
+      "ndownloads": 405,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "ca-certificates",
+            "specs": []
+          },
+          {
+            "name": "curl",
+            "specs": []
+          },
+          {
+            "name": "hdf5",
+            "specs": [
+              [
+                ">=",
+                "1.10.6,<1.10.7.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "10.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "libstdcxx-ng",
+            "specs": [
+              [
+                ">=",
+                "10.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "libxml2",
+            "specs": [
+              [
+                ">=",
+                "2.9.12,<2.10.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "ncbi-ngs-sdk",
+            "specs": []
+          },
+          {
+            "name": "ossuuid",
+            "specs": []
+          },
+          {
+            "name": "perl",
+            "specs": [
+              [
+                ">=",
+                "5.32.1,<5.33.0a0 *_perl5"
+              ]
+            ]
+          },
+          {
+            "name": "perl-uri",
+            "specs": []
+          },
+          {
+            "name": "perl-xml-libxml",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/sra-tools-2.11.0-pl5321ha49a11a_3.tar.bz2",
+      "attrs": {
+        "build_number": 3,
+        "license": "Public Domain",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "ca-certificates",
+          "curl",
+          "hdf5 >=1.10.6,<1.10.7.0a0",
+          "libgcc-ng >=10.3.0",
+          "libstdcxx-ng >=10.3.0",
+          "libxml2 >=2.9.12,<2.10.0a0",
+          "ncbi-ngs-sdk",
+          "ossuuid",
+          "perl >=5.32.1,<5.33.0a0 *_perl5",
+          "perl-uri",
+          "perl-xml-libxml"
+        ],
+        "build": "pl5321ha49a11a_3",
+        "timestamp": 1645579125201,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2022-02-23 01:27:08.769000+00:00",
+      "md5": "4f8a3f1ff67ba8da15584f7f8a20a209",
+      "sha256": "",
+      "size": 67024900,
+      "full_name": "bioconda/sra-tools/2.11.0/linux-64/sra-tools-2.11.0-pl5321ha49a11a_3.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/sra-tools-2.11.0-pl5321ha49a11a_3.tar.bz2",
+      "type": "conda",
+      "version": "2.11.0",
+      "ndownloads": 28943,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "ca-certificates",
+            "specs": []
+          },
+          {
+            "name": "curl",
+            "specs": []
+          },
+          {
+            "name": "hdf5",
+            "specs": [
+              [
+                ">=",
+                "1.10.6,<1.10.7.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "libcxx",
+            "specs": [
+              [
+                ">=",
+                "12.0.1"
+              ]
+            ]
+          },
+          {
+            "name": "libxml2",
+            "specs": [
+              [
+                ">=",
+                "2.9.12,<2.10.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "ncbi-ngs-sdk",
+            "specs": []
+          },
+          {
+            "name": "ossuuid",
+            "specs": []
+          },
+          {
+            "name": "perl",
+            "specs": [
+              [
+                ">=",
+                "5.32.1,<5.33.0a0 *_perl5"
+              ]
+            ]
+          },
+          {
+            "name": "perl-uri",
+            "specs": []
+          },
+          {
+            "name": "perl-xml-libxml",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/sra-tools-2.11.0-pl5321hf91ccc4_3.tar.bz2",
+      "attrs": {
+        "build_number": 3,
+        "license": "Public Domain",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "ca-certificates",
+          "curl",
+          "hdf5 >=1.10.6,<1.10.7.0a0",
+          "libcxx >=12.0.1",
+          "libxml2 >=2.9.12,<2.10.0a0",
+          "ncbi-ngs-sdk",
+          "ossuuid",
+          "perl >=5.32.1,<5.33.0a0 *_perl5",
+          "perl-uri",
+          "perl-xml-libxml"
+        ],
+        "build": "pl5321hf91ccc4_3",
+        "timestamp": 1645707775526,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2022-02-24 13:05:18.357000+00:00",
+      "md5": "f77da4168f99e505f89c937287fe7f9f",
+      "sha256": "",
+      "size": 66925691,
+      "full_name": "bioconda/sra-tools/2.11.0/osx-64/sra-tools-2.11.0-pl5321hf91ccc4_3.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/sra-tools-2.11.0-pl5321hf91ccc4_3.tar.bz2",
+      "type": "conda",
+      "version": "2.11.0",
+      "ndownloads": 3659,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "linux-64/sra-tools-3.0.0-pl5321h773bf64_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "Public Domain",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "bzip2 >=1.0.8,<2.0a0",
+          "ca-certificates",
+          "curl",
+          "hdf5 >=1.10.6,<1.10.7.0a0",
+          "libgcc-ng >=12",
+          "libstdcxx-ng >=12",
+          "libxml2 >=2.9.14,<2.10.0a0",
+          "libzlib >=1.2.12,<1.3.0a0",
+          "ncbi-ngs-sdk",
+          "ossuuid",
+          "perl >=5.32.1,<5.33.0a0 *_perl5",
+          "perl-uri",
+          "perl-xml-libxml"
+        ],
+        "build": "pl5321h773bf64_0",
+        "timestamp": 1664545203081,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2022-09-30 17:50:45.084000+00:00",
+      "md5": "d07cc96982d96c402a6434840dc3e974",
+      "sha256": "",
+      "size": 116995242,
+      "full_name": "bioconda/sra-tools/3.0.0/linux-64/sra-tools-3.0.0-pl5321h773bf64_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/sra-tools-3.0.0-pl5321h773bf64_0.tar.bz2",
+      "type": "conda",
+      "version": "3.0.0",
+      "ndownloads": 593,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "osx-64/sra-tools-3.0.0-pl5321h7b1b570_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "Public Domain",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "bzip2 >=1.0.8,<2.0a0",
+          "ca-certificates",
+          "curl",
+          "hdf5 >=1.10.6,<1.10.7.0a0",
+          "libcxx >=12.0.1",
+          "libxml2 >=2.9.14,<2.10.0a0",
+          "libzlib >=1.2.12,<1.3.0a0",
+          "ncbi-ngs-sdk",
+          "ossuuid",
+          "perl >=5.32.1,<5.33.0a0 *_perl5",
+          "perl-uri",
+          "perl-xml-libxml"
+        ],
+        "build": "pl5321h7b1b570_0",
+        "timestamp": 1664548754239,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2022-09-30 17:51:13.132000+00:00",
+      "md5": "8f2e198303433e3d7c967f50e91cd6c7",
+      "sha256": "",
+      "size": 142760982,
+      "full_name": "bioconda/sra-tools/3.0.0/osx-64/sra-tools-3.0.0-pl5321h7b1b570_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/sra-tools-3.0.0-pl5321h7b1b570_0.tar.bz2",
+      "type": "conda",
+      "version": "3.0.0",
+      "ndownloads": 281,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "linux-64/sra-tools-3.0.0-pl5321hd0d85c6_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "Public Domain",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "bzip2 >=1.0.8,<2.0a0",
+          "ca-certificates",
+          "curl",
+          "hdf5 >=1.12.1,<1.12.2.0a0",
+          "libgcc-ng >=12",
+          "libstdcxx-ng >=12",
+          "libxml2 >=2.9.14,<2.10.0a0",
+          "libzlib >=1.2.12,<1.3.0a0",
+          "ncbi-ngs-sdk",
+          "ossuuid",
+          "perl >=5.32.1,<5.33.0a0 *_perl5",
+          "perl-uri",
+          "perl-xml-libxml"
+        ],
+        "build": "pl5321hd0d85c6_1",
+        "timestamp": 1664570059669,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2022-09-30 20:42:04.984000+00:00",
+      "md5": "91c1925f9c32a6a1a331bf5d784d82bb",
+      "sha256": "",
+      "size": 117114164,
+      "full_name": "bioconda/sra-tools/3.0.0/linux-64/sra-tools-3.0.0-pl5321hd0d85c6_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/sra-tools-3.0.0-pl5321hd0d85c6_1.tar.bz2",
+      "type": "conda",
+      "version": "3.0.0",
+      "ndownloads": 67642,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "osx-64/sra-tools-3.0.0-pl5321h82fc9b8_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "Public Domain",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "bzip2 >=1.0.8,<2.0a0",
+          "ca-certificates",
+          "curl",
+          "hdf5 >=1.12.1,<1.12.2.0a0",
+          "libcxx >=14.0.4",
+          "libxml2 >=2.9.14,<2.10.0a0",
+          "libzlib >=1.2.12,<1.3.0a0",
+          "ncbi-ngs-sdk",
+          "ossuuid",
+          "perl >=5.32.1,<5.33.0a0 *_perl5",
+          "perl-uri",
+          "perl-xml-libxml"
+        ],
+        "build": "pl5321h82fc9b8_1",
+        "timestamp": 1664712478907,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2022-10-02 12:11:19.440000+00:00",
+      "md5": "5fc7706839c11beb410f4f15cbed5981",
+      "sha256": "",
+      "size": 134331142,
+      "full_name": "bioconda/sra-tools/3.0.0/osx-64/sra-tools-3.0.0-pl5321h82fc9b8_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/sra-tools-3.0.0-pl5321h82fc9b8_1.tar.bz2",
+      "type": "conda",
+      "version": "3.0.0",
+      "ndownloads": 4400,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "linux-64/sra-tools-3.0.3-h87f3376_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "Public Domain",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "ca-certificates",
+          "curl",
+          "libgcc-ng >=12",
+          "libstdcxx-ng >=12",
+          "ncbi-vdb >=3.0.2",
+          "ossuuid",
+          "perl",
+          "perl-uri",
+          "perl-xml-libxml"
+        ],
+        "build": "h87f3376_0",
+        "timestamp": 1674752881523,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2023-01-26 17:46:23.717000+00:00",
+      "md5": "d9f2ea0e56654b7449b4ea5a08ad0cd7",
+      "sha256": "",
+      "size": 51541447,
+      "full_name": "bioconda/sra-tools/3.0.3/linux-64/sra-tools-3.0.3-h87f3376_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/sra-tools-3.0.3-h87f3376_0.tar.bz2",
+      "type": "conda",
+      "version": "3.0.3",
+      "ndownloads": 13910,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "linux-64/sra-tools-3.0.5-h87f3376_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "Public Domain",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "ca-certificates",
+          "curl",
+          "libgcc-ng >=12",
+          "libstdcxx-ng >=12",
+          "ncbi-vdb >=3.0.5",
+          "ossuuid",
+          "perl",
+          "perl-uri",
+          "perl-xml-libxml"
+        ],
+        "build": "h87f3376_0",
+        "timestamp": 1684290072145,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2023-05-17 11:20:45.241000+00:00",
+      "md5": "25c6e588df1defeb106517e2c1f497e3",
+      "sha256": "",
+      "size": 74208698,
+      "full_name": "bioconda/sra-tools/3.0.5/linux-64/sra-tools-3.0.5-h87f3376_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/sra-tools-3.0.5-h87f3376_0.tar.bz2",
+      "type": "conda",
+      "version": "3.0.5",
+      "ndownloads": 1316,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "linux-64/sra-tools-3.0.5-h9f5acd7_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "Public Domain",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "ca-certificates",
+          "curl",
+          "libgcc-ng >=12",
+          "libstdcxx-ng >=12",
+          "ncbi-vdb >=3.0.5",
+          "ossuuid",
+          "perl",
+          "perl-uri",
+          "perl-xml-libxml"
+        ],
+        "build": "h9f5acd7_1",
+        "timestamp": 1685269403633,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2023-05-28 10:27:46.278000+00:00",
+      "md5": "fbcc3aa155fa920732d170b9ced31dbd",
+      "sha256": "",
+      "size": 74179752,
+      "full_name": "bioconda/sra-tools/3.0.5/linux-64/sra-tools-3.0.5-h9f5acd7_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/sra-tools-3.0.5-h9f5acd7_1.tar.bz2",
+      "type": "conda",
+      "version": "3.0.5",
+      "ndownloads": 8061,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "linux-64/sra-tools-3.0.6-h9f5acd7_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "Public Domain",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "ca-certificates",
+          "curl",
+          "libgcc-ng >=12",
+          "libstdcxx-ng >=12",
+          "ncbi-vdb >=3.0.5",
+          "ossuuid",
+          "perl",
+          "perl-uri",
+          "perl-xml-libxml"
+        ],
+        "build": "h9f5acd7_0",
+        "timestamp": 1690764143646,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2023-07-31 01:00:49.803000+00:00",
+      "md5": "f5565cd75792834dc0b244eee27b6fda",
+      "sha256": "",
+      "size": 78241827,
+      "full_name": "bioconda/sra-tools/3.0.6/linux-64/sra-tools-3.0.6-h9f5acd7_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/sra-tools-3.0.6-h9f5acd7_0.tar.bz2",
+      "type": "conda",
+      "version": "3.0.6",
+      "ndownloads": 5624,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/sra-tools-3.0.7-h9f5acd7_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "Public Domain",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "ca-certificates",
+          "curl",
+          "libgcc-ng >=12",
+          "libstdcxx-ng >=12",
+          "ncbi-vdb >=3.0.7",
+          "ossuuid",
+          "perl",
+          "perl-uri",
+          "perl-xml-libxml"
+        ],
+        "build": "h9f5acd7_0",
+        "timestamp": 1693387951189,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2023-08-30 09:47:51.476000+00:00",
+      "md5": "9992ec7655bf331ce344612e4776f83f",
+      "sha256": "",
+      "size": 78430640,
+      "full_name": "bioconda/sra-tools/3.0.7/linux-64/sra-tools-3.0.7-h9f5acd7_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/sra-tools-3.0.7-h9f5acd7_0.tar.bz2",
+      "type": "conda",
+      "version": "3.0.7",
+      "ndownloads": 5558,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/sra-tools-3.0.8-h9f5acd7_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "Public Domain",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "ca-certificates",
+          "curl",
+          "libgcc-ng >=12",
+          "libstdcxx-ng >=12",
+          "ncbi-vdb >=3.0.8",
+          "ossuuid",
+          "perl",
+          "perl-uri",
+          "perl-xml-libxml"
+        ],
+        "build": "h9f5acd7_0",
+        "timestamp": 1695156488464,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2023-09-19 21:17:00.940000+00:00",
+      "md5": "5908360f0f26bbc4491625d7fd52ec8f",
+      "sha256": "",
+      "size": 78610089,
+      "full_name": "bioconda/sra-tools/3.0.8/linux-64/sra-tools-3.0.8-h9f5acd7_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/sra-tools-3.0.8-h9f5acd7_0.tar.bz2",
+      "type": "conda",
+      "version": "3.0.8",
+      "ndownloads": 8982,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/sra-tools-3.0.9-h9f5acd7_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": false,
+        "arch": "x86_64",
+        "build": "h9f5acd7_0",
+        "build_number": 0,
+        "depends": [
+          "ca-certificates",
+          "curl",
+          "libgcc-ng >=12",
+          "libstdcxx-ng >=12",
+          "ncbi-vdb >=3.0.9",
+          "ossuuid",
+          "perl",
+          "perl-uri",
+          "perl-xml-libxml"
+        ],
+        "license": "Public Domain",
+        "platform": "linux",
+        "subdir": "linux-64",
+        "timestamp": 1701202796442
+      },
+      "upload_time": "2023-11-28 20:50:24.718000+00:00",
+      "md5": "63c5fdea4791c24922ce0dbc76bd2a6a",
+      "sha256": "",
+      "size": 78794226,
+      "full_name": "bioconda/sra-tools/3.0.9/linux-64/sra-tools-3.0.9-h9f5acd7_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/sra-tools-3.0.9-h9f5acd7_0.tar.bz2",
+      "type": "conda",
+      "version": "3.0.9",
+      "ndownloads": 2817,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/sra-tools-3.0.10-h9f5acd7_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": false,
+        "arch": "x86_64",
+        "build": "h9f5acd7_0",
+        "build_number": 0,
+        "depends": [
+          "ca-certificates",
+          "curl",
+          "libgcc-ng >=12",
+          "libstdcxx-ng >=12",
+          "ncbi-vdb >=3.0.10",
+          "ossuuid",
+          "perl",
+          "perl-uri",
+          "perl-xml-libxml"
+        ],
+        "license": "Public Domain",
+        "platform": "linux",
+        "subdir": "linux-64",
+        "timestamp": 1703011282643
+      },
+      "upload_time": "2023-12-19 19:37:53.504000+00:00",
+      "md5": "80a09c41ba74a17523650adf50c28fe7",
+      "sha256": "",
+      "size": 78797583,
+      "full_name": "bioconda/sra-tools/3.0.10/linux-64/sra-tools-3.0.10-h9f5acd7_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/sra-tools-3.0.10-h9f5acd7_0.tar.bz2",
+      "type": "conda",
+      "version": "3.0.10",
+      "ndownloads": 7845,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/sra-tools-3.1.0-h9f5acd7_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": false,
+        "arch": "x86_64",
+        "build": "h9f5acd7_0",
+        "build_number": 0,
+        "depends": [
+          "ca-certificates",
+          "curl",
+          "libgcc-ng >=12",
+          "libstdcxx-ng >=12",
+          "ncbi-vdb >=3.1.0",
+          "ossuuid",
+          "perl",
+          "perl-uri",
+          "perl-xml-libxml"
+        ],
+        "license": "Public Domain",
+        "platform": "linux",
+        "subdir": "linux-64",
+        "timestamp": 1709671466733
+      },
+      "upload_time": "2024-03-05 22:29:21.256000+00:00",
+      "md5": "dafa071fc413d51f3037064bc624342e",
+      "sha256": "",
+      "size": 78722507,
+      "full_name": "bioconda/sra-tools/3.1.0/linux-64/sra-tools-3.1.0-h9f5acd7_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/sra-tools-3.1.0-h9f5acd7_0.tar.bz2",
+      "type": "conda",
+      "version": "3.1.0",
+      "ndownloads": 2928,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/sra-tools-3.1.0-h4304569_1.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": true,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "h4304569_1",
+        "build_number": 1,
+        "depends": [
+          "ca-certificates",
+          "curl",
+          "libgcc-ng >=12",
+          "libstdcxx-ng >=12",
+          "ncbi-vdb >=3.1.0",
+          "ncbi-vdb >=3.1.0,<4.0a0",
+          "ossuuid",
+          "perl",
+          "perl-uri",
+          "perl-xml-libxml"
+        ],
+        "license": "Public Domain",
+        "platform": "linux",
+        "timestamp": 1713423319671
+      },
+      "upload_time": "2024-04-18 14:56:09.301000+00:00",
+      "md5": "bfaf431843fb23a86d2820bd2f0913bf",
+      "sha256": "99af9308f38b9b2afa2f7616939b1b8b8eb16f3b87925d7e3f4158791ede97f1",
+      "size": 60723040,
+      "full_name": "bioconda/sra-tools/3.1.0/linux-64/sra-tools-3.1.0-h4304569_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/sra-tools-3.1.0-h4304569_1.tar.bz2",
+      "type": "conda",
+      "version": "3.1.0",
+      "ndownloads": 4748,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-64/sra-tools-3.1.0-hb3ea9af_1.tar.bz2",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-darwin",
+        "has_prefix": true,
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "build": "hb3ea9af_1",
+        "build_number": 1,
+        "depends": [
+          "ca-certificates",
+          "curl",
+          "libcxx >=14.0.6",
+          "ncbi-vdb >=3.1.0",
+          "ncbi-vdb >=3.1.0,<4.0a0",
+          "ossuuid",
+          "perl",
+          "perl-uri",
+          "perl-xml-libxml"
+        ],
+        "license": "Public Domain",
+        "platform": "osx",
+        "timestamp": 1713424970138
+      },
+      "upload_time": "2024-04-18 14:57:18.309000+00:00",
+      "md5": "3e73832fccd0eb3850abaa2c0781d27d",
+      "sha256": "c8179c501f672ed794a77ec4294edbd0544a469cd82f755fca75e6dda8d39133",
+      "size": 59601446,
+      "full_name": "bioconda/sra-tools/3.1.0/osx-64/sra-tools-3.1.0-hb3ea9af_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/sra-tools-3.1.0-hb3ea9af_1.tar.bz2",
+      "type": "conda",
+      "version": "3.1.0",
+      "ndownloads": 1460,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/sra-tools-3.1.1-h4304569_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": true,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "h4304569_0",
+        "build_number": 0,
+        "depends": [
+          "ca-certificates",
+          "curl",
+          "libgcc-ng >=12",
+          "libstdcxx-ng >=12",
+          "ncbi-vdb >=3.1.1",
+          "ncbi-vdb >=3.1.1,<4.0a0",
+          "ossuuid",
+          "perl",
+          "perl-uri",
+          "perl-xml-libxml"
+        ],
+        "license": "Public Domain",
+        "platform": "linux",
+        "timestamp": 1717086834774
+      },
+      "upload_time": "2024-05-30 19:20:52.692000+00:00",
+      "md5": "0abefb12a2345d4c74c0516800f8dbc2",
+      "sha256": "fa7554564fb4e205656204ca73b67e986eb639fe51e2b04b5bbe0b23904e680a",
+      "size": 60719592,
+      "full_name": "bioconda/sra-tools/3.1.1/linux-64/sra-tools-3.1.1-h4304569_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/sra-tools-3.1.1-h4304569_0.tar.bz2",
+      "type": "conda",
+      "version": "3.1.1",
+      "ndownloads": 7619,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-64/sra-tools-3.1.1-hb3ea9af_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-darwin",
+        "has_prefix": true,
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "build": "hb3ea9af_0",
+        "build_number": 0,
+        "depends": [
+          "ca-certificates",
+          "curl",
+          "libcxx >=14.0.6",
+          "ncbi-vdb >=3.1.1",
+          "ncbi-vdb >=3.1.1,<4.0a0",
+          "ossuuid",
+          "perl",
+          "perl-uri",
+          "perl-xml-libxml"
+        ],
+        "license": "Public Domain",
+        "platform": "osx",
+        "timestamp": 1717088692811
+      },
+      "upload_time": "2024-05-30 19:22:40.910000+00:00",
+      "md5": "1a36406f471372e35a9079f7f44e7f4a",
+      "sha256": "1cf6d562e3b0f6d95705aec1b7d1100f2959c0978a32a579931842e98d959e65",
+      "size": 59602733,
+      "full_name": "bioconda/sra-tools/3.1.1/osx-64/sra-tools-3.1.1-hb3ea9af_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/sra-tools-3.1.1-hb3ea9af_0.tar.bz2",
+      "type": "conda",
+      "version": "3.1.1",
+      "ndownloads": 728,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/sra-tools-3.1.1-h4304569_2.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": true,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "h4304569_2",
+        "build_number": 2,
+        "depends": [
+          "ca-certificates",
+          "curl",
+          "libgcc",
+          "libgcc-ng >=12",
+          "libstdcxx",
+          "libstdcxx-ng >=12",
+          "ncbi-vdb >=3.1.1",
+          "ncbi-vdb >=3.1.1,<4.0a0",
+          "ossuuid",
+          "perl",
+          "perl-uri",
+          "perl-xml-libxml"
+        ],
+        "license": "Public Domain",
+        "platform": "linux",
+        "timestamp": 1725963405269
+      },
+      "upload_time": "2024-09-10 10:46:11.864000+00:00",
+      "md5": "3af8f219c273ee55dee97f6eae83c3dd",
+      "sha256": "eddfa487b08bddb1748a13b6e4657e55b6f81789374368dc3cc20856682efa26",
+      "size": 60722497,
+      "full_name": "bioconda/sra-tools/3.1.1/linux-64/sra-tools-3.1.1-h4304569_2.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/sra-tools-3.1.1-h4304569_2.tar.bz2",
+      "type": "conda",
+      "version": "3.1.1",
+      "ndownloads": 32578,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-64/sra-tools-3.1.1-hb3ea9af_2.tar.bz2",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-darwin",
+        "has_prefix": true,
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "build": "hb3ea9af_2",
+        "build_number": 2,
+        "depends": [
+          "ca-certificates",
+          "curl",
+          "libcxx >=14.0.6",
+          "ncbi-vdb >=3.1.1",
+          "ncbi-vdb >=3.1.1,<4.0a0",
+          "ossuuid",
+          "perl",
+          "perl-uri",
+          "perl-xml-libxml"
+        ],
+        "license": "Public Domain",
+        "platform": "osx",
+        "timestamp": 1725964780141
+      },
+      "upload_time": "2024-09-10 10:49:39.393000+00:00",
+      "md5": "3a642b551d9ad119d995a5f5916be24a",
+      "sha256": "c1780327ed5582d640129a76eef8a22b5312d37e5c20ff0b350b493bcf74e6a1",
+      "size": 57404966,
+      "full_name": "bioconda/sra-tools/3.1.1/osx-64/sra-tools-3.1.1-hb3ea9af_2.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/sra-tools-3.1.1-hb3ea9af_2.tar.bz2",
+      "type": "conda",
+      "version": "3.1.1",
+      "ndownloads": 1802,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-aarch64/sra-tools-3.2.0-habe25ba_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "aarch64",
+        "target-triplet": "aarch64-any-linux",
+        "has_prefix": true,
+        "subdir": "linux-aarch64",
+        "arch": "aarch64",
+        "build": "habe25ba_0",
+        "build_number": 0,
+        "depends": [
+          "ca-certificates",
+          "curl",
+          "libgcc",
+          "libgcc-ng >=12",
+          "libstdcxx",
+          "libstdcxx-ng >=12",
+          "ncbi-vdb >=3.2.0",
+          "ncbi-vdb >=3.2.0,<4.0a0",
+          "ossuuid",
+          "perl",
+          "perl-uri",
+          "perl-xml-libxml"
+        ],
+        "license": "Public Domain",
+        "platform": "linux",
+        "timestamp": 1737468481108
+      },
+      "upload_time": "2025-01-21 22:22:31.861000+00:00",
+      "md5": "b64a50dee713484b8a1495d65765ec4a",
+      "sha256": "d4aa42e204eeaf2b85a40795c1f496b8ab9b8fece3e47d4045ececbe8ab06be1",
+      "size": 82830192,
+      "full_name": "bioconda/sra-tools/3.2.0/linux-aarch64/sra-tools-3.2.0-habe25ba_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-aarch64/sra-tools-3.2.0-habe25ba_0.tar.bz2",
+      "type": "conda",
+      "version": "3.2.0",
+      "ndownloads": 10647,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/sra-tools-3.2.0-h4304569_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": true,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "h4304569_0",
+        "build_number": 0,
+        "depends": [
+          "ca-certificates",
+          "curl",
+          "libgcc",
+          "libgcc-ng >=12",
+          "libstdcxx",
+          "libstdcxx-ng >=12",
+          "ncbi-vdb >=3.2.0",
+          "ncbi-vdb >=3.2.0,<4.0a0",
+          "ossuuid",
+          "perl",
+          "perl-uri",
+          "perl-xml-libxml"
+        ],
+        "license": "Public Domain",
+        "platform": "linux",
+        "timestamp": 1737468706726
+      },
+      "upload_time": "2025-01-21 22:22:39.719000+00:00",
+      "md5": "6070b41c12cdf6148c7f6e35f4bface9",
+      "sha256": "0c884cf0e23544f1d0eda574a1214c1143cf8bca33f4a688e26efbe08328c29c",
+      "size": 63976708,
+      "full_name": "bioconda/sra-tools/3.2.0/linux-64/sra-tools-3.2.0-h4304569_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/sra-tools-3.2.0-h4304569_0.tar.bz2",
+      "type": "conda",
+      "version": "3.2.0",
+      "ndownloads": 8855,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-64/sra-tools-3.2.0-h5fa12a8_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-darwin",
+        "has_prefix": true,
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "build": "h5fa12a8_0",
+        "build_number": 0,
+        "depends": [
+          "ca-certificates",
+          "curl",
+          "libcxx >=18",
+          "ncbi-vdb >=3.2.0",
+          "ncbi-vdb >=3.2.0,<4.0a0",
+          "ossuuid",
+          "perl",
+          "perl-uri",
+          "perl-xml-libxml"
+        ],
+        "license": "Public Domain",
+        "platform": "osx",
+        "timestamp": 1737469972454
+      },
+      "upload_time": "2025-01-21 22:25:05.870000+00:00",
+      "md5": "4b24150f93e7cd73beb1961d77e97ee8",
+      "sha256": "b16046317cde61e706e3284f34b987851709e9023bc994f25791edc41b49449f",
+      "size": 56931256,
+      "full_name": "bioconda/sra-tools/3.2.0/osx-64/sra-tools-3.2.0-h5fa12a8_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/sra-tools-3.2.0-h5fa12a8_0.tar.bz2",
+      "type": "conda",
+      "version": "3.2.0",
+      "ndownloads": 1120,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-aarch64/sra-tools-3.2.1-habe25ba_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "aarch64",
+        "target-triplet": "aarch64-any-linux",
+        "has_prefix": true,
+        "subdir": "linux-aarch64",
+        "arch": "aarch64",
+        "build": "habe25ba_0",
+        "build_number": 0,
+        "depends": [
+          "ca-certificates",
+          "curl",
+          "libgcc",
+          "libgcc-ng >=12",
+          "libstdcxx",
+          "libstdcxx-ng >=12",
+          "ncbi-vdb >=3.2.1",
+          "ncbi-vdb >=3.2.1,<4.0a0",
+          "ossuuid",
+          "perl",
+          "perl-uri",
+          "perl-xml-libxml"
+        ],
+        "license": "Public Domain",
+        "platform": "linux",
+        "timestamp": 1743609190332
+      },
+      "upload_time": "2025-04-04 19:44:00.410000+00:00",
+      "md5": "05fa16aac6247537b37a4440d8b6f226",
+      "sha256": "8f1825ed9895fd386c9f574770dc0392041ba8e616730fa49a6c40899a24a0ce",
+      "size": 82852394,
+      "full_name": "bioconda/sra-tools/3.2.1/linux-aarch64/sra-tools-3.2.1-habe25ba_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-aarch64/sra-tools-3.2.1-habe25ba_0.tar.bz2",
+      "type": "conda",
+      "version": "3.2.1",
+      "ndownloads": 1734,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/sra-tools-3.2.1-h4304569_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": true,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "h4304569_0",
+        "build_number": 0,
+        "depends": [
+          "ca-certificates",
+          "curl",
+          "libgcc",
+          "libgcc-ng >=12",
+          "libstdcxx",
+          "libstdcxx-ng >=12",
+          "ncbi-vdb >=3.2.1",
+          "ncbi-vdb >=3.2.1,<4.0a0",
+          "ossuuid",
+          "perl",
+          "perl-uri",
+          "perl-xml-libxml"
+        ],
+        "license": "Public Domain",
+        "platform": "linux",
+        "timestamp": 1743609305405
+      },
+      "upload_time": "2025-04-04 19:44:12.524000+00:00",
+      "md5": "290ac294b069e00a364722e67f53e2c9",
+      "sha256": "3501e1a55dfbda8e4d4659da85e2c888ded6951e1cbf82d7d19268a27d69f3fe",
+      "size": 63987095,
+      "full_name": "bioconda/sra-tools/3.2.1/linux-64/sra-tools-3.2.1-h4304569_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/sra-tools-3.2.1-h4304569_0.tar.bz2",
+      "type": "conda",
+      "version": "3.2.1",
+      "ndownloads": 11813,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-64/sra-tools-3.2.1-h5fa12a8_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-darwin",
+        "has_prefix": true,
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "build": "h5fa12a8_0",
+        "build_number": 0,
+        "depends": [
+          "ca-certificates",
+          "curl",
+          "libcxx >=18",
+          "ncbi-vdb >=3.2.1",
+          "ncbi-vdb >=3.2.1,<4.0a0",
+          "ossuuid",
+          "perl",
+          "perl-uri",
+          "perl-xml-libxml"
+        ],
+        "license": "Public Domain",
+        "platform": "osx",
+        "timestamp": 1743610889639
+      },
+      "upload_time": "2025-04-04 19:57:57.621000+00:00",
+      "md5": "a8533d1361b9f7d88f8229b3ff1aa1a4",
+      "sha256": "772e4b17b6fb18887c3623ed8ecd944b926ac7df32cca90d87fa7689b050db5b",
+      "size": 56989077,
+      "full_name": "bioconda/sra-tools/3.2.1/osx-64/sra-tools-3.2.1-h5fa12a8_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/sra-tools-3.2.1-h5fa12a8_0.tar.bz2",
+      "type": "conda",
+      "version": "3.2.1",
+      "ndownloads": 587,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-aarch64/sra-tools-3.2.1-habe25ba_1.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "aarch64",
+        "target-triplet": "aarch64-any-linux",
+        "has_prefix": true,
+        "subdir": "linux-aarch64",
+        "arch": "aarch64",
+        "build": "habe25ba_1",
+        "build_number": 1,
+        "depends": [
+          "ca-certificates",
+          "curl",
+          "libgcc",
+          "libgcc-ng >=12",
+          "libstdcxx",
+          "libstdcxx-ng >=12",
+          "ncbi-vdb >=3.2.1",
+          "ncbi-vdb >=3.2.1,<4.0a0",
+          "ossuuid",
+          "perl",
+          "perl-uri",
+          "perl-xml-libxml"
+        ],
+        "license": "Public Domain",
+        "platform": "linux",
+        "timestamp": 1750275116890
+      },
+      "upload_time": "2025-06-18 20:08:16.967000+00:00",
+      "md5": "e77a7e3ee4927be8dd5a03bad6f107d3",
+      "sha256": "ad83513657b945fdf602df37a07dc9a679524d6d5d727a6d66a634322da0f33c",
+      "size": 82843103,
+      "full_name": "bioconda/sra-tools/3.2.1/linux-aarch64/sra-tools-3.2.1-habe25ba_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-aarch64/sra-tools-3.2.1-habe25ba_1.tar.bz2",
+      "type": "conda",
+      "version": "3.2.1",
+      "ndownloads": 6286,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/sra-tools-3.2.1-h4304569_1.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": true,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "h4304569_1",
+        "build_number": 1,
+        "depends": [
+          "ca-certificates",
+          "curl",
+          "libgcc",
+          "libgcc-ng >=12",
+          "libstdcxx",
+          "libstdcxx-ng >=12",
+          "ncbi-vdb >=3.2.1",
+          "ncbi-vdb >=3.2.1,<4.0a0",
+          "ossuuid",
+          "perl",
+          "perl-uri",
+          "perl-xml-libxml"
+        ],
+        "license": "Public Domain",
+        "platform": "linux",
+        "timestamp": 1750275321138
+      },
+      "upload_time": "2025-06-18 20:08:36.368000+00:00",
+      "md5": "e25d29bf7be97231d3d01fedeb7e01c0",
+      "sha256": "607b43e8f5b0c9e0e7228bbe19d3d50a6dc54d4b072b0ed508081fe468604264",
+      "size": 64003013,
+      "full_name": "bioconda/sra-tools/3.2.1/linux-64/sra-tools-3.2.1-h4304569_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/sra-tools-3.2.1-h4304569_1.tar.bz2",
+      "type": "conda",
+      "version": "3.2.1",
+      "ndownloads": 68019,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-64/sra-tools-3.2.1-h5fa12a8_1.tar.bz2",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-darwin",
+        "has_prefix": true,
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "build": "h5fa12a8_1",
+        "build_number": 1,
+        "depends": [
+          "ca-certificates",
+          "curl",
+          "libcxx >=18",
+          "ncbi-vdb >=3.2.1",
+          "ncbi-vdb >=3.2.1,<4.0a0",
+          "perl",
+          "perl-uri",
+          "perl-xml-libxml"
+        ],
+        "license": "Public Domain",
+        "platform": "osx",
+        "timestamp": 1750276790441
+      },
+      "upload_time": "2025-06-18 20:11:33.041000+00:00",
+      "md5": "1f81410e7021ba63c3a0743de4c49d10",
+      "sha256": "7a9d72f9531c1d0ebfcef60fcdfcfbb1946464298b70e06fdec3cf0f8ecd9eac",
+      "size": 56960636,
+      "full_name": "bioconda/sra-tools/3.2.1/osx-64/sra-tools-3.2.1-h5fa12a8_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/sra-tools-3.2.1-h5fa12a8_1.tar.bz2",
+      "type": "conda",
+      "version": "3.2.1",
+      "ndownloads": 1864,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-arm64/sra-tools-3.2.1-h4675bf2_1.tar.bz2",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "arm64",
+        "target-triplet": "arm64-any-darwin",
+        "has_prefix": true,
+        "subdir": "osx-arm64",
+        "arch": "arm64",
+        "build": "h4675bf2_1",
+        "build_number": 1,
+        "depends": [
+          "ca-certificates",
+          "curl",
+          "libcxx >=18",
+          "ncbi-vdb >=3.2.1",
+          "ncbi-vdb >=3.2.1,<4.0a0",
+          "perl",
+          "perl-uri",
+          "perl-xml-libxml"
+        ],
+        "license": "Public Domain",
+        "platform": "osx",
+        "timestamp": 1750276227406
+      },
+      "upload_time": "2025-06-18 20:15:41.481000+00:00",
+      "md5": "b38f7895510d8fc80b53ed1fd7287b03",
+      "sha256": "0345af2cb73ef327fc93229a8490b98af57d28a8c494a4dc1da1dad81567b91b",
+      "size": 51723373,
+      "full_name": "bioconda/sra-tools/3.2.1/osx-arm64/sra-tools-3.2.1-h4675bf2_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-arm64/sra-tools-3.2.1-h4675bf2_1.tar.bz2",
+      "type": "conda",
+      "version": "3.2.1",
+      "ndownloads": 2985,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/sra-tools-3.4.1-h4304569_0.conda",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": true,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "h4304569_0",
+        "build_number": 0,
+        "depends": [
+          "ca-certificates",
+          "curl",
+          "libgcc",
+          "libgcc-ng >=12",
+          "libstdcxx",
+          "libstdcxx-ng >=12",
+          "ncbi-vdb >=3.4.1",
+          "ncbi-vdb >=3.4.1,<4.0a0",
+          "ossuuid",
+          "perl",
+          "perl-uri",
+          "perl-xml-libxml"
+        ],
+        "license": "Public Domain",
+        "platform": "linux",
+        "timestamp": 1774677647927
+      },
+      "upload_time": "2026-03-28 06:22:42.031000+00:00",
+      "md5": "b5fecd658ae0be3df3d5f99724bedf8c",
+      "sha256": "eb4b0af37741a31fbd8157e2604f1533b854d98ac7d0600d251ce2d2758475cf",
+      "size": 30529262,
+      "full_name": "bioconda/sra-tools/3.4.1/linux-64/sra-tools-3.4.1-h4304569_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/sra-tools-3.4.1-h4304569_0.conda",
+      "type": "conda",
+      "version": "3.4.1",
+      "ndownloads": 2943,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-64/sra-tools-3.4.1-h5fa12a8_0.conda",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-darwin",
+        "has_prefix": true,
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "build": "h5fa12a8_0",
+        "build_number": 0,
+        "depends": [
+          "ca-certificates",
+          "curl",
+          "libcxx >=18",
+          "ncbi-vdb >=3.4.1",
+          "ncbi-vdb >=3.4.1,<4.0a0",
+          "perl",
+          "perl-uri",
+          "perl-xml-libxml"
+        ],
+        "license": "Public Domain",
+        "platform": "osx",
+        "timestamp": 1774678621490
+      },
+      "upload_time": "2026-03-28 06:26:32.131000+00:00",
+      "md5": "2a9443a1bf59bfc0842c8d1eb4a5eb28",
+      "sha256": "f74b4b701dc8d505607023e3e37da3e3848ab04534834a8127854f8d1f14ef1b",
+      "size": 9618039,
+      "full_name": "bioconda/sra-tools/3.4.1/osx-64/sra-tools-3.4.1-h5fa12a8_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/sra-tools-3.4.1-h5fa12a8_0.conda",
+      "type": "conda",
+      "version": "3.4.1",
+      "ndownloads": 286,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-aarch64/sra-tools-3.4.1-habe25ba_1.conda",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "aarch64",
+        "target-triplet": "aarch64-any-linux",
+        "has_prefix": true,
+        "subdir": "linux-aarch64",
+        "arch": "aarch64",
+        "build": "habe25ba_1",
+        "build_number": 1,
+        "depends": [
+          "ca-certificates",
+          "curl",
+          "libgcc",
+          "libgcc-ng >=12",
+          "libstdcxx",
+          "libstdcxx-ng >=12",
+          "ncbi-vdb >=3.4.1",
+          "ncbi-vdb >=3.4.1,<4.0a0",
+          "ossuuid",
+          "perl",
+          "perl-uri",
+          "perl-xml-libxml"
+        ],
+        "license": "Public Domain",
+        "platform": "linux",
+        "timestamp": 1775617953823
+      },
+      "upload_time": "2026-04-08 03:45:27.778000+00:00",
+      "md5": "ebae6affb07872a1ccda7ff3c2998339",
+      "sha256": "9877a92c3377ccad9aae594375ded85bd1ee71f00615a3d8f396dec03a6f3a7c",
+      "size": 40336930,
+      "full_name": "bioconda/sra-tools/3.4.1/linux-aarch64/sra-tools-3.4.1-habe25ba_1.conda",
+      "download_url": "//conda.anaconda.org/bioconda/linux-aarch64/sra-tools-3.4.1-habe25ba_1.conda",
+      "type": "conda",
+      "version": "3.4.1",
+      "ndownloads": 39000,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/sra-tools-3.4.1-h4304569_1.conda",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": true,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "h4304569_1",
+        "build_number": 1,
+        "depends": [
+          "ca-certificates",
+          "curl",
+          "libgcc",
+          "libgcc-ng >=12",
+          "libstdcxx",
+          "libstdcxx-ng >=12",
+          "ncbi-vdb >=3.4.1",
+          "ncbi-vdb >=3.4.1,<4.0a0",
+          "ossuuid",
+          "perl",
+          "perl-uri",
+          "perl-xml-libxml"
+        ],
+        "license": "Public Domain",
+        "platform": "linux",
+        "timestamp": 1775618159171
+      },
+      "upload_time": "2026-04-08 03:45:57.560000+00:00",
+      "md5": "3b1527235395f9fca0918b1655eac512",
+      "sha256": "86d59923c07bf15f0dd302d44074fcf8df2666224bdffab100958c3646b28ebb",
+      "size": 31434145,
+      "full_name": "bioconda/sra-tools/3.4.1/linux-64/sra-tools-3.4.1-h4304569_1.conda",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/sra-tools-3.4.1-h4304569_1.conda",
+      "type": "conda",
+      "version": "3.4.1",
+      "ndownloads": 12029,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-arm64/sra-tools-3.4.1-h4675bf2_1.conda",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "arm64",
+        "target-triplet": "arm64-any-darwin",
+        "has_prefix": true,
+        "subdir": "osx-arm64",
+        "arch": "arm64",
+        "build": "h4675bf2_1",
+        "build_number": 1,
+        "depends": [
+          "ca-certificates",
+          "curl",
+          "libcxx >=18",
+          "ncbi-vdb >=3.4.1",
+          "ncbi-vdb >=3.4.1,<4.0a0",
+          "perl",
+          "perl-uri",
+          "perl-xml-libxml"
+        ],
+        "license": "Public Domain",
+        "platform": "osx",
+        "timestamp": 1775617866294
+      },
+      "upload_time": "2026-04-08 03:46:38.561000+00:00",
+      "md5": "6dee26c63de457f79103b2bc4dced14f",
+      "sha256": "fd325e22308c14effa96974050e64cc23328520da89f9ff10b94a178d0b9aeb2",
+      "size": 10175181,
+      "full_name": "bioconda/sra-tools/3.4.1/osx-arm64/sra-tools-3.4.1-h4675bf2_1.conda",
+      "download_url": "//conda.anaconda.org/bioconda/osx-arm64/sra-tools-3.4.1-h4675bf2_1.conda",
+      "type": "conda",
+      "version": "3.4.1",
+      "ndownloads": 365,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-64/sra-tools-3.4.1-h5fa12a8_1.conda",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-darwin",
+        "has_prefix": true,
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "build": "h5fa12a8_1",
+        "build_number": 1,
+        "depends": [
+          "ca-certificates",
+          "curl",
+          "libcxx >=18",
+          "ncbi-vdb >=3.4.1",
+          "ncbi-vdb >=3.4.1,<4.0a0",
+          "perl",
+          "perl-uri",
+          "perl-xml-libxml"
+        ],
+        "license": "Public Domain",
+        "platform": "osx",
+        "timestamp": 1775619542743
+      },
+      "upload_time": "2026-04-08 03:49:50.669000+00:00",
+      "md5": "73ffe9a51d27e8e2f0632aae9cb4db4a",
+      "sha256": "b3ce14584fc5fcf1c966abfb3118d20a8c7a23d9c535352d7127fd3bb40189d8",
+      "size": 9628651,
+      "full_name": "bioconda/sra-tools/3.4.1/osx-64/sra-tools-3.4.1-h5fa12a8_1.conda",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/sra-tools-3.4.1-h5fa12a8_1.conda",
+      "type": "conda",
+      "version": "3.4.1",
+      "ndownloads": 184,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/sra-tools-3.4.1-2_linux_64.conda",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "2_linux_64",
+        "build_number": 2,
+        "depends": [
+          "ca-certificates",
+          "curl",
+          "ossuuid",
+          "perl",
+          "perl-uri",
+          "perl-xml-libxml"
+        ],
+        "license": "Public Domain",
+        "platform": "linux",
+        "timestamp": 1776565444830
+      },
+      "upload_time": "2026-04-19 02:44:53.753000+00:00",
+      "md5": "28ef629da2223b1564cfbfd84db5d2bd",
+      "sha256": "ce6cd07843cf4f04b55fbf4a61ca69592c7bf43948ec6ef67835007a5bcbb560",
+      "size": 20309525,
+      "full_name": "bioconda/sra-tools/3.4.1/linux-64/sra-tools-3.4.1-2_linux_64.conda",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/sra-tools-3.4.1-2_linux_64.conda",
+      "type": "conda",
+      "version": "3.4.1",
+      "ndownloads": 141732,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-64/sra-tools-3.4.1-2_osx_64.conda",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "build": "2_osx_64",
+        "build_number": 2,
+        "depends": [
+          "ca-certificates",
+          "curl",
+          "perl",
+          "perl-uri",
+          "perl-xml-libxml"
+        ],
+        "license": "Public Domain",
+        "platform": "osx",
+        "timestamp": 1776566095969
+      },
+      "upload_time": "2026-04-19 02:47:39.089000+00:00",
+      "md5": "af5c6fa33c2274406e5a28cc687244f8",
+      "sha256": "d568c405a7aa95bea785cf44d850fc1d7bb9cf02891ef0467b3dee16e83cbe36",
+      "size": 14098648,
+      "full_name": "bioconda/sra-tools/3.4.1/osx-64/sra-tools-3.4.1-2_osx_64.conda",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/sra-tools-3.4.1-2_osx_64.conda",
+      "type": "conda",
+      "version": "3.4.1",
+      "ndownloads": 2037,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-arm64/sra-tools-3.4.1-2_osx_arm64.conda",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "arm64",
+        "target-triplet": "arm64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-arm64",
+        "arch": "arm64",
+        "build": "2_osx_arm64",
+        "build_number": 2,
+        "depends": [
+          "ca-certificates",
+          "curl",
+          "perl",
+          "perl-uri",
+          "perl-xml-libxml"
+        ],
+        "license": "Public Domain",
+        "platform": "osx",
+        "timestamp": 1776565990986
+      },
+      "upload_time": "2026-04-19 02:55:44.137000+00:00",
+      "md5": "9b7b4f531d6825aa5f94783943536cfe",
+      "sha256": "b145b8db40534786849887556f51ff9baaab82bbf1fbc00774791b7c4296552e",
+      "size": 14903554,
+      "full_name": "bioconda/sra-tools/3.4.1/osx-arm64/sra-tools-3.4.1-2_osx_arm64.conda",
+      "download_url": "//conda.anaconda.org/bioconda/osx-arm64/sra-tools-3.4.1-2_osx_arm64.conda",
+      "type": "conda",
+      "version": "3.4.1",
+      "ndownloads": 5092,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    }
+  ]
+}

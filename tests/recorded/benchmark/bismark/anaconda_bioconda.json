@@ -1,0 +1,2718 @@
+{
+  "name": "bismark",
+  "id": "5889b52d9aba45111813d9f9",
+  "package_types": [
+    "conda"
+  ],
+  "summary": "Bisulfite read aligner and methylation caller (Rust suite)",
+  "description": "Bismark maps bisulfite-treated sequencing reads to a reference genome and calls\ncytosine methylation in CpG, CHG and CHH context. As of v3.0.0 it is a single Rust\naliases. All BAM/SAM/CRAM I/O is pure-Rust (no samtools). The Perl v0.25.x remains\navailable as `bismark=0.25.1`.\n",
+  "home": "https://github.com/FelixKrueger/Bismark",
+  "public": true,
+  "access": "public",
+  "owner": {
+    "company": "",
+    "location": "",
+    "login": "bioconda",
+    "name": "bioconda",
+    "url": "",
+    "description": "Bioconda is a distribution of bioinformatics software realized as a channel for the versatile Conda package manager.",
+    "created_at": "2015-09-11 22:59:20.880000+00:00",
+    "user_type": "org"
+  },
+  "full_name": "bioconda/bismark",
+  "url": "http://api.anaconda.org/packages/bioconda/bismark",
+  "html_url": "http://anaconda.org/bioconda/bismark",
+  "versions": [
+    "0.17.0",
+    "0.18.1",
+    "0.19.0",
+    "0.19.1",
+    "0.20.0",
+    "0.21.0",
+    "0.22.0",
+    "0.22.1",
+    "0.22.2",
+    "0.22.3",
+    "0.23.0",
+    "0.23.1",
+    "0.24.0",
+    "0.24.1",
+    "0.24.2",
+    "0.25.0",
+    "0.25.1",
+    "3.0.0",
+    "3.1.0",
+    "3.2.0",
+    "3.3.0",
+    "3.4.0",
+    "3.5.0",
+    "3.6.0"
+  ],
+  "latest_version": "3.6.0",
+  "platforms": {
+    "linux-64": "3.6.0",
+    "osx-64": "0.22.1",
+    "noarch": "0.25.1",
+    "osx-arm64": "3.6.0",
+    "linux-aarch64": "3.6.0"
+  },
+  "conda_platforms": [
+    "linux-64",
+    "linux-aarch64",
+    "noarch",
+    "osx-64",
+    "osx-arm64"
+  ],
+  "revision": 70,
+  "license": "GPL-3.0-only",
+  "license_url": null,
+  "dev_url": "https://github.com/FelixKrueger/Bismark",
+  "doc_url": null,
+  "source_git_url": null,
+  "source_git_tag": null,
+  "app_entry": {},
+  "app_type": {},
+  "app_summary": {},
+  "builds": [
+    "hdfd78af_0",
+    "hfc06a8d_0",
+    "hb05d258_0",
+    "hfa8f182_0",
+    "0",
+    "pl5.22.0_0",
+    "1",
+    "hdfd78af_1"
+  ],
+  "ndownloads": 149275,
+  "releases": [
+    {
+      "version": "0.17.0",
+      "distributions": [],
+      "full_name": "bioconda/bismark/0.17.0"
+    },
+    {
+      "version": "0.18.1",
+      "distributions": [],
+      "full_name": "bioconda/bismark/0.18.1"
+    },
+    {
+      "version": "0.19.0",
+      "distributions": [],
+      "full_name": "bioconda/bismark/0.19.0"
+    },
+    {
+      "version": "0.19.1",
+      "distributions": [],
+      "full_name": "bioconda/bismark/0.19.1"
+    },
+    {
+      "version": "0.20.0",
+      "distributions": [],
+      "full_name": "bioconda/bismark/0.20.0"
+    },
+    {
+      "version": "0.21.0",
+      "distributions": [],
+      "full_name": "bioconda/bismark/0.21.0"
+    },
+    {
+      "version": "0.22.0",
+      "distributions": [],
+      "full_name": "bioconda/bismark/0.22.0"
+    },
+    {
+      "version": "0.22.1",
+      "distributions": [],
+      "full_name": "bioconda/bismark/0.22.1"
+    },
+    {
+      "version": "0.22.2",
+      "distributions": [],
+      "full_name": "bioconda/bismark/0.22.2"
+    },
+    {
+      "version": "0.22.3",
+      "distributions": [],
+      "full_name": "bioconda/bismark/0.22.3"
+    },
+    {
+      "version": "0.23.0",
+      "distributions": [],
+      "full_name": "bioconda/bismark/0.23.0"
+    },
+    {
+      "version": "0.23.1",
+      "distributions": [],
+      "full_name": "bioconda/bismark/0.23.1"
+    },
+    {
+      "version": "0.24.0",
+      "distributions": [],
+      "full_name": "bioconda/bismark/0.24.0"
+    },
+    {
+      "version": "0.24.1",
+      "distributions": [],
+      "full_name": "bioconda/bismark/0.24.1"
+    },
+    {
+      "version": "0.24.2",
+      "distributions": [],
+      "full_name": "bioconda/bismark/0.24.2"
+    },
+    {
+      "version": "0.25.0",
+      "distributions": [],
+      "full_name": "bioconda/bismark/0.25.0"
+    },
+    {
+      "version": "0.25.1",
+      "distributions": [],
+      "full_name": "bioconda/bismark/0.25.1"
+    },
+    {
+      "version": "3.0.0",
+      "distributions": [],
+      "full_name": "bioconda/bismark/3.0.0"
+    },
+    {
+      "version": "3.1.0",
+      "distributions": [],
+      "full_name": "bioconda/bismark/3.1.0"
+    },
+    {
+      "version": "3.2.0",
+      "distributions": [],
+      "full_name": "bioconda/bismark/3.2.0"
+    },
+    {
+      "version": "3.3.0",
+      "distributions": [],
+      "full_name": "bioconda/bismark/3.3.0"
+    },
+    {
+      "version": "3.4.0",
+      "distributions": [],
+      "full_name": "bioconda/bismark/3.4.0"
+    },
+    {
+      "version": "3.5.0",
+      "distributions": [],
+      "full_name": "bioconda/bismark/3.5.0"
+    },
+    {
+      "version": "3.6.0",
+      "distributions": [],
+      "full_name": "bioconda/bismark/3.6.0"
+    }
+  ],
+  "watchers": 1,
+  "upvoted": 0,
+  "created_at": "2017-01-26 08:37:01.695000+00:00",
+  "modified_at": "2026-11-29 20:41:52.977000+00:00",
+  "files": [
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bowtie2",
+            "specs": []
+          },
+          {
+            "name": "perl",
+            "specs": []
+          },
+          {
+            "name": "samtools",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bismark-0.19.1-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GNU General Public License v3 (GPLv3)",
+        "has_prefix": true,
+        "license_family": "GPL3",
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "bowtie2",
+          "perl",
+          "samtools"
+        ],
+        "build": "0",
+        "timestamp": 1534262501766,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2018-08-14 16:02:23.080000+00:00",
+      "md5": "b491bd0b9e8f82b4e259394ea10e97dc",
+      "sha256": "",
+      "size": 692703,
+      "full_name": "bioconda/bismark/0.19.1/osx-64/bismark-0.19.1-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bismark-0.19.1-0.tar.bz2",
+      "type": "conda",
+      "version": "0.19.1",
+      "ndownloads": 3894,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bowtie2",
+            "specs": []
+          },
+          {
+            "name": "perl",
+            "specs": []
+          },
+          {
+            "name": "samtools",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bismark-0.19.1-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GNU General Public License v3 (GPLv3)",
+        "has_prefix": true,
+        "license_family": "GPL3",
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "bowtie2",
+          "perl",
+          "samtools"
+        ],
+        "build": "0",
+        "timestamp": 1534262670535,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2018-08-14 16:07:34.714000+00:00",
+      "md5": "b6d78dac7bb60fb17d17137d03486b98",
+      "sha256": "",
+      "size": 692165,
+      "full_name": "bioconda/bismark/0.19.1/linux-64/bismark-0.19.1-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bismark-0.19.1-0.tar.bz2",
+      "type": "conda",
+      "version": "0.19.1",
+      "ndownloads": 701,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bowtie2",
+            "specs": []
+          },
+          {
+            "name": "perl-threaded",
+            "specs": []
+          },
+          {
+            "name": "samtools",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bismark-0.17.0-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "bowtie2",
+          "perl-threaded",
+          "samtools"
+        ],
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "build": "0"
+      },
+      "upload_time": "2017-01-26 08:37:02.046000+00:00",
+      "md5": "df924b3a7ac6a7b651d3f4dc9df66bd3",
+      "sha256": "",
+      "size": 1145971,
+      "full_name": "bioconda/bismark/0.17.0/linux-64/bismark-0.17.0-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bismark-0.17.0-0.tar.bz2",
+      "type": "conda",
+      "version": "0.17.0",
+      "ndownloads": 1931,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bowtie2",
+            "specs": []
+          },
+          {
+            "name": "perl-threaded",
+            "specs": []
+          },
+          {
+            "name": "samtools",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bismark-0.17.0-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "bowtie2",
+          "perl-threaded",
+          "samtools"
+        ],
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "build": "0"
+      },
+      "upload_time": "2017-01-26 08:55:55.184000+00:00",
+      "md5": "efdf0b89e70b5f79eb2941acd7d473c5",
+      "sha256": "",
+      "size": 1145404,
+      "full_name": "bioconda/bismark/0.17.0/osx-64/bismark-0.17.0-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bismark-0.17.0-0.tar.bz2",
+      "type": "conda",
+      "version": "0.17.0",
+      "ndownloads": 3871,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "specs": [],
+            "name": "bowtie2"
+          },
+          {
+            "specs": [
+              [
+                "==",
+                "5.22.0"
+              ]
+            ],
+            "name": "perl"
+          },
+          {
+            "specs": [],
+            "name": "samtools"
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bismark-0.18.1-pl5.22.0_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GNU General Public License v3 (GPLv3)",
+        "has_prefix": true,
+        "license_family": "GPL3",
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "bowtie2",
+          "perl 5.22.0*",
+          "samtools"
+        ],
+        "build": "pl5.22.0_0",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2017-05-26 16:39:25.066000+00:00",
+      "md5": "9789b30654206b640cc403c0a51108e9",
+      "sha256": "",
+      "size": 1229948,
+      "full_name": "bioconda/bismark/0.18.1/osx-64/bismark-0.18.1-pl5.22.0_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bismark-0.18.1-pl5.22.0_0.tar.bz2",
+      "type": "conda",
+      "version": "0.18.1",
+      "ndownloads": 3908,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bowtie2",
+            "specs": []
+          },
+          {
+            "name": "perl",
+            "specs": []
+          },
+          {
+            "name": "samtools",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bismark-0.20.0-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GNU General Public License v3 (GPLv3)",
+        "has_prefix": true,
+        "license_family": "GPL3",
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "bowtie2",
+          "perl",
+          "samtools"
+        ],
+        "build": "0",
+        "timestamp": 1534851627514,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2018-08-21 11:41:13.480000+00:00",
+      "md5": "ebbd1120963c45c25be7cfedc1cf4d8c",
+      "sha256": "",
+      "size": 1227015,
+      "full_name": "bioconda/bismark/0.20.0/osx-64/bismark-0.20.0-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bismark-0.20.0-0.tar.bz2",
+      "type": "conda",
+      "version": "0.20.0",
+      "ndownloads": 4874,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bowtie2",
+            "specs": []
+          },
+          {
+            "name": "perl",
+            "specs": [
+              [
+                "==",
+                "5.22.0"
+              ]
+            ]
+          },
+          {
+            "name": "samtools",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bismark-0.18.1-pl5.22.0_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GNU General Public License v3 (GPLv3)",
+        "has_prefix": true,
+        "license_family": "GPL3",
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "bowtie2",
+          "perl 5.22.0*",
+          "samtools"
+        ],
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "build": "pl5.22.0_0"
+      },
+      "upload_time": "2017-05-26 16:39:34.641000+00:00",
+      "md5": "2bc5b7f3f7eb71b6908326539087462e",
+      "sha256": "",
+      "size": 1230169,
+      "full_name": "bioconda/bismark/0.18.1/linux-64/bismark-0.18.1-pl5.22.0_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bismark-0.18.1-pl5.22.0_0.tar.bz2",
+      "type": "conda",
+      "version": "0.18.1",
+      "ndownloads": 1121,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bowtie2",
+            "specs": []
+          },
+          {
+            "name": "perl",
+            "specs": [
+              [
+                "==",
+                "5.22.0"
+              ]
+            ]
+          },
+          {
+            "name": "samtools",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bismark-0.19.0-pl5.22.0_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GNU General Public License v3 (GPLv3)",
+        "has_prefix": true,
+        "license_family": "GPL3",
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "bowtie2",
+          "perl 5.22.0*",
+          "samtools"
+        ],
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "build": "pl5.22.0_0"
+      },
+      "upload_time": "2017-10-27 07:10:24.315000+00:00",
+      "md5": "d128e48201802bca4df020c8cbbf7933",
+      "sha256": "",
+      "size": 687919,
+      "full_name": "bioconda/bismark/0.19.0/linux-64/bismark-0.19.0-pl5.22.0_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bismark-0.19.0-pl5.22.0_0.tar.bz2",
+      "type": "conda",
+      "version": "0.19.0",
+      "ndownloads": 2223,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "specs": [],
+            "name": "bowtie2"
+          },
+          {
+            "specs": [
+              [
+                "==",
+                "5.22.0"
+              ]
+            ],
+            "name": "perl"
+          },
+          {
+            "specs": [],
+            "name": "samtools"
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bismark-0.19.0-pl5.22.0_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GNU General Public License v3 (GPLv3)",
+        "has_prefix": true,
+        "license_family": "GPL3",
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "bowtie2",
+          "perl 5.22.0*",
+          "samtools"
+        ],
+        "build": "pl5.22.0_0",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2017-10-27 07:08:31.660000+00:00",
+      "md5": "54a27fba353f7c56160c2ef424ab89d5",
+      "sha256": "",
+      "size": 688016,
+      "full_name": "bioconda/bismark/0.19.0/osx-64/bismark-0.19.0-pl5.22.0_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bismark-0.19.0-pl5.22.0_0.tar.bz2",
+      "type": "conda",
+      "version": "0.19.0",
+      "ndownloads": 3931,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bowtie2",
+            "specs": []
+          },
+          {
+            "name": "perl",
+            "specs": []
+          },
+          {
+            "name": "samtools",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bismark-0.20.0-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GNU General Public License v3 (GPLv3)",
+        "has_prefix": true,
+        "license_family": "GPL3",
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "bowtie2",
+          "perl",
+          "samtools"
+        ],
+        "build": "0",
+        "timestamp": 1534851110622,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2018-08-21 11:34:47.464000+00:00",
+      "md5": "8bd6450fad61a23d5576981a3fe97335",
+      "sha256": "",
+      "size": 1227623,
+      "full_name": "bioconda/bismark/0.20.0/linux-64/bismark-0.20.0-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bismark-0.20.0-0.tar.bz2",
+      "type": "conda",
+      "version": "0.20.0",
+      "ndownloads": 3653,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bowtie2",
+            "specs": []
+          },
+          {
+            "name": "perl",
+            "specs": []
+          },
+          {
+            "name": "samtools",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bismark-0.19.0-1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "GNU General Public License v3 (GPLv3)",
+        "has_prefix": true,
+        "license_family": "GPL3",
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "bowtie2",
+          "perl",
+          "samtools"
+        ],
+        "build": "1",
+        "timestamp": 1530607374099,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2018-07-03 08:44:39.929000+00:00",
+      "md5": "4d840444cb7e571d5e5ef17d9334feac",
+      "sha256": "",
+      "size": 690563,
+      "full_name": "bioconda/bismark/0.19.0/linux-64/bismark-0.19.0-1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bismark-0.19.0-1.tar.bz2",
+      "type": "conda",
+      "version": "0.19.0",
+      "ndownloads": 1405,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bowtie2",
+            "specs": []
+          },
+          {
+            "name": "perl",
+            "specs": []
+          },
+          {
+            "name": "samtools",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bismark-0.19.0-1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "GNU General Public License v3 (GPLv3)",
+        "has_prefix": true,
+        "license_family": "GPL3",
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "bowtie2",
+          "perl",
+          "samtools"
+        ],
+        "build": "1",
+        "timestamp": 1530463258513,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2018-07-01 16:41:28.236000+00:00",
+      "md5": "52db8dff3fde870e9aebf8cbdd51db0c",
+      "sha256": "",
+      "size": 690967,
+      "full_name": "bioconda/bismark/0.19.0/osx-64/bismark-0.19.0-1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bismark-0.19.0-1.tar.bz2",
+      "type": "conda",
+      "version": "0.19.0",
+      "ndownloads": 173,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bowtie2",
+            "specs": []
+          },
+          {
+            "name": "hisat2",
+            "specs": []
+          },
+          {
+            "name": "perl",
+            "specs": []
+          },
+          {
+            "name": "samtools",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bismark-0.21.0-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GNU General Public License v3 (GPLv3)",
+        "has_prefix": true,
+        "license_family": "GPL3",
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "bowtie2",
+          "hisat2",
+          "perl",
+          "samtools"
+        ],
+        "build": "0",
+        "timestamp": 1554726599114,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2019-04-08 12:30:49.812000+00:00",
+      "md5": "b2d35eb65b6fb46b1fb0e963f121cb45",
+      "sha256": "",
+      "size": 1065920,
+      "full_name": "bioconda/bismark/0.21.0/osx-64/bismark-0.21.0-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bismark-0.21.0-0.tar.bz2",
+      "type": "conda",
+      "version": "0.21.0",
+      "ndownloads": 4534,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bowtie2",
+            "specs": []
+          },
+          {
+            "name": "hisat2",
+            "specs": []
+          },
+          {
+            "name": "perl",
+            "specs": []
+          },
+          {
+            "name": "samtools",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bismark-0.21.0-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GNU General Public License v3 (GPLv3)",
+        "has_prefix": true,
+        "license_family": "GPL3",
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "bowtie2",
+          "hisat2",
+          "perl",
+          "samtools"
+        ],
+        "build": "0",
+        "timestamp": 1554726783158,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2019-04-08 12:36:09.214000+00:00",
+      "md5": "60c6f1e524ac3d61808f03834b7e2666",
+      "sha256": "",
+      "size": 1065330,
+      "full_name": "bioconda/bismark/0.21.0/linux-64/bismark-0.21.0-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bismark-0.21.0-0.tar.bz2",
+      "type": "conda",
+      "version": "0.21.0",
+      "ndownloads": 540,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bowtie2",
+            "specs": []
+          },
+          {
+            "name": "hisat2",
+            "specs": []
+          },
+          {
+            "name": "perl",
+            "specs": []
+          },
+          {
+            "name": "samtools",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bismark-0.22.0-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GNU General Public License v3 (GPLv3)",
+        "has_prefix": true,
+        "license_family": "GPL3",
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "bowtie2",
+          "hisat2",
+          "perl",
+          "samtools"
+        ],
+        "build": "0",
+        "timestamp": 1555503340368,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2019-04-17 12:17:00.424000+00:00",
+      "md5": "1ef2147a75c2fdd1935a1f48f2b5a190",
+      "sha256": "",
+      "size": 6898488,
+      "full_name": "bioconda/bismark/0.22.0/osx-64/bismark-0.22.0-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bismark-0.22.0-0.tar.bz2",
+      "type": "conda",
+      "version": "0.22.0",
+      "ndownloads": 4553,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bowtie2",
+            "specs": []
+          },
+          {
+            "name": "hisat2",
+            "specs": []
+          },
+          {
+            "name": "perl",
+            "specs": []
+          },
+          {
+            "name": "samtools",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bismark-0.22.0-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GNU General Public License v3 (GPLv3)",
+        "has_prefix": true,
+        "license_family": "GPL3",
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "bowtie2",
+          "hisat2",
+          "perl",
+          "samtools"
+        ],
+        "build": "0",
+        "timestamp": 1555503471978,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2019-04-17 12:21:37.653000+00:00",
+      "md5": "bb2fb7166b31bd98b0e6ab635055b7a7",
+      "sha256": "",
+      "size": 6878633,
+      "full_name": "bioconda/bismark/0.22.0/linux-64/bismark-0.22.0-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bismark-0.22.0-0.tar.bz2",
+      "type": "conda",
+      "version": "0.22.0",
+      "ndownloads": 578,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bowtie2",
+            "specs": []
+          },
+          {
+            "name": "hisat2",
+            "specs": []
+          },
+          {
+            "name": "perl",
+            "specs": []
+          },
+          {
+            "name": "samtools",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bismark-0.22.1-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GNU General Public License v3 (GPLv3)",
+        "has_prefix": true,
+        "license_family": "GPL3",
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "bowtie2",
+          "hisat2",
+          "perl",
+          "samtools"
+        ],
+        "build": "0",
+        "timestamp": 1555986024724,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2019-04-23 02:21:27.983000+00:00",
+      "md5": "16476197d92ca14b3365a7d61eecfe63",
+      "sha256": "",
+      "size": 6903122,
+      "full_name": "bioconda/bismark/0.22.1/osx-64/bismark-0.22.1-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bismark-0.22.1-0.tar.bz2",
+      "type": "conda",
+      "version": "0.22.1",
+      "ndownloads": 4632,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bowtie2",
+            "specs": []
+          },
+          {
+            "name": "hisat2",
+            "specs": []
+          },
+          {
+            "name": "perl",
+            "specs": []
+          },
+          {
+            "name": "samtools",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bismark-0.22.1-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GNU General Public License v3 (GPLv3)",
+        "has_prefix": true,
+        "license_family": "GPL3",
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "bowtie2",
+          "hisat2",
+          "perl",
+          "samtools"
+        ],
+        "build": "0",
+        "timestamp": 1555991720253,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2019-04-23 03:58:55.873000+00:00",
+      "md5": "7afe9c8b02e95be4550ff0141112ee4f",
+      "sha256": "",
+      "size": 6890250,
+      "full_name": "bioconda/bismark/0.22.1/linux-64/bismark-0.22.1-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bismark-0.22.1-0.tar.bz2",
+      "type": "conda",
+      "version": "0.22.1",
+      "ndownloads": 3606,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bowtie2",
+            "specs": []
+          },
+          {
+            "name": "hisat2",
+            "specs": []
+          },
+          {
+            "name": "perl",
+            "specs": []
+          },
+          {
+            "name": "samtools",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "noarch/bismark-0.22.2-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GNU General Public License v3 (GPLv3)",
+        "has_prefix": false,
+        "license_family": "GPL3",
+        "noarch": "generic",
+        "machine": null,
+        "platform": null,
+        "depends": [
+          "bowtie2",
+          "hisat2",
+          "perl",
+          "samtools"
+        ],
+        "build": "0",
+        "timestamp": 1571252731574,
+        "arch": null,
+        "operatingsystem": null,
+        "target-triplet": "None-any-None",
+        "subdir": "noarch"
+      },
+      "upload_time": "2019-10-16 19:09:01.659000+00:00",
+      "md5": "8ff8e3147d35e2fa5dddacf10eae414a",
+      "sha256": "",
+      "size": 6943505,
+      "full_name": "bioconda/bismark/0.22.2/noarch/bismark-0.22.2-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/bismark-0.22.2-0.tar.bz2",
+      "type": "conda",
+      "version": "0.22.2",
+      "ndownloads": 3421,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bowtie2",
+            "specs": []
+          },
+          {
+            "name": "hisat2",
+            "specs": []
+          },
+          {
+            "name": "perl",
+            "specs": []
+          },
+          {
+            "name": "samtools",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "noarch/bismark-0.22.3-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GNU General Public License v3 (GPLv3)",
+        "has_prefix": false,
+        "license_family": "GPL3",
+        "noarch": "generic",
+        "machine": null,
+        "platform": null,
+        "depends": [
+          "bowtie2",
+          "hisat2",
+          "perl",
+          "samtools"
+        ],
+        "build": "0",
+        "timestamp": 1574172249126,
+        "arch": null,
+        "operatingsystem": null,
+        "target-triplet": "None-any-None",
+        "subdir": "noarch"
+      },
+      "upload_time": "2019-11-19 14:07:36.225000+00:00",
+      "md5": "366222d7cd104a4958d429ec4633e094",
+      "sha256": "",
+      "size": 6974225,
+      "full_name": "bioconda/bismark/0.22.3/noarch/bismark-0.22.3-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/bismark-0.22.3-0.tar.bz2",
+      "type": "conda",
+      "version": "0.22.3",
+      "ndownloads": 6659,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bowtie2",
+            "specs": []
+          },
+          {
+            "name": "hisat2",
+            "specs": []
+          },
+          {
+            "name": "perl",
+            "specs": []
+          },
+          {
+            "name": "samtools",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "noarch/bismark-0.23.0-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GNU General Public License v3 (GPLv3)",
+        "has_prefix": false,
+        "license_family": "GPL3",
+        "noarch": "generic",
+        "machine": null,
+        "platform": null,
+        "depends": [
+          "bowtie2",
+          "hisat2",
+          "perl",
+          "samtools"
+        ],
+        "build": "0",
+        "timestamp": 1604931393404,
+        "arch": null,
+        "operatingsystem": null,
+        "target-triplet": "None-any-None",
+        "subdir": "noarch"
+      },
+      "upload_time": "2020-11-11 08:49:35.015000+00:00",
+      "md5": "f6762422a0dcb7a319263bacdb62258a",
+      "sha256": "",
+      "size": 6973879,
+      "full_name": "bioconda/bismark/0.23.0/noarch/bismark-0.23.0-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/bismark-0.23.0-0.tar.bz2",
+      "type": "conda",
+      "version": "0.23.0",
+      "ndownloads": 3054,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bowtie2",
+            "specs": []
+          },
+          {
+            "name": "hisat2",
+            "specs": []
+          },
+          {
+            "name": "perl",
+            "specs": []
+          },
+          {
+            "name": "samtools",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "noarch/bismark-0.23.0-hdfd78af_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "GNU General Public License v3 (GPLv3)",
+        "has_prefix": true,
+        "license_family": "GPL3",
+        "noarch": "generic",
+        "machine": null,
+        "platform": null,
+        "depends": [
+          "bowtie2",
+          "hisat2",
+          "perl",
+          "samtools"
+        ],
+        "build": "hdfd78af_1",
+        "timestamp": 1616698657957,
+        "arch": null,
+        "operatingsystem": null,
+        "target-triplet": "None-any-None",
+        "subdir": "noarch"
+      },
+      "upload_time": "2021-03-25 19:01:51.711000+00:00",
+      "md5": "b9535183cd510ffbce85f928210a8d34",
+      "sha256": "",
+      "size": 6958954,
+      "full_name": "bioconda/bismark/0.23.0/noarch/bismark-0.23.0-hdfd78af_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/bismark-0.23.0-hdfd78af_1.tar.bz2",
+      "type": "conda",
+      "version": "0.23.0",
+      "ndownloads": 4746,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bowtie2",
+            "specs": []
+          },
+          {
+            "name": "hisat2",
+            "specs": []
+          },
+          {
+            "name": "perl",
+            "specs": []
+          },
+          {
+            "name": "samtools",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "noarch/bismark-0.23.1-hdfd78af_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GNU General Public License v3 (GPLv3)",
+        "has_prefix": true,
+        "license_family": "GPL3",
+        "noarch": "generic",
+        "machine": null,
+        "platform": null,
+        "depends": [
+          "bowtie2",
+          "hisat2",
+          "perl",
+          "samtools"
+        ],
+        "build": "hdfd78af_0",
+        "timestamp": 1627287873151,
+        "arch": null,
+        "operatingsystem": null,
+        "target-triplet": "None-any-None",
+        "subdir": "noarch"
+      },
+      "upload_time": "2021-07-26 14:05:10.523000+00:00",
+      "md5": "1998e8fa5c5fa0b2dad0592e85acade0",
+      "sha256": "",
+      "size": 6957101,
+      "full_name": "bioconda/bismark/0.23.1/noarch/bismark-0.23.1-hdfd78af_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/bismark-0.23.1-hdfd78af_0.tar.bz2",
+      "type": "conda",
+      "version": "0.23.1",
+      "ndownloads": 6704,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "noarch/bismark-0.24.0-hdfd78af_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GNU General Public License v3 (GPLv3)",
+        "has_prefix": true,
+        "license_family": "GPL3",
+        "noarch": "generic",
+        "machine": null,
+        "platform": null,
+        "depends": [
+          "bowtie2",
+          "hisat2",
+          "minimap2",
+          "perl",
+          "samtools"
+        ],
+        "build": "hdfd78af_0",
+        "timestamp": 1666466197572,
+        "arch": null,
+        "operatingsystem": null,
+        "target-triplet": "None-any-None",
+        "subdir": "noarch"
+      },
+      "upload_time": "2022-10-22 20:00:03.297000+00:00",
+      "md5": "11fbbdbd4fc8d04568a34b86b2a10652",
+      "sha256": "",
+      "size": 6957808,
+      "full_name": "bioconda/bismark/0.24.0/noarch/bismark-0.24.0-hdfd78af_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/bismark-0.24.0-hdfd78af_0.tar.bz2",
+      "type": "conda",
+      "version": "0.24.0",
+      "ndownloads": 3323,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "noarch/bismark-0.24.0-hdfd78af_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "GNU General Public License v3 (GPLv3)",
+        "has_prefix": true,
+        "license_family": "GPL3",
+        "noarch": "generic",
+        "machine": null,
+        "platform": null,
+        "depends": [
+          "bowtie2",
+          "coreutils",
+          "hisat2",
+          "minimap2",
+          "perl",
+          "samtools"
+        ],
+        "build": "hdfd78af_1",
+        "timestamp": 1684155080350,
+        "arch": null,
+        "operatingsystem": null,
+        "target-triplet": "None-any-None",
+        "subdir": "noarch"
+      },
+      "upload_time": "2023-05-16 15:26:38.652000+00:00",
+      "md5": "6fa013622047b44b468eec19de874aac",
+      "sha256": "",
+      "size": 6974137,
+      "full_name": "bioconda/bismark/0.24.0/noarch/bismark-0.24.0-hdfd78af_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/bismark-0.24.0-hdfd78af_1.tar.bz2",
+      "type": "conda",
+      "version": "0.24.0",
+      "ndownloads": 3107,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "noarch/bismark-0.24.1-hdfd78af_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GNU General Public License v3 (GPLv3)",
+        "has_prefix": true,
+        "license_family": "GPL3",
+        "noarch": "generic",
+        "machine": null,
+        "platform": null,
+        "depends": [
+          "bowtie2",
+          "coreutils",
+          "hisat2",
+          "minimap2",
+          "perl",
+          "samtools"
+        ],
+        "build": "hdfd78af_0",
+        "timestamp": 1685359821169,
+        "arch": null,
+        "operatingsystem": null,
+        "target-triplet": "None-any-None",
+        "subdir": "noarch"
+      },
+      "upload_time": "2023-05-29 11:33:57.534000+00:00",
+      "md5": "c849a495ec140853de4f951d73d4db54",
+      "sha256": "",
+      "size": 8031437,
+      "full_name": "bioconda/bismark/0.24.1/noarch/bismark-0.24.1-hdfd78af_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/bismark-0.24.1-hdfd78af_0.tar.bz2",
+      "type": "conda",
+      "version": "0.24.1",
+      "ndownloads": 5671,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "noarch/bismark-0.24.2-hdfd78af_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GNU General Public License v3 (GPLv3)",
+        "has_prefix": true,
+        "license_family": "GPL3",
+        "noarch": "generic",
+        "machine": null,
+        "platform": null,
+        "depends": [
+          "bowtie2",
+          "coreutils",
+          "hisat2",
+          "minimap2",
+          "perl",
+          "samtools"
+        ],
+        "build": "hdfd78af_0",
+        "timestamp": 1698247852092,
+        "arch": null,
+        "operatingsystem": null,
+        "target-triplet": "None-any-None",
+        "subdir": "noarch"
+      },
+      "upload_time": "2023-10-26 03:50:30.496000+00:00",
+      "md5": "f9b48be5d2bd0864b4ce6197c3c2810b",
+      "sha256": "",
+      "size": 8048091,
+      "full_name": "bioconda/bismark/0.24.2/noarch/bismark-0.24.2-hdfd78af_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/bismark-0.24.2-hdfd78af_0.tar.bz2",
+      "type": "conda",
+      "version": "0.24.2",
+      "ndownloads": 8705,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "noarch/bismark-0.25.0-hdfd78af_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": null,
+        "machine": null,
+        "target-triplet": "None-any-None",
+        "has_prefix": true,
+        "subdir": "noarch",
+        "arch": null,
+        "build": "hdfd78af_0",
+        "build_number": 0,
+        "depends": [
+          "bowtie2",
+          "coreutils",
+          "hisat2",
+          "minimap2",
+          "perl",
+          "samtools"
+        ],
+        "license": "GNU General Public License v3 (GPLv3)",
+        "license_family": "GPL3",
+        "noarch": "generic",
+        "platform": null,
+        "timestamp": 1754162771288
+      },
+      "upload_time": "2025-08-04 00:10:01.078000+00:00",
+      "md5": "38c2089f8e5c2fe6d938ae3f1a6658f8",
+      "sha256": "8bcfaeebf5791d55a586f6452fe8c66c7aba13f53e71c1127a90b9ba64902e1d",
+      "size": 8054348,
+      "full_name": "bioconda/bismark/0.25.0/noarch/bismark-0.25.0-hdfd78af_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/bismark-0.25.0-hdfd78af_0.tar.bz2",
+      "type": "conda",
+      "version": "0.25.0",
+      "ndownloads": 1082,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "noarch/bismark-0.25.1-hdfd78af_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": null,
+        "machine": null,
+        "target-triplet": "None-any-None",
+        "has_prefix": true,
+        "subdir": "noarch",
+        "arch": null,
+        "build": "hdfd78af_0",
+        "build_number": 0,
+        "depends": [
+          "bowtie2",
+          "coreutils",
+          "hisat2",
+          "minimap2",
+          "perl",
+          "samtools"
+        ],
+        "license": "GNU General Public License v3 (GPLv3)",
+        "license_family": "GPL3",
+        "noarch": "generic",
+        "platform": null,
+        "timestamp": 1754496817638
+      },
+      "upload_time": "2025-08-06 19:02:13.768000+00:00",
+      "md5": "ed8e8f06707d724fb3e9595f33acd77d",
+      "sha256": "1ec3f674123cf5360b3e4fa09e94f08199a50e773ad5ffa1150f3ee4f364729b",
+      "size": 8069891,
+      "full_name": "bioconda/bismark/0.25.1/noarch/bismark-0.25.1-hdfd78af_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/bismark-0.25.1-hdfd78af_0.tar.bz2",
+      "type": "conda",
+      "version": "0.25.1",
+      "ndownloads": 42448,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-arm64/bismark-3.0.0-hfc06a8d_0.conda",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "arm64",
+        "target-triplet": "arm64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-arm64",
+        "arch": "arm64",
+        "build": "hfc06a8d_0",
+        "build_number": 0,
+        "constrains": [
+          "__osx >=11.0"
+        ],
+        "depends": [
+          "__osx >=11.0",
+          "bowtie2 >=2.5.5",
+          "hisat2",
+          "minimap2"
+        ],
+        "license": "GPL-3.0-only",
+        "license_family": "GPL3",
+        "platform": "osx",
+        "timestamp": 1783666175906
+      },
+      "upload_time": "2026-07-10 09:04:35.897000+00:00",
+      "md5": "c535f879bdf401fa0534593799cfe334",
+      "sha256": "394d897c300541723bf78265a050ba45d8dea85d662c80d3c2b629e484ec41a5",
+      "size": 2738078,
+      "full_name": "bioconda/bismark/3.0.0/osx-arm64/bismark-3.0.0-hfc06a8d_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/osx-arm64/bismark-3.0.0-hfc06a8d_0.conda",
+      "type": "conda",
+      "version": "3.0.0",
+      "ndownloads": 78,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-aarch64/bismark-3.0.0-hb05d258_0.conda",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "aarch64",
+        "target-triplet": "aarch64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-aarch64",
+        "arch": "aarch64",
+        "build": "hb05d258_0",
+        "build_number": 0,
+        "constrains": [
+          "__glibc >=2.17"
+        ],
+        "depends": [
+          "bowtie2 >=2.5.5",
+          "hisat2",
+          "libgcc >=14",
+          "minimap2"
+        ],
+        "license": "GPL-3.0-only",
+        "license_family": "GPL3",
+        "platform": "linux",
+        "timestamp": 1783666388474
+      },
+      "upload_time": "2026-07-10 09:04:42.366000+00:00",
+      "md5": "b4a1d8b4d46bfd68fd2d789c1fbc6fd5",
+      "sha256": "98ceb77432bc7d2ab80a58ee9e69d02588d1acc7b92ed205b502e2de358013cf",
+      "size": 2899587,
+      "full_name": "bioconda/bismark/3.0.0/linux-aarch64/bismark-3.0.0-hb05d258_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/linux-aarch64/bismark-3.0.0-hb05d258_0.conda",
+      "type": "conda",
+      "version": "3.0.0",
+      "ndownloads": 72,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/bismark-3.0.0-hfa8f182_0.conda",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "hfa8f182_0",
+        "build_number": 0,
+        "constrains": [
+          "__glibc >=2.17"
+        ],
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "bowtie2 >=2.5.5",
+          "hisat2",
+          "libgcc >=14",
+          "minimap2"
+        ],
+        "license": "GPL-3.0-only",
+        "license_family": "GPL3",
+        "platform": "linux",
+        "timestamp": 1783666560935
+      },
+      "upload_time": "2026-07-10 09:05:20.158000+00:00",
+      "md5": "cac5c0be34e48a89325e8ea30e3a6979",
+      "sha256": "9f62368875a2f7cb97b8f680afd8ab3b667f743e48487c85989ad69a01bd06a9",
+      "size": 3011312,
+      "full_name": "bioconda/bismark/3.0.0/linux-64/bismark-3.0.0-hfa8f182_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bismark-3.0.0-hfa8f182_0.conda",
+      "type": "conda",
+      "version": "3.0.0",
+      "ndownloads": 619,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-aarch64/bismark-3.1.0-hb05d258_0.conda",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "aarch64",
+        "target-triplet": "aarch64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-aarch64",
+        "arch": "aarch64",
+        "build": "hb05d258_0",
+        "build_number": 0,
+        "constrains": [
+          "__glibc >=2.17"
+        ],
+        "depends": [
+          "bowtie2 >=2.5.5",
+          "hisat2",
+          "libgcc >=14",
+          "minimap2"
+        ],
+        "license": "GPL-3.0-only",
+        "license_family": "GPL3",
+        "platform": "linux",
+        "timestamp": 1783957885577
+      },
+      "upload_time": "2026-07-13 16:21:16.535000+00:00",
+      "md5": "96bc5a2691ee3cbb82171df47d226e3c",
+      "sha256": "be0fb7166dc89db77e4d7008969bdfe48c8026082d47ffc88229ce1938ddd75b",
+      "size": 2900562,
+      "full_name": "bioconda/bismark/3.1.0/linux-aarch64/bismark-3.1.0-hb05d258_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/linux-aarch64/bismark-3.1.0-hb05d258_0.conda",
+      "type": "conda",
+      "version": "3.1.0",
+      "ndownloads": 197,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/bismark-3.1.0-hfa8f182_0.conda",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "hfa8f182_0",
+        "build_number": 0,
+        "constrains": [
+          "__glibc >=2.17"
+        ],
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "bowtie2 >=2.5.5",
+          "hisat2",
+          "libgcc >=14",
+          "minimap2"
+        ],
+        "license": "GPL-3.0-only",
+        "license_family": "GPL3",
+        "platform": "linux",
+        "timestamp": 1783958092051
+      },
+      "upload_time": "2026-07-13 16:21:53.734000+00:00",
+      "md5": "a095f73227d83d8d40f87cebfc5c1e76",
+      "sha256": "8114c4cb776964c440dde70d32633f43da9663e6a94cf77ce8f30a92e227cd9a",
+      "size": 3013863,
+      "full_name": "bioconda/bismark/3.1.0/linux-64/bismark-3.1.0-hfa8f182_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bismark-3.1.0-hfa8f182_0.conda",
+      "type": "conda",
+      "version": "3.1.0",
+      "ndownloads": 7434,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-arm64/bismark-3.1.0-hfc06a8d_0.conda",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "arm64",
+        "target-triplet": "arm64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-arm64",
+        "arch": "arm64",
+        "build": "hfc06a8d_0",
+        "build_number": 0,
+        "constrains": [
+          "__osx >=11.0"
+        ],
+        "depends": [
+          "__osx >=11.0",
+          "bowtie2 >=2.5.5",
+          "hisat2",
+          "minimap2"
+        ],
+        "license": "GPL-3.0-only",
+        "license_family": "GPL3",
+        "platform": "osx",
+        "timestamp": 1783957804851
+      },
+      "upload_time": "2026-07-13 16:23:33.913000+00:00",
+      "md5": "4e9681aaa441592dd23063a54b89a9c3",
+      "sha256": "06c4bbdde368290fcd601c804b7b17355b9fb026fec7aa20d9759bba09178792",
+      "size": 2740889,
+      "full_name": "bioconda/bismark/3.1.0/osx-arm64/bismark-3.1.0-hfc06a8d_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/osx-arm64/bismark-3.1.0-hfc06a8d_0.conda",
+      "type": "conda",
+      "version": "3.1.0",
+      "ndownloads": 211,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-aarch64/bismark-3.2.0-hb05d258_0.conda",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "aarch64",
+        "target-triplet": "aarch64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-aarch64",
+        "arch": "aarch64",
+        "build": "hb05d258_0",
+        "build_number": 0,
+        "constrains": [
+          "__glibc >=2.17"
+        ],
+        "depends": [
+          "bowtie2 >=2.5.5",
+          "hisat2",
+          "libgcc >=14",
+          "minimap2"
+        ],
+        "license": "GPL-3.0-only",
+        "license_family": "GPL3",
+        "platform": "linux",
+        "timestamp": 1794247148433
+      },
+      "upload_time": "2026-11-09 22:26:20.346000+00:00",
+      "md5": "5ecfbf70e7ca2f592c71c5e5efc99f53",
+      "sha256": "50157bbf70dbb05fd463d118eb2e89f5fe38fb6fff5412a85cb680fa409ce93f",
+      "size": 2964297,
+      "full_name": "bioconda/bismark/3.2.0/linux-aarch64/bismark-3.2.0-hb05d258_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/linux-aarch64/bismark-3.2.0-hb05d258_0.conda",
+      "type": "conda",
+      "version": "3.2.0",
+      "ndownloads": 33,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/bismark-3.2.0-hfa8f182_0.conda",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "hfa8f182_0",
+        "build_number": 0,
+        "constrains": [
+          "__glibc >=2.17"
+        ],
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "bowtie2 >=2.5.5",
+          "hisat2",
+          "libgcc >=14",
+          "minimap2"
+        ],
+        "license": "GPL-3.0-only",
+        "license_family": "GPL3",
+        "platform": "linux",
+        "timestamp": 1794247552118
+      },
+      "upload_time": "2026-11-09 22:27:05.379000+00:00",
+      "md5": "d4a2da3bc8ab72b0e17253a1afcbd6d1",
+      "sha256": "3f2fc75ef3c7843e5077c6a7c6a0c06cc375919c4d9240bbb8d902af01a63f08",
+      "size": 3077732,
+      "full_name": "bioconda/bismark/3.2.0/linux-64/bismark-3.2.0-hfa8f182_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bismark-3.2.0-hfa8f182_0.conda",
+      "type": "conda",
+      "version": "3.2.0",
+      "ndownloads": 435,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-arm64/bismark-3.2.0-hfc06a8d_0.conda",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "arm64",
+        "target-triplet": "arm64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-arm64",
+        "arch": "arm64",
+        "build": "hfc06a8d_0",
+        "build_number": 0,
+        "constrains": [
+          "__osx >=11.0"
+        ],
+        "depends": [
+          "__osx >=11.0",
+          "bowtie2 >=2.5.5",
+          "hisat2",
+          "minimap2"
+        ],
+        "license": "GPL-3.0-only",
+        "license_family": "GPL3",
+        "platform": "osx",
+        "timestamp": 1794246954293
+      },
+      "upload_time": "2026-11-09 22:28:11.342000+00:00",
+      "md5": "2b1d319095043ca2adde408e4431d31f",
+      "sha256": "321562661fe4055d104164c6f74deafab3a8f42c5010647db58541ea6646d27a",
+      "size": 2793866,
+      "full_name": "bioconda/bismark/3.2.0/osx-arm64/bismark-3.2.0-hfc06a8d_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/osx-arm64/bismark-3.2.0-hfc06a8d_0.conda",
+      "type": "conda",
+      "version": "3.2.0",
+      "ndownloads": 44,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-aarch64/bismark-3.3.0-hb05d258_0.conda",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "aarch64",
+        "target-triplet": "aarch64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-aarch64",
+        "arch": "aarch64",
+        "build": "hb05d258_0",
+        "build_number": 0,
+        "constrains": [
+          "__glibc >=2.17"
+        ],
+        "depends": [
+          "bowtie2 >=2.5.5",
+          "bwa-mem3 >=0.16.0",
+          "hisat2",
+          "libgcc >=14",
+          "minimap2"
+        ],
+        "license": "GPL-3.0-only",
+        "license_family": "GPL3",
+        "platform": "linux",
+        "timestamp": 1795113704865
+      },
+      "upload_time": "2026-11-19 21:55:19.847000+00:00",
+      "md5": "5adb722263e0e8ee8f1c2f3d686f65bc",
+      "sha256": "63f80240d5f56ddaf5075cfb71e6fa5741ee9bbddb022b5f6674a51e53659913",
+      "size": 3049108,
+      "full_name": "bioconda/bismark/3.3.0/linux-aarch64/bismark-3.3.0-hb05d258_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/linux-aarch64/bismark-3.3.0-hb05d258_0.conda",
+      "type": "conda",
+      "version": "3.3.0",
+      "ndownloads": 30,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/bismark-3.3.0-hfa8f182_0.conda",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "hfa8f182_0",
+        "build_number": 0,
+        "constrains": [
+          "__glibc >=2.17"
+        ],
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "bowtie2 >=2.5.5",
+          "bwa-mem3 >=0.16.0",
+          "hisat2",
+          "libgcc >=14",
+          "minimap2"
+        ],
+        "license": "GPL-3.0-only",
+        "license_family": "GPL3",
+        "platform": "linux",
+        "timestamp": 1795114062250
+      },
+      "upload_time": "2026-11-19 21:55:22.480000+00:00",
+      "md5": "47b3c4e576b1910f28b7d6ad1a382f03",
+      "sha256": "90434f95b67d1508adfa46148522022a0d0add196791b590637214f5e100035c",
+      "size": 3159420,
+      "full_name": "bioconda/bismark/3.3.0/linux-64/bismark-3.3.0-hfa8f182_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bismark-3.3.0-hfa8f182_0.conda",
+      "type": "conda",
+      "version": "3.3.0",
+      "ndownloads": 679,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-arm64/bismark-3.3.0-hfc06a8d_0.conda",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "arm64",
+        "target-triplet": "arm64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-arm64",
+        "arch": "arm64",
+        "build": "hfc06a8d_0",
+        "build_number": 0,
+        "constrains": [
+          "__osx >=11.0"
+        ],
+        "depends": [
+          "__osx >=11.0",
+          "bowtie2 >=2.5.5",
+          "bwa-mem3 >=0.16.0",
+          "hisat2",
+          "minimap2"
+        ],
+        "license": "GPL-3.0-only",
+        "license_family": "GPL3",
+        "platform": "osx",
+        "timestamp": 1795113483830
+      },
+      "upload_time": "2026-11-19 21:58:16.519000+00:00",
+      "md5": "cd76f103e581eeb0c29051230789e7c8",
+      "sha256": "beba630be30f7909ba69c273c6f9fb0aa1d95c75f3c17b24085be276baec1548",
+      "size": 2867525,
+      "full_name": "bioconda/bismark/3.3.0/osx-arm64/bismark-3.3.0-hfc06a8d_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/osx-arm64/bismark-3.3.0-hfc06a8d_0.conda",
+      "type": "conda",
+      "version": "3.3.0",
+      "ndownloads": 24,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-aarch64/bismark-3.4.0-hb05d258_0.conda",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "aarch64",
+        "target-triplet": "aarch64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-aarch64",
+        "arch": "aarch64",
+        "build": "hb05d258_0",
+        "build_number": 0,
+        "constrains": [
+          "__glibc >=2.17"
+        ],
+        "depends": [
+          "bowtie2 >=2.5.5",
+          "bwa-mem3 >=0.16.0",
+          "hisat2",
+          "libgcc >=14",
+          "minimap2"
+        ],
+        "license": "GPL-3.0-only",
+        "license_family": "GPL3",
+        "platform": "linux",
+        "timestamp": 1795303912286
+      },
+      "upload_time": "2026-11-22 00:29:52.091000+00:00",
+      "md5": "5488397761bdd89ae2768e7488055b31",
+      "sha256": "0660caf77bb66591eb7aee5493d8db17ad0e3ac35a2fdcb59062cb5c111ae3fe",
+      "size": 3076965,
+      "full_name": "bioconda/bismark/3.4.0/linux-aarch64/bismark-3.4.0-hb05d258_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/linux-aarch64/bismark-3.4.0-hb05d258_0.conda",
+      "type": "conda",
+      "version": "3.4.0",
+      "ndownloads": 27,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/bismark-3.4.0-hfa8f182_0.conda",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "hfa8f182_0",
+        "build_number": 0,
+        "constrains": [
+          "__glibc >=2.17"
+        ],
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "bowtie2 >=2.5.5",
+          "bwa-mem3 >=0.16.0",
+          "hisat2",
+          "libgcc >=14",
+          "minimap2"
+        ],
+        "license": "GPL-3.0-only",
+        "license_family": "GPL3",
+        "platform": "linux",
+        "timestamp": 1795304202552
+      },
+      "upload_time": "2026-11-22 00:30:12.778000+00:00",
+      "md5": "70b1840f3619f509bfe6606e5d48105d",
+      "sha256": "f7747cdeffc35de33dbaa972fb73a05eed79500a72c1a8664e193ed56f5b41f7",
+      "size": 3187319,
+      "full_name": "bioconda/bismark/3.4.0/linux-64/bismark-3.4.0-hfa8f182_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bismark-3.4.0-hfa8f182_0.conda",
+      "type": "conda",
+      "version": "3.4.0",
+      "ndownloads": 296,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-arm64/bismark-3.4.0-hfc06a8d_0.conda",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "arm64",
+        "target-triplet": "arm64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-arm64",
+        "arch": "arm64",
+        "build": "hfc06a8d_0",
+        "build_number": 0,
+        "constrains": [
+          "__osx >=11.0"
+        ],
+        "depends": [
+          "__osx >=11.0",
+          "bowtie2 >=2.5.5",
+          "bwa-mem3 >=0.16.0",
+          "hisat2",
+          "minimap2"
+        ],
+        "license": "GPL-3.0-only",
+        "license_family": "GPL3",
+        "platform": "osx",
+        "timestamp": 1795303700129
+      },
+      "upload_time": "2026-11-22 00:34:16.970000+00:00",
+      "md5": "d57482e5590430bdf3b0d3793a372671",
+      "sha256": "ce5d5797e6de6132b140123bee13e3d4bc4506e71225a17a8440440fe46e8245",
+      "size": 2894311,
+      "full_name": "bioconda/bismark/3.4.0/osx-arm64/bismark-3.4.0-hfc06a8d_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/osx-arm64/bismark-3.4.0-hfc06a8d_0.conda",
+      "type": "conda",
+      "version": "3.4.0",
+      "ndownloads": 25,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-aarch64/bismark-3.5.0-hb05d258_0.conda",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "aarch64",
+        "target-triplet": "aarch64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-aarch64",
+        "arch": "aarch64",
+        "build": "hb05d258_0",
+        "build_number": 0,
+        "constrains": [
+          "__glibc >=2.17"
+        ],
+        "depends": [
+          "bowtie2 >=2.5.5",
+          "bwa-mem3 >=0.16.0",
+          "hisat2",
+          "libgcc >=14",
+          "minimap2"
+        ],
+        "license": "GPL-3.0-only",
+        "license_family": "GPL3",
+        "platform": "linux",
+        "timestamp": 1795709953739
+      },
+      "upload_time": "2026-11-26 22:03:11.228000+00:00",
+      "md5": "4507d86fd28ca9a7e8ad7a82c9cdfdeb",
+      "sha256": "994fe365d1896b4fc30309eb91a0ec9f6e64526159a8d5b362ba2ee1fe13bb92",
+      "size": 3071767,
+      "full_name": "bioconda/bismark/3.5.0/linux-aarch64/bismark-3.5.0-hb05d258_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/linux-aarch64/bismark-3.5.0-hb05d258_0.conda",
+      "type": "conda",
+      "version": "3.5.0",
+      "ndownloads": 4,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-arm64/bismark-3.5.0-hfc06a8d_0.conda",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "arm64",
+        "target-triplet": "arm64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-arm64",
+        "arch": "arm64",
+        "build": "hfc06a8d_0",
+        "build_number": 0,
+        "constrains": [
+          "__osx >=11.0"
+        ],
+        "depends": [
+          "__osx >=11.0",
+          "bowtie2 >=2.5.5",
+          "bwa-mem3 >=0.16.0",
+          "hisat2",
+          "minimap2"
+        ],
+        "license": "GPL-3.0-only",
+        "license_family": "GPL3",
+        "platform": "osx",
+        "timestamp": 1795709821508
+      },
+      "upload_time": "2026-11-26 22:03:51.630000+00:00",
+      "md5": "39cfc644634668103ff72127899cee37",
+      "sha256": "c64a3eedf8390577f7a97d8a1b29677f980501573f6b7d91bbfad1cbbc52d6ef",
+      "size": 2892666,
+      "full_name": "bioconda/bismark/3.5.0/osx-arm64/bismark-3.5.0-hfc06a8d_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/osx-arm64/bismark-3.5.0-hfc06a8d_0.conda",
+      "type": "conda",
+      "version": "3.5.0",
+      "ndownloads": 4,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/bismark-3.5.0-hfa8f182_0.conda",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "hfa8f182_0",
+        "build_number": 0,
+        "constrains": [
+          "__glibc >=2.17"
+        ],
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "bowtie2 >=2.5.5",
+          "bwa-mem3 >=0.16.0",
+          "hisat2",
+          "libgcc >=14",
+          "minimap2"
+        ],
+        "license": "GPL-3.0-only",
+        "license_family": "GPL3",
+        "platform": "linux",
+        "timestamp": 1795710320842
+      },
+      "upload_time": "2026-11-26 22:04:03.379000+00:00",
+      "md5": "d61a682bd69e5da6209da98af8c3b4cd",
+      "sha256": "94aebc4942944ad4b59dabcd744fa9bb47e1eec57a5dcf7bb147d0baf2217db6",
+      "size": 3185996,
+      "full_name": "bioconda/bismark/3.5.0/linux-64/bismark-3.5.0-hfa8f182_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bismark-3.5.0-hfa8f182_0.conda",
+      "type": "conda",
+      "version": "3.5.0",
+      "ndownloads": 4,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-aarch64/bismark-3.6.0-hb05d258_0.conda",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "aarch64",
+        "target-triplet": "aarch64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-aarch64",
+        "arch": "aarch64",
+        "build": "hb05d258_0",
+        "build_number": 0,
+        "constrains": [
+          "__glibc >=2.17"
+        ],
+        "depends": [
+          "bowtie2 >=2.5.5",
+          "bwa-mem3 >=0.16.0",
+          "hisat2",
+          "libgcc >=14",
+          "minimap2"
+        ],
+        "license": "GPL-3.0-only",
+        "license_family": "GPL3",
+        "platform": "linux",
+        "timestamp": 1795981678164
+      },
+      "upload_time": "2026-11-29 20:39:53.595000+00:00",
+      "md5": "f2455f553de5a764d9f1df2301520ce5",
+      "sha256": "83f033877187e4e6d2f68a9f36e2aef7041cc08be727a2559dcc5ea3a3213ddb",
+      "size": 3112554,
+      "full_name": "bioconda/bismark/3.6.0/linux-aarch64/bismark-3.6.0-hb05d258_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/linux-aarch64/bismark-3.6.0-hb05d258_0.conda",
+      "type": "conda",
+      "version": "3.6.0",
+      "ndownloads": 4,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/bismark-3.6.0-hfa8f182_0.conda",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "hfa8f182_0",
+        "build_number": 0,
+        "constrains": [
+          "__glibc >=2.17"
+        ],
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "bowtie2 >=2.5.5",
+          "bwa-mem3 >=0.16.0",
+          "hisat2",
+          "libgcc >=14",
+          "minimap2"
+        ],
+        "license": "GPL-3.0-only",
+        "license_family": "GPL3",
+        "platform": "linux",
+        "timestamp": 1795981931933
+      },
+      "upload_time": "2026-11-29 20:40:09.258000+00:00",
+      "md5": "7c8c72f171374b59d89258ba6cb9d8ae",
+      "sha256": "571d88455880f278bb6f00b3075b0be2d6f156beee6b0012482e2632cf5f08c1",
+      "size": 3229670,
+      "full_name": "bioconda/bismark/3.6.0/linux-64/bismark-3.6.0-hfa8f182_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bismark-3.6.0-hfa8f182_0.conda",
+      "type": "conda",
+      "version": "3.6.0",
+      "ndownloads": 4,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-arm64/bismark-3.6.0-hfc06a8d_0.conda",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "arm64",
+        "target-triplet": "arm64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-arm64",
+        "arch": "arm64",
+        "build": "hfc06a8d_0",
+        "build_number": 0,
+        "constrains": [
+          "__osx >=11.0"
+        ],
+        "depends": [
+          "__osx >=11.0",
+          "bowtie2 >=2.5.5",
+          "bwa-mem3 >=0.16.0",
+          "hisat2",
+          "minimap2"
+        ],
+        "license": "GPL-3.0-only",
+        "license_family": "GPL3",
+        "platform": "osx",
+        "timestamp": 1795981500069
+      },
+      "upload_time": "2026-11-29 20:41:52.292000+00:00",
+      "md5": "9fbac2faf65fa5b7e3de3ee99e9b8faa",
+      "sha256": "745ff5ffa3eb518842be279848aeb572db101a3f8630a4fcde8c4db84248c478",
+      "size": 2931561,
+      "full_name": "bioconda/bismark/3.6.0/osx-arm64/bismark-3.6.0-hfc06a8d_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/osx-arm64/bismark-3.6.0-hfc06a8d_0.conda",
+      "type": "conda",
+      "version": "3.6.0",
+      "ndownloads": 4,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1824 @@
+{
+  "name": "epa-ng",
+  "id": "5c2fda19036b861db69a23fe",
+  "package_types": [
+    "conda"
+  ],
+  "summary": "Massively parallel phylogenetic placement of genetic sequences",
+  "description": "",
+  "home": "https://github.com/Pbdas/epa-ng",
+  "public": true,
+  "access": "public",
+  "owner": {
+    "company": "",
+    "location": "",
+    "login": "bioconda",
+    "name": "bioconda",
+    "url": "",
+    "description": "Bioconda is a distribution of bioinformatics software realized as a channel for the versatile Conda package manager.",
+    "created_at": "2015-09-11 22:59:20.880000+00:00",
+    "user_type": "org"
+  },
+  "full_name": "bioconda/epa-ng",
+  "url": "http://api.anaconda.org/packages/bioconda/epa-ng",
+  "html_url": "http://anaconda.org/bioconda/epa-ng",
+  "versions": [
+    "0.3.3",
+    "0.3.4",
+    "0.3.5",
+    "0.3.6",
+    "0.3.8"
+  ],
+  "latest_version": "0.3.8",
+  "platforms": {
+    "linux-64": "0.3.8",
+    "osx-64": "0.3.8",
+    "linux-aarch64": "0.3.8",
+    "osx-arm64": "0.3.8"
+  },
+  "conda_platforms": [
+    "linux-64",
+    "linux-aarch64",
+    "osx-64",
+    "osx-arm64"
+  ],
+  "revision": 19,
+  "license": "GNU Affero General Public License v3.0",
+  "license_url": null,
+  "dev_url": null,
+  "doc_url": null,
+  "source_git_url": null,
+  "source_git_tag": null,
+  "app_entry": {},
+  "app_type": {},
+  "app_summary": {},
+  "builds": [
+    "he860b03_2",
+    "h5c9b4e4_0",
+    "he513fc3_0",
+    "ha276ee6_2",
+    "hf7ba07b_4",
+    "h077b44d_5",
+    "hd03093a_2",
+    "h08ad1d3_3",
+    "h7475705_0",
+    "hdcf5f25_4",
+    "h2dec4b4_0",
+    "he860b03_0",
+    "he136a0b_6",
+    "he136a0b_5",
+    "h5c9b4e4_1",
+    "h9a82719_1",
+    "h077b44d_6",
+    "he136a0b_7",
+    "h5c9b4e4_2",
+    "h1e84f2d_7",
+    "h87af4ef_1",
+    "hd03093a_3",
+    "h158e17b_7",
+    "h077b44d_7",
+    "h1e84f2d_6",
+    "he860b03_1"
+  ],
+  "ndownloads": 91461,
+  "releases": [
+    {
+      "version": "0.3.3",
+      "distributions": [],
+      "full_name": "bioconda/epa-ng/0.3.3"
+    },
+    {
+      "version": "0.3.4",
+      "distributions": [],
+      "full_name": "bioconda/epa-ng/0.3.4"
+    },
+    {
+      "version": "0.3.5",
+      "distributions": [],
+      "full_name": "bioconda/epa-ng/0.3.5"
+    },
+    {
+      "version": "0.3.6",
+      "distributions": [],
+      "full_name": "bioconda/epa-ng/0.3.6"
+    },
+    {
+      "version": "0.3.8",
+      "distributions": [],
+      "full_name": "bioconda/epa-ng/0.3.8"
+    }
+  ],
+  "watchers": 1,
+  "upvoted": 0,
+  "created_at": "2019-01-04 22:11:37.081000+00:00",
+  "modified_at": "2025-12-04 01:39:53.465000+00:00",
+  "files": [
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libcxx",
+            "specs": [
+              [
+                ">=",
+                "4.0.1"
+              ]
+            ]
+          },
+          {
+            "name": "llvm-openmp",
+            "specs": []
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/epa-ng-0.3.5-h5c9b4e4_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GNU Affero General Public License v3.0",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "libcxx >=4.0.1",
+          "llvm-openmp",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h5c9b4e4_0",
+        "timestamp": 1551377744835,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2019-02-28 18:15:58.993000+00:00",
+      "md5": "6a5948940d8b2e9e7c7c49be02a28e84",
+      "sha256": "",
+      "size": 1304534,
+      "full_name": "bioconda/epa-ng/0.3.5/osx-64/epa-ng-0.3.5-h5c9b4e4_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/epa-ng-0.3.5-h5c9b4e4_0.tar.bz2",
+      "type": "conda",
+      "version": "0.3.5",
+      "ndownloads": 5406,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libcxx",
+            "specs": [
+              [
+                ">=",
+                "4.0.1"
+              ]
+            ]
+          },
+          {
+            "name": "llvm-openmp",
+            "specs": []
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/epa-ng-0.3.4-h5c9b4e4_2.tar.bz2",
+      "attrs": {
+        "build_number": 2,
+        "license": "GNU Affero General Public License v3.0",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "libcxx >=4.0.1",
+          "llvm-openmp",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h5c9b4e4_2",
+        "timestamp": 1548615245389,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2019-01-27 18:54:20.527000+00:00",
+      "md5": "f13cb8b06a8cac668f9e3b7ad8b93a3d",
+      "sha256": "",
+      "size": 1261623,
+      "full_name": "bioconda/epa-ng/0.3.4/osx-64/epa-ng-0.3.4-h5c9b4e4_2.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/epa-ng-0.3.4-h5c9b4e4_2.tar.bz2",
+      "type": "conda",
+      "version": "0.3.4",
+      "ndownloads": 4801,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "7.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "libstdcxx-ng",
+            "specs": [
+              [
+                ">=",
+                "7.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/epa-ng-0.3.4-he860b03_2.tar.bz2",
+      "attrs": {
+        "build_number": 2,
+        "license": "GNU Affero General Public License v3.0",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=7.3.0",
+          "libstdcxx-ng >=7.3.0",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "he860b03_2",
+        "timestamp": 1548615356417,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2019-01-27 18:57:31.423000+00:00",
+      "md5": "512bdb42a3a6bcbc05cc14c8a38fcc60",
+      "sha256": "",
+      "size": 1296330,
+      "full_name": "bioconda/epa-ng/0.3.4/linux-64/epa-ng-0.3.4-he860b03_2.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/epa-ng-0.3.4-he860b03_2.tar.bz2",
+      "type": "conda",
+      "version": "0.3.4",
+      "ndownloads": 1025,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "7.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "libstdcxx-ng",
+            "specs": [
+              [
+                ">=",
+                "7.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/epa-ng-0.3.3-he860b03_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GNU Affero General Public License v3.0",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=7.3.0",
+          "libstdcxx-ng >=7.3.0",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "he860b03_0",
+        "timestamp": 1546639963252,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2019-01-04 22:14:11.706000+00:00",
+      "md5": "888f368e00e6dcac84caa290a67b67bf",
+      "sha256": "",
+      "size": 1296545,
+      "full_name": "bioconda/epa-ng/0.3.3/linux-64/epa-ng-0.3.3-he860b03_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/epa-ng-0.3.3-he860b03_0.tar.bz2",
+      "type": "conda",
+      "version": "0.3.3",
+      "ndownloads": 553,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libcxx",
+            "specs": [
+              [
+                ">=",
+                "4.0.1"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/epa-ng-0.3.3-h5c9b4e4_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GNU Affero General Public License v3.0",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "libcxx >=4.0.1",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h5c9b4e4_0",
+        "timestamp": 1546639883022,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2019-01-04 22:11:38.333000+00:00",
+      "md5": "1281c3c98130a88190ca5d691f8ddf1d",
+      "sha256": "",
+      "size": 1246803,
+      "full_name": "bioconda/epa-ng/0.3.3/osx-64/epa-ng-0.3.3-h5c9b4e4_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/epa-ng-0.3.3-h5c9b4e4_0.tar.bz2",
+      "type": "conda",
+      "version": "0.3.3",
+      "ndownloads": 4847,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "7.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "libstdcxx-ng",
+            "specs": [
+              [
+                ">=",
+                "7.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/epa-ng-0.3.4-he860b03_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GNU Affero General Public License v3.0",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=7.3.0",
+          "libstdcxx-ng >=7.3.0",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "he860b03_0",
+        "timestamp": 1547161523880,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2019-01-10 23:06:55.337000+00:00",
+      "md5": "e2ca14336d88da69f028b9ac73432f69",
+      "sha256": "",
+      "size": 1295040,
+      "full_name": "bioconda/epa-ng/0.3.4/linux-64/epa-ng-0.3.4-he860b03_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/epa-ng-0.3.4-he860b03_0.tar.bz2",
+      "type": "conda",
+      "version": "0.3.4",
+      "ndownloads": 789,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libcxx",
+            "specs": [
+              [
+                ">=",
+                "4.0.1"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/epa-ng-0.3.4-h5c9b4e4_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GNU Affero General Public License v3.0",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "libcxx >=4.0.1",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h5c9b4e4_0",
+        "timestamp": 1547161561285,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2019-01-10 23:06:17.138000+00:00",
+      "md5": "ce8b50f327baded3b98272893e171447",
+      "sha256": "",
+      "size": 1248783,
+      "full_name": "bioconda/epa-ng/0.3.4/osx-64/epa-ng-0.3.4-h5c9b4e4_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/epa-ng-0.3.4-h5c9b4e4_0.tar.bz2",
+      "type": "conda",
+      "version": "0.3.4",
+      "ndownloads": 218,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libcxx",
+            "specs": [
+              [
+                ">=",
+                "4.0.1"
+              ]
+            ]
+          },
+          {
+            "name": "llvm-openmp",
+            "specs": []
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/epa-ng-0.3.4-h5c9b4e4_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "GNU Affero General Public License v3.0",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "libcxx >=4.0.1",
+          "llvm-openmp",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h5c9b4e4_1",
+        "timestamp": 1548341025061,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2019-01-24 14:44:00.949000+00:00",
+      "md5": "d372e979ce70ffe2a0c449b5053e02bc",
+      "sha256": "",
+      "size": 1248921,
+      "full_name": "bioconda/epa-ng/0.3.4/osx-64/epa-ng-0.3.4-h5c9b4e4_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/epa-ng-0.3.4-h5c9b4e4_1.tar.bz2",
+      "type": "conda",
+      "version": "0.3.4",
+      "ndownloads": 231,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "7.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "libstdcxx-ng",
+            "specs": [
+              [
+                ">=",
+                "7.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/epa-ng-0.3.4-he860b03_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "GNU Affero General Public License v3.0",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=7.3.0",
+          "libstdcxx-ng >=7.3.0",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "he860b03_1",
+        "timestamp": 1548341137914,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2019-01-24 14:47:14.799000+00:00",
+      "md5": "861426a63b8ad59ed3e8ffb604855c8a",
+      "sha256": "",
+      "size": 1296374,
+      "full_name": "bioconda/epa-ng/0.3.4/linux-64/epa-ng-0.3.4-he860b03_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/epa-ng-0.3.4-he860b03_1.tar.bz2",
+      "type": "conda",
+      "version": "0.3.4",
+      "ndownloads": 521,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "7.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "libstdcxx-ng",
+            "specs": [
+              [
+                ">=",
+                "7.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/epa-ng-0.3.5-he860b03_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GNU Affero General Public License v3.0",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=7.3.0",
+          "libstdcxx-ng >=7.3.0",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "he860b03_0",
+        "timestamp": 1551377638475,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2019-02-28 18:15:27.620000+00:00",
+      "md5": "9f487defee7ec857874a129d361155bd",
+      "sha256": "",
+      "size": 1340300,
+      "full_name": "bioconda/epa-ng/0.3.5/linux-64/epa-ng-0.3.5-he860b03_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/epa-ng-0.3.5-he860b03_0.tar.bz2",
+      "type": "conda",
+      "version": "0.3.5",
+      "ndownloads": 3530,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "7.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "libstdcxx-ng",
+            "specs": [
+              [
+                ">=",
+                "7.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/epa-ng-0.3.6-he513fc3_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GNU Affero General Public License v3.0",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=7.3.0",
+          "libstdcxx-ng >=7.3.0",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "he513fc3_0",
+        "timestamp": 1571688066423,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2019-10-21 20:03:03.465000+00:00",
+      "md5": "c727a47ae1e52a6143b832b679437768",
+      "sha256": "",
+      "size": 1387812,
+      "full_name": "bioconda/epa-ng/0.3.6/linux-64/epa-ng-0.3.6-he513fc3_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/epa-ng-0.3.6-he513fc3_0.tar.bz2",
+      "type": "conda",
+      "version": "0.3.6",
+      "ndownloads": 4511,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libcxx",
+            "specs": [
+              [
+                ">=",
+                "4.0.1"
+              ]
+            ]
+          },
+          {
+            "name": "llvm-openmp",
+            "specs": [
+              [
+                ">=",
+                "8.0.1"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/epa-ng-0.3.6-h2dec4b4_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GNU Affero General Public License v3.0",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "libcxx >=4.0.1",
+          "llvm-openmp >=8.0.1",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h2dec4b4_0",
+        "timestamp": 1571688454872,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2019-10-21 20:07:58.188000+00:00",
+      "md5": "8311e2303d60a8c0dc93bfe357b4ef46",
+      "sha256": "",
+      "size": 1360179,
+      "full_name": "bioconda/epa-ng/0.3.6/osx-64/epa-ng-0.3.6-h2dec4b4_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/epa-ng-0.3.6-h2dec4b4_0.tar.bz2",
+      "type": "conda",
+      "version": "0.3.6",
+      "ndownloads": 5066,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "7.5.0"
+              ]
+            ]
+          },
+          {
+            "name": "libstdcxx-ng",
+            "specs": [
+              [
+                ">=",
+                "7.5.0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/epa-ng-0.3.8-he513fc3_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GNU Affero General Public License v3.0",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=7.5.0",
+          "libstdcxx-ng >=7.5.0",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "he513fc3_0",
+        "timestamp": 1598462017212,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2020-09-16 08:29:05.661000+00:00",
+      "md5": "307c959dd851b7903d05ff3d82492175",
+      "sha256": "",
+      "size": 1403106,
+      "full_name": "bioconda/epa-ng/0.3.8/linux-64/epa-ng-0.3.8-he513fc3_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/epa-ng-0.3.8-he513fc3_0.tar.bz2",
+      "type": "conda",
+      "version": "0.3.8",
+      "ndownloads": 1402,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libcxx",
+            "specs": [
+              [
+                ">=",
+                "9.0.1"
+              ]
+            ]
+          },
+          {
+            "name": "llvm-openmp",
+            "specs": [
+              [
+                ">=",
+                "10.0.1"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/epa-ng-0.3.8-h7475705_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GNU Affero General Public License v3.0",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "libcxx >=9.0.1",
+          "llvm-openmp >=10.0.1",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h7475705_0",
+        "timestamp": 1598462846855,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2020-09-16 08:29:07.824000+00:00",
+      "md5": "d23c6e2c8a35b1109d319fe3439c5ab3",
+      "sha256": "",
+      "size": 1402625,
+      "full_name": "bioconda/epa-ng/0.3.8/osx-64/epa-ng-0.3.8-h7475705_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/epa-ng-0.3.8-h7475705_0.tar.bz2",
+      "type": "conda",
+      "version": "0.3.8",
+      "ndownloads": 802,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libcxx",
+            "specs": [
+              [
+                ">=",
+                "11.1.0"
+              ]
+            ]
+          },
+          {
+            "name": "llvm-openmp",
+            "specs": [
+              [
+                ">=",
+                "11.1.0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/epa-ng-0.3.8-h87af4ef_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "GNU Affero General Public License v3.0",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "libcxx >=11.1.0",
+          "llvm-openmp >=11.1.0",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h87af4ef_1",
+        "timestamp": 1616747202082,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2021-03-26 08:27:18.334000+00:00",
+      "md5": "51310e064e9c733c6c7dc0dcdfa1209c",
+      "sha256": "",
+      "size": 1387128,
+      "full_name": "bioconda/epa-ng/0.3.8/osx-64/epa-ng-0.3.8-h87af4ef_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/epa-ng-0.3.8-h87af4ef_1.tar.bz2",
+      "type": "conda",
+      "version": "0.3.8",
+      "ndownloads": 1263,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "9.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "libstdcxx-ng",
+            "specs": [
+              [
+                ">=",
+                "9.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/epa-ng-0.3.8-h9a82719_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "GNU Affero General Public License v3.0",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=9.3.0",
+          "libstdcxx-ng >=9.3.0",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "h9a82719_1",
+        "timestamp": 1616866095589,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2021-03-27 17:31:03.035000+00:00",
+      "md5": "46ee21941e014a77da603d3d4cee1710",
+      "sha256": "",
+      "size": 1479098,
+      "full_name": "bioconda/epa-ng/0.3.8/linux-64/epa-ng-0.3.8-h9a82719_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/epa-ng-0.3.8-h9a82719_1.tar.bz2",
+      "type": "conda",
+      "version": "0.3.8",
+      "ndownloads": 3583,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libcxx",
+            "specs": [
+              [
+                ">=",
+                "12.0.1"
+              ]
+            ]
+          },
+          {
+            "name": "libzlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "llvm-openmp",
+            "specs": [
+              [
+                ">=",
+                "12.0.1"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/epa-ng-0.3.8-ha276ee6_2.tar.bz2",
+      "attrs": {
+        "build_number": 2,
+        "license": "GNU Affero General Public License v3.0",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "libcxx >=12.0.1",
+          "libzlib >=1.2.11,<1.3.0a0",
+          "llvm-openmp >=12.0.1",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "ha276ee6_2",
+        "timestamp": 1646261617423,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2022-03-02 22:54:34.180000+00:00",
+      "md5": "74f4114d7afab43d5f9ddcd8bf31d040",
+      "sha256": "",
+      "size": 1432116,
+      "full_name": "bioconda/epa-ng/0.3.8/osx-64/epa-ng-0.3.8-ha276ee6_2.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/epa-ng-0.3.8-ha276ee6_2.tar.bz2",
+      "type": "conda",
+      "version": "0.3.8",
+      "ndownloads": 1724,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "libgcc-ng",
+            "specs": [
+              [
+                ">=",
+                "10.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "libstdcxx-ng",
+            "specs": [
+              [
+                ">=",
+                "10.3.0"
+              ]
+            ]
+          },
+          {
+            "name": "libzlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          },
+          {
+            "name": "zlib",
+            "specs": [
+              [
+                ">=",
+                "1.2.11,<1.3.0a0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/epa-ng-0.3.8-hd03093a_2.tar.bz2",
+      "attrs": {
+        "build_number": 2,
+        "license": "GNU Affero General Public License v3.0",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=10.3.0",
+          "libstdcxx-ng >=10.3.0",
+          "libzlib >=1.2.11,<1.3.0a0",
+          "zlib >=1.2.11,<1.3.0a0"
+        ],
+        "build": "hd03093a_2",
+        "timestamp": 1646261468172,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2022-03-02 22:56:56.972000+00:00",
+      "md5": "5cee043619ea7e9e0423a048e088e6fe",
+      "sha256": "",
+      "size": 1482572,
+      "full_name": "bioconda/epa-ng/0.3.8/linux-64/epa-ng-0.3.8-hd03093a_2.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/epa-ng-0.3.8-hd03093a_2.tar.bz2",
+      "type": "conda",
+      "version": "0.3.8",
+      "ndownloads": 12793,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "osx-64/epa-ng-0.3.8-h08ad1d3_3.tar.bz2",
+      "attrs": {
+        "build_number": 3,
+        "license": "GNU Affero General Public License v3.0",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "libcxx >=14.0.6",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "llvm-openmp >=14.0.6",
+          "zlib >=1.2.13,<1.3.0a0"
+        ],
+        "build": "h08ad1d3_3",
+        "timestamp": 1683811862292,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2023-05-11 13:31:37.492000+00:00",
+      "md5": "6208b7b83e99bc6f30d7913bdaf33e5a",
+      "sha256": "",
+      "size": 1461248,
+      "full_name": "bioconda/epa-ng/0.3.8/osx-64/epa-ng-0.3.8-h08ad1d3_3.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/epa-ng-0.3.8-h08ad1d3_3.tar.bz2",
+      "type": "conda",
+      "version": "0.3.8",
+      "ndownloads": 170,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "linux-64/epa-ng-0.3.8-hd03093a_3.tar.bz2",
+      "attrs": {
+        "build_number": 3,
+        "license": "GNU Affero General Public License v3.0",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=12",
+          "libstdcxx-ng >=12",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "zlib >=1.2.13,<1.3.0a0"
+        ],
+        "build": "hd03093a_3",
+        "timestamp": 1684014210755,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2023-05-13 21:45:29.780000+00:00",
+      "md5": "a36c1491d3958a7b30818e93880f3f67",
+      "sha256": "",
+      "size": 1486656,
+      "full_name": "bioconda/epa-ng/0.3.8/linux-64/epa-ng-0.3.8-hd03093a_3.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/epa-ng-0.3.8-hd03093a_3.tar.bz2",
+      "type": "conda",
+      "version": "0.3.8",
+      "ndownloads": 305,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "linux-64/epa-ng-0.3.8-hdcf5f25_4.tar.bz2",
+      "attrs": {
+        "build_number": 4,
+        "license": "GNU Affero General Public License v3.0",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "libgcc-ng >=12",
+          "libstdcxx-ng >=12",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "zlib"
+        ],
+        "build": "hdcf5f25_4",
+        "timestamp": 1684194075837,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2023-05-15 23:43:47.376000+00:00",
+      "md5": "5f5509eb0ca8b45cfaf3c4a7738516f9",
+      "sha256": "",
+      "size": 1587669,
+      "full_name": "bioconda/epa-ng/0.3.8/linux-64/epa-ng-0.3.8-hdcf5f25_4.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/epa-ng-0.3.8-hdcf5f25_4.tar.bz2",
+      "type": "conda",
+      "version": "0.3.8",
+      "ndownloads": 14131,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "osx-64/epa-ng-0.3.8-hf7ba07b_4.tar.bz2",
+      "attrs": {
+        "build_number": 4,
+        "license": "GNU Affero General Public License v3.0",
+        "has_prefix": false,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "libcxx >=15.0.7",
+          "libzlib >=1.2.13,<1.3.0a0",
+          "llvm-openmp >=15.0.7",
+          "zlib"
+        ],
+        "build": "hf7ba07b_4",
+        "timestamp": 1684304154727,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2023-05-17 06:16:24.013000+00:00",
+      "md5": "65b55caf018e512e4bd439499e6d3658",
+      "sha256": "",
+      "size": 1449439,
+      "full_name": "bioconda/epa-ng/0.3.8/osx-64/epa-ng-0.3.8-hf7ba07b_4.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/epa-ng-0.3.8-hf7ba07b_4.tar.bz2",
+      "type": "conda",
+      "version": "0.3.8",
+      "ndownloads": 3839,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-64/epa-ng-0.3.8-he136a0b_5.tar.bz2",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "build": "he136a0b_5",
+        "build_number": 5,
+        "depends": [
+          "libcxx >=18",
+          "libzlib >=1.3.1,<2.0a0",
+          "llvm-openmp >=18.1.8",
+          "zlib"
+        ],
+        "license": "GNU Affero General Public License v3.0",
+        "platform": "osx",
+        "timestamp": 1734060834689
+      },
+      "upload_time": "2024-12-13 03:34:56.816000+00:00",
+      "md5": "3dedde7827d072653de617d58f3f2c51",
+      "sha256": "2b661ca4e29090650de1d82896fe5f1ce33787dfcbb06aaecef6b5c012028794",
+      "size": 1359849,
+      "full_name": "bioconda/epa-ng/0.3.8/osx-64/epa-ng-0.3.8-he136a0b_5.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/epa-ng-0.3.8-he136a0b_5.tar.bz2",
+      "type": "conda",
+      "version": "0.3.8",
+      "ndownloads": 281,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/epa-ng-0.3.8-h077b44d_5.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "h077b44d_5",
+        "build_number": 5,
+        "depends": [
+          "libgcc >=13",
+          "libstdcxx >=13",
+          "libzlib >=1.3.1,<2.0a0",
+          "zlib"
+        ],
+        "license": "GNU Affero General Public License v3.0",
+        "platform": "linux",
+        "timestamp": 1734064668045
+      },
+      "upload_time": "2024-12-13 04:38:35.486000+00:00",
+      "md5": "4a1671aa0aaea5847626d934b260ad70",
+      "sha256": "feb60c885251c4d40d159e4db3dc34498fcbbc2ae76ea7caade05f99cec42f13",
+      "size": 1572163,
+      "full_name": "bioconda/epa-ng/0.3.8/linux-64/epa-ng-0.3.8-h077b44d_5.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/epa-ng-0.3.8-h077b44d_5.tar.bz2",
+      "type": "conda",
+      "version": "0.3.8",
+      "ndownloads": 1493,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-aarch64/epa-ng-0.3.8-h1e84f2d_6.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "aarch64",
+        "target-triplet": "aarch64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-aarch64",
+        "arch": "aarch64",
+        "build": "h1e84f2d_6",
+        "build_number": 6,
+        "depends": [
+          "libgcc >=13",
+          "libstdcxx >=13",
+          "libzlib >=1.3.1,<2.0a0",
+          "zlib"
+        ],
+        "license": "GNU Affero General Public License v3.0",
+        "platform": "linux",
+        "timestamp": 1744289425623
+      },
+      "upload_time": "2025-04-10 21:10:41.117000+00:00",
+      "md5": "ede9e42524a54f703c8ba600352099f9",
+      "sha256": "2caa85da57a5b977fbe223b1971407890c48b1a119cfcbc93104dbb9d588162b",
+      "size": 1356363,
+      "full_name": "bioconda/epa-ng/0.3.8/linux-aarch64/epa-ng-0.3.8-h1e84f2d_6.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-aarch64/epa-ng-0.3.8-h1e84f2d_6.tar.bz2",
+      "type": "conda",
+      "version": "0.3.8",
+      "ndownloads": 104,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/epa-ng-0.3.8-h077b44d_6.tar.bz2",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "h077b44d_6",
+        "build_number": 6,
+        "depends": [
+          "libgcc >=13",
+          "libstdcxx >=13",
+          "libzlib >=1.3.1,<2.0a0",
+          "zlib"
+        ],
+        "license": "GNU Affero General Public License v3.0",
+        "platform": "linux",
+        "timestamp": 1744289454290
+      },
+      "upload_time": "2025-04-10 21:11:07.371000+00:00",
+      "md5": "dbb240c2f41436147cf32e6a1f7d216e",
+      "sha256": "ad0f1bf8b4ff93353ad839cd205c3d11db32e474f2105c7b4fdb6af10f626555",
+      "size": 1573803,
+      "full_name": "bioconda/epa-ng/0.3.8/linux-64/epa-ng-0.3.8-h077b44d_6.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/epa-ng-0.3.8-h077b44d_6.tar.bz2",
+      "type": "conda",
+      "version": "0.3.8",
+      "ndownloads": 3458,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-64/epa-ng-0.3.8-he136a0b_6.tar.bz2",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "build": "he136a0b_6",
+        "build_number": 6,
+        "depends": [
+          "libcxx >=18",
+          "libzlib >=1.3.1,<2.0a0",
+          "llvm-openmp >=18.1.8",
+          "zlib"
+        ],
+        "license": "GNU Affero General Public License v3.0",
+        "platform": "osx",
+        "timestamp": 1744290448878
+      },
+      "upload_time": "2025-04-10 21:14:19.461000+00:00",
+      "md5": "fd3e1b2b3a784463e6081972b9ad6dc2",
+      "sha256": "6a1916eeb243447727cb05e4260b578df7aa5d682d321e16c74c065e4992dd14",
+      "size": 1361418,
+      "full_name": "bioconda/epa-ng/0.3.8/osx-64/epa-ng-0.3.8-he136a0b_6.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/epa-ng-0.3.8-he136a0b_6.tar.bz2",
+      "type": "conda",
+      "version": "0.3.8",
+      "ndownloads": 524,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-aarch64/epa-ng-0.3.8-h1e84f2d_7.conda",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "aarch64",
+        "target-triplet": "aarch64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-aarch64",
+        "arch": "aarch64",
+        "build": "h1e84f2d_7",
+        "build_number": 7,
+        "depends": [
+          "libgcc >=13",
+          "libstdcxx >=13",
+          "libzlib >=1.3.1,<2.0a0",
+          "zlib"
+        ],
+        "license": "GNU Affero General Public License v3.0",
+        "platform": "linux",
+        "timestamp": 1764764108036
+      },
+      "upload_time": "2025-12-04 01:26:23.542000+00:00",
+      "md5": "058f7607171d106822966de018b41afb",
+      "sha256": "b52abf89ea8758cfe91cd42573fc1872b578f7e1cdbd585cc9e1edd91bc7b0d2",
+      "size": 1160868,
+      "full_name": "bioconda/epa-ng/0.3.8/linux-aarch64/epa-ng-0.3.8-h1e84f2d_7.conda",
+      "download_url": "//conda.anaconda.org/bioconda/linux-aarch64/epa-ng-0.3.8-h1e84f2d_7.conda",
+      "type": "conda",
+      "version": "0.3.8",
+      "ndownloads": 597,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "linux-64/epa-ng-0.3.8-h077b44d_7.conda",
+      "attrs": {
+        "operatingsystem": "linux",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-linux",
+        "has_prefix": false,
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "build": "h077b44d_7",
+        "build_number": 7,
+        "depends": [
+          "libgcc >=13",
+          "libstdcxx >=13",
+          "libzlib >=1.3.1,<2.0a0",
+          "zlib"
+        ],
+        "license": "GNU Affero General Public License v3.0",
+        "platform": "linux",
+        "timestamp": 1764764212292
+      },
+      "upload_time": "2025-12-04 01:27:30.956000+00:00",
+      "md5": "902a27c6547f05c46a35291e1564a762",
+      "sha256": "c448320e7590badadfefc53f33371b280f7bcb0bec29d91c19c49f42b8bec0d1",
+      "size": 1357899,
+      "full_name": "bioconda/epa-ng/0.3.8/linux-64/epa-ng-0.3.8-h077b44d_7.conda",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/epa-ng-0.3.8-h077b44d_7.conda",
+      "type": "conda",
+      "version": "0.3.8",
+      "ndownloads": 11542,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-64/epa-ng-0.3.8-he136a0b_7.conda",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "x86_64",
+        "target-triplet": "x86_64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "build": "he136a0b_7",
+        "build_number": 7,
+        "depends": [
+          "libcxx >=18",
+          "libzlib >=1.3.1,<2.0a0",
+          "llvm-openmp >=18.1.8",
+          "zlib"
+        ],
+        "license": "GNU Affero General Public License v3.0",
+        "platform": "osx",
+        "timestamp": 1764765301117
+      },
+      "upload_time": "2025-12-04 01:36:49.185000+00:00",
+      "md5": "4df0ae7a5a3ec54382037da74cc927b7",
+      "sha256": "7787a450338fffdf5fe3a611ab399afab5574cab215d302817afed933ff8c5d2",
+      "size": 1195913,
+      "full_name": "bioconda/epa-ng/0.3.8/osx-64/epa-ng-0.3.8-he136a0b_7.conda",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/epa-ng-0.3.8-he136a0b_7.conda",
+      "type": "conda",
+      "version": "0.3.8",
+      "ndownloads": 1573,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "osx-arm64/epa-ng-0.3.8-h158e17b_7.conda",
+      "attrs": {
+        "operatingsystem": "darwin",
+        "machine": "arm64",
+        "target-triplet": "arm64-any-darwin",
+        "has_prefix": false,
+        "subdir": "osx-arm64",
+        "arch": "arm64",
+        "build": "h158e17b_7",
+        "build_number": 7,
+        "depends": [
+          "libcxx >=18",
+          "libzlib >=1.3.1,<2.0a0",
+          "llvm-openmp >=18.1.8",
+          "zlib"
+        ],
+        "license": "GNU Affero General Public License v3.0",
+        "platform": "osx",
+        "timestamp": 1764764292971
+      },
+      "upload_time": "2025-12-04 01:39:52.909000+00:00",
+      "md5": "d9a867ae66fb8a352e2b1c4690ade21b",
+      "sha256": "f4019fe1cdb7f57d73e4042f3c4323cf1d05edee74b63610b6320548a60eda52",
+      "size": 1007871,
+      "full_name": "bioconda/epa-ng/0.3.8/osx-arm64/epa-ng-0.3.8-h158e17b_7.conda",
+      "download_url": "//conda.anaconda.org/bioconda/osx-arm64/epa-ng-0.3.8-h158e17b_7.conda",
+      "type": "conda",
+      "version": "0.3.8",
+      "ndownloads": 380,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    }
+  ]
+}

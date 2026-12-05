@@ -1,0 +1,2229 @@
+{
+  "name": "bwameth",
+  "id": "57d951c3a05b443483cc438b",
+  "package_types": [
+    "conda"
+  ],
+  "summary": "A fast and accurate aligner of BS-seq reads.",
+  "description": "",
+  "home": "https://github.com/brentp/bwa-meth",
+  "public": true,
+  "access": "public",
+  "owner": {
+    "company": "",
+    "location": "",
+    "login": "bioconda",
+    "name": "bioconda",
+    "url": "",
+    "description": "Bioconda is a distribution of bioinformatics software realized as a channel for the versatile Conda package manager.",
+    "created_at": "2015-09-11 22:59:20.880000+00:00",
+    "user_type": "org"
+  },
+  "full_name": "bioconda/bwameth",
+  "url": "http://api.anaconda.org/packages/bioconda/bwameth",
+  "html_url": "http://anaconda.org/bioconda/bwameth",
+  "versions": [
+    "0.2.0",
+    "0.2.1",
+    "0.2.2",
+    "0.2.3",
+    "0.2.4",
+    "0.2.5",
+    "0.2.6",
+    "0.2.7",
+    "0.2.8",
+    "0.2.9",
+    "0.2.10"
+  ],
+  "latest_version": "0.2.10",
+  "platforms": {
+    "linux-64": "0.2.1",
+    "osx-64": "0.2.1",
+    "noarch": "0.2.10"
+  },
+  "conda_platforms": [
+    "linux-64",
+    "noarch",
+    "osx-64"
+  ],
+  "revision": 26,
+  "license": "MIT",
+  "license_url": null,
+  "dev_url": "https://github.com/brentp/bwa-meth",
+  "doc_url": null,
+  "source_git_url": null,
+  "source_git_tag": null,
+  "app_entry": {},
+  "app_type": {},
+  "app_summary": {},
+  "builds": [
+    "py27_0",
+    "py27_1",
+    "pyh864c0ab_2",
+    "pyh3252c3a_4",
+    "pyh106432d_0",
+    "py_1",
+    "py34_0",
+    "pyh864c0ab_3",
+    "py35_0",
+    "pyh7e72e81_0",
+    "py35_1",
+    "py36_1",
+    "pyh7e72e81_1",
+    "pyh7cba7a3_0",
+    "py36_0",
+    "pyh5e36f6f_0"
+  ],
+  "ndownloads": 68533,
+  "releases": [
+    {
+      "version": "0.2.0",
+      "distributions": [],
+      "full_name": "bioconda/bwameth/0.2.0"
+    },
+    {
+      "version": "0.2.1",
+      "distributions": [],
+      "full_name": "bioconda/bwameth/0.2.1"
+    },
+    {
+      "version": "0.2.2",
+      "distributions": [],
+      "full_name": "bioconda/bwameth/0.2.2"
+    },
+    {
+      "version": "0.2.3",
+      "distributions": [],
+      "full_name": "bioconda/bwameth/0.2.3"
+    },
+    {
+      "version": "0.2.4",
+      "distributions": [],
+      "full_name": "bioconda/bwameth/0.2.4"
+    },
+    {
+      "version": "0.2.5",
+      "distributions": [],
+      "full_name": "bioconda/bwameth/0.2.5"
+    },
+    {
+      "version": "0.2.6",
+      "distributions": [],
+      "full_name": "bioconda/bwameth/0.2.6"
+    },
+    {
+      "version": "0.2.7",
+      "distributions": [],
+      "full_name": "bioconda/bwameth/0.2.7"
+    },
+    {
+      "version": "0.2.8",
+      "distributions": [],
+      "full_name": "bioconda/bwameth/0.2.8"
+    },
+    {
+      "version": "0.2.9",
+      "distributions": [],
+      "full_name": "bioconda/bwameth/0.2.9"
+    },
+    {
+      "version": "0.2.10",
+      "distributions": [],
+      "full_name": "bioconda/bwameth/0.2.10"
+    }
+  ],
+  "watchers": 1,
+  "upvoted": 0,
+  "created_at": "2016-09-14 13:33:55.356000+00:00",
+  "modified_at": "2026-09-13 22:05:58.749000+00:00",
+  "files": [
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "specs": [],
+            "name": "bwa"
+          },
+          {
+            "specs": [
+              [
+                "==",
+                "2.7"
+              ]
+            ],
+            "name": "python"
+          },
+          {
+            "specs": [],
+            "name": "samtools"
+          },
+          {
+            "specs": [
+              [
+                ">=",
+                "0.3.9"
+              ]
+            ],
+            "name": "toolshed"
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bwameth-0.2.0-py27_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "MIT",
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "bwa",
+          "python 2.7*",
+          "samtools",
+          "toolshed >=0.3.9"
+        ],
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "build": "py27_0"
+      },
+      "upload_time": "2016-09-14 14:02:39.150000+00:00",
+      "md5": "080d198e98291c0d406d376c5f7aba41",
+      "sha256": "",
+      "size": 18739,
+      "full_name": "bioconda/bwameth/0.2.0/linux-64/bwameth-0.2.0-py27_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwameth-0.2.0-py27_0.tar.bz2",
+      "type": "conda",
+      "version": "0.2.0",
+      "ndownloads": 828,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bwa",
+            "specs": []
+          },
+          {
+            "name": "python",
+            "specs": [
+              [
+                "==",
+                "3.5"
+              ]
+            ]
+          },
+          {
+            "name": "samtools",
+            "specs": []
+          },
+          {
+            "name": "toolshed",
+            "specs": [
+              [
+                ">=",
+                "0.3.9"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bwameth-0.2.0-py35_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "MIT",
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "bwa",
+          "python 3.5*",
+          "samtools",
+          "toolshed >=0.3.9"
+        ],
+        "build": "py35_0",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2016-09-14 14:02:42.906000+00:00",
+      "md5": "96f848da5dc020d12eac682ff3372067",
+      "sha256": "",
+      "size": 10641,
+      "full_name": "bioconda/bwameth/0.2.0/linux-64/bwameth-0.2.0-py35_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwameth-0.2.0-py35_0.tar.bz2",
+      "type": "conda",
+      "version": "0.2.0",
+      "ndownloads": 1015,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bwa",
+            "specs": []
+          },
+          {
+            "name": "python",
+            "specs": [
+              [
+                "==",
+                "3.4"
+              ]
+            ]
+          },
+          {
+            "name": "samtools",
+            "specs": []
+          },
+          {
+            "name": "toolshed",
+            "specs": [
+              [
+                ">=",
+                "0.3.9"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bwameth-0.2.0-py34_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "MIT",
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "bwa",
+          "python 3.4*",
+          "samtools",
+          "toolshed >=0.3.9"
+        ],
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "build": "py34_0"
+      },
+      "upload_time": "2016-09-14 14:02:40.943000+00:00",
+      "md5": "d586b2b1b5eafe9c7782537c5f0cbe13",
+      "sha256": "",
+      "size": 10666,
+      "full_name": "bioconda/bwameth/0.2.0/linux-64/bwameth-0.2.0-py34_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwameth-0.2.0-py34_0.tar.bz2",
+      "type": "conda",
+      "version": "0.2.0",
+      "ndownloads": 889,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "specs": [],
+            "name": "bwa"
+          },
+          {
+            "specs": [
+              [
+                "==",
+                "2.7"
+              ]
+            ],
+            "name": "python"
+          },
+          {
+            "specs": [],
+            "name": "samtools"
+          },
+          {
+            "specs": [
+              [
+                ">=",
+                "0.3.9"
+              ]
+            ],
+            "name": "toolshed"
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bwameth-0.2.0-py27_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "MIT",
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "bwa",
+          "python 2.7*",
+          "samtools",
+          "toolshed >=0.3.9"
+        ],
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "build": "py27_0"
+      },
+      "upload_time": "2016-09-14 14:05:14.216000+00:00",
+      "md5": "8bff13aa110a4be1a0a209c98196a792",
+      "sha256": "",
+      "size": 18647,
+      "full_name": "bioconda/bwameth/0.2.0/osx-64/bwameth-0.2.0-py27_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwameth-0.2.0-py27_0.tar.bz2",
+      "type": "conda",
+      "version": "0.2.0",
+      "ndownloads": 143,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bwa",
+            "specs": []
+          },
+          {
+            "name": "python",
+            "specs": [
+              [
+                "==",
+                "3.5"
+              ]
+            ]
+          },
+          {
+            "name": "samtools",
+            "specs": []
+          },
+          {
+            "name": "toolshed",
+            "specs": [
+              [
+                ">=",
+                "0.3.9"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bwameth-0.2.0-py35_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "MIT",
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "bwa",
+          "python 3.5*",
+          "samtools",
+          "toolshed >=0.3.9"
+        ],
+        "build": "py35_0",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2016-09-14 14:05:12.351000+00:00",
+      "md5": "416e8f66adc917b7334286ee5ab0ef30",
+      "sha256": "",
+      "size": 10566,
+      "full_name": "bioconda/bwameth/0.2.0/osx-64/bwameth-0.2.0-py35_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwameth-0.2.0-py35_0.tar.bz2",
+      "type": "conda",
+      "version": "0.2.0",
+      "ndownloads": 142,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "specs": [],
+            "name": "bwa"
+          },
+          {
+            "specs": [
+              [
+                "==",
+                "3.6"
+              ]
+            ],
+            "name": "python"
+          },
+          {
+            "specs": [],
+            "name": "samtools"
+          },
+          {
+            "specs": [
+              [
+                ">=",
+                "0.3.9"
+              ]
+            ],
+            "name": "toolshed"
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bwameth-0.2.0-py36_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "MIT",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "bwa",
+          "python 3.6*",
+          "samtools",
+          "toolshed >=0.3.9"
+        ],
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "build": "py36_0"
+      },
+      "upload_time": "2017-05-05 22:25:02.611000+00:00",
+      "md5": "b84cf486f670876c888b2d32753b9dae",
+      "sha256": "",
+      "size": 18218,
+      "full_name": "bioconda/bwameth/0.2.0/osx-64/bwameth-0.2.0-py36_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwameth-0.2.0-py36_0.tar.bz2",
+      "type": "conda",
+      "version": "0.2.0",
+      "ndownloads": 141,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bwa",
+            "specs": []
+          },
+          {
+            "name": "python",
+            "specs": [
+              [
+                "==",
+                "3.6"
+              ]
+            ]
+          },
+          {
+            "name": "samtools",
+            "specs": []
+          },
+          {
+            "name": "toolshed",
+            "specs": [
+              [
+                ">=",
+                "0.3.9"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bwameth-0.2.0-py36_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "MIT",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "bwa",
+          "python 3.6*",
+          "samtools",
+          "toolshed >=0.3.9"
+        ],
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "build": "py36_0"
+      },
+      "upload_time": "2017-05-06 12:26:50.812000+00:00",
+      "md5": "765a8512fb20f1af59b39c15a4156f96",
+      "sha256": "",
+      "size": 18580,
+      "full_name": "bioconda/bwameth/0.2.0/linux-64/bwameth-0.2.0-py36_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwameth-0.2.0-py36_0.tar.bz2",
+      "type": "conda",
+      "version": "0.2.0",
+      "ndownloads": 806,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bwa",
+            "specs": []
+          },
+          {
+            "name": "python",
+            "specs": [
+              [
+                "==",
+                "3.4"
+              ]
+            ]
+          },
+          {
+            "name": "samtools",
+            "specs": []
+          },
+          {
+            "name": "toolshed",
+            "specs": [
+              [
+                ">=",
+                "0.3.9"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bwameth-0.2.0-py34_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "MIT",
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "bwa",
+          "python 3.4*",
+          "samtools",
+          "toolshed >=0.3.9"
+        ],
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "build": "py34_0"
+      },
+      "upload_time": "2016-09-14 14:05:10.020000+00:00",
+      "md5": "e593122a7f85198e41c556b6263ab4c8",
+      "sha256": "",
+      "size": 10557,
+      "full_name": "bioconda/bwameth/0.2.0/osx-64/bwameth-0.2.0-py34_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwameth-0.2.0-py34_0.tar.bz2",
+      "type": "conda",
+      "version": "0.2.0",
+      "ndownloads": 398,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "specs": [],
+            "name": "bwa"
+          },
+          {
+            "specs": [
+              [
+                "==",
+                "3.6"
+              ]
+            ],
+            "name": "python"
+          },
+          {
+            "specs": [],
+            "name": "samtools"
+          },
+          {
+            "specs": [
+              [
+                ">=",
+                "0.3.9"
+              ]
+            ],
+            "name": "toolshed"
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bwameth-0.2.0-py36_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "MIT",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "bwa",
+          "python 3.6*",
+          "samtools",
+          "toolshed >=0.3.9"
+        ],
+        "build": "py36_1",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2017-11-03 12:44:04.744000+00:00",
+      "md5": "81cc7589ec0dc325d8437a7ad2f23e2e",
+      "sha256": "",
+      "size": 21112,
+      "full_name": "bioconda/bwameth/0.2.0/linux-64/bwameth-0.2.0-py36_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwameth-0.2.0-py36_1.tar.bz2",
+      "type": "conda",
+      "version": "0.2.0",
+      "ndownloads": 6522,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "specs": [],
+            "name": "bwa"
+          },
+          {
+            "specs": [
+              [
+                "==",
+                "2.7"
+              ]
+            ],
+            "name": "python"
+          },
+          {
+            "specs": [],
+            "name": "samtools"
+          },
+          {
+            "specs": [
+              [
+                ">=",
+                "0.3.9"
+              ]
+            ],
+            "name": "toolshed"
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bwameth-0.2.0-py27_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "MIT",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "bwa",
+          "python 2.7*",
+          "samtools",
+          "toolshed >=0.3.9"
+        ],
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "build": "py27_1"
+      },
+      "upload_time": "2017-11-03 12:39:34.483000+00:00",
+      "md5": "4bbb0bd669360092dd0bea5aa02514de",
+      "sha256": "",
+      "size": 22289,
+      "full_name": "bioconda/bwameth/0.2.0/linux-64/bwameth-0.2.0-py27_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwameth-0.2.0-py27_1.tar.bz2",
+      "type": "conda",
+      "version": "0.2.0",
+      "ndownloads": 767,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bwa",
+            "specs": []
+          },
+          {
+            "name": "python",
+            "specs": [
+              [
+                "==",
+                "3.5"
+              ]
+            ]
+          },
+          {
+            "name": "samtools",
+            "specs": []
+          },
+          {
+            "name": "toolshed",
+            "specs": [
+              [
+                ">=",
+                "0.3.9"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bwameth-0.2.0-py35_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "MIT",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "bwa",
+          "python 3.5*",
+          "samtools",
+          "toolshed >=0.3.9"
+        ],
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "build": "py35_1"
+      },
+      "upload_time": "2017-11-03 12:35:03.477000+00:00",
+      "md5": "791a559a97aa9477c471cbbf49fcd40f",
+      "sha256": "",
+      "size": 21126,
+      "full_name": "bioconda/bwameth/0.2.0/linux-64/bwameth-0.2.0-py35_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwameth-0.2.0-py35_1.tar.bz2",
+      "type": "conda",
+      "version": "0.2.0",
+      "ndownloads": 723,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "specs": [],
+            "name": "bwa"
+          },
+          {
+            "specs": [
+              [
+                "==",
+                "2.7"
+              ]
+            ],
+            "name": "python"
+          },
+          {
+            "specs": [],
+            "name": "samtools"
+          },
+          {
+            "specs": [
+              [
+                ">=",
+                "0.3.9"
+              ]
+            ],
+            "name": "toolshed"
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bwameth-0.2.0-py27_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "MIT",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "bwa",
+          "python 2.7*",
+          "samtools",
+          "toolshed >=0.3.9"
+        ],
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "build": "py27_1"
+      },
+      "upload_time": "2017-11-03 12:44:15.763000+00:00",
+      "md5": "9eadcc7f7cfff2df5be79151a5408d8a",
+      "sha256": "",
+      "size": 21960,
+      "full_name": "bioconda/bwameth/0.2.0/osx-64/bwameth-0.2.0-py27_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwameth-0.2.0-py27_1.tar.bz2",
+      "type": "conda",
+      "version": "0.2.0",
+      "ndownloads": 128,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "specs": [],
+            "name": "bwa"
+          },
+          {
+            "specs": [
+              [
+                "==",
+                "3.5"
+              ]
+            ],
+            "name": "python"
+          },
+          {
+            "specs": [],
+            "name": "samtools"
+          },
+          {
+            "specs": [
+              [
+                ">=",
+                "0.3.9"
+              ]
+            ],
+            "name": "toolshed"
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bwameth-0.2.0-py35_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "MIT",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "bwa",
+          "python 3.5*",
+          "samtools",
+          "toolshed >=0.3.9"
+        ],
+        "build": "py35_1",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2017-11-03 12:42:10.342000+00:00",
+      "md5": "16eca466724ca342426eb1449ab0d73e",
+      "sha256": "",
+      "size": 20794,
+      "full_name": "bioconda/bwameth/0.2.0/osx-64/bwameth-0.2.0-py35_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwameth-0.2.0-py35_1.tar.bz2",
+      "type": "conda",
+      "version": "0.2.0",
+      "ndownloads": 128,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "specs": [],
+            "name": "bwa"
+          },
+          {
+            "specs": [
+              [
+                "==",
+                "3.6"
+              ]
+            ],
+            "name": "python"
+          },
+          {
+            "specs": [],
+            "name": "samtools"
+          },
+          {
+            "specs": [
+              [
+                ">=",
+                "0.3.9"
+              ]
+            ],
+            "name": "toolshed"
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bwameth-0.2.0-py36_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "MIT",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "bwa",
+          "python 3.6*",
+          "samtools",
+          "toolshed >=0.3.9"
+        ],
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "build": "py36_1"
+      },
+      "upload_time": "2017-11-03 12:39:05.091000+00:00",
+      "md5": "23fd08d43853cf7bd9b068c667f12f6a",
+      "sha256": "",
+      "size": 20812,
+      "full_name": "bioconda/bwameth/0.2.0/osx-64/bwameth-0.2.0-py36_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwameth-0.2.0-py36_1.tar.bz2",
+      "type": "conda",
+      "version": "0.2.0",
+      "ndownloads": 4659,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bwa",
+            "specs": []
+          },
+          {
+            "name": "python",
+            "specs": [
+              [
+                "==",
+                "3.5"
+              ]
+            ]
+          },
+          {
+            "name": "samtools",
+            "specs": []
+          },
+          {
+            "name": "toolshed",
+            "specs": [
+              [
+                ">=",
+                "0.3.9"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bwameth-0.2.1-py35_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "MIT",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "bwa",
+          "python 3.5*",
+          "samtools",
+          "toolshed >=0.3.9"
+        ],
+        "build": "py35_0",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2018-05-18 10:00:36.892000+00:00",
+      "md5": "ea2e9da14612f8b4649833a80944e00b",
+      "sha256": "",
+      "size": 20533,
+      "full_name": "bioconda/bwameth/0.2.1/osx-64/bwameth-0.2.1-py35_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwameth-0.2.1-py35_0.tar.bz2",
+      "type": "conda",
+      "version": "0.2.1",
+      "ndownloads": 135,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bwa",
+            "specs": []
+          },
+          {
+            "name": "python",
+            "specs": [
+              [
+                "==",
+                "3.5"
+              ]
+            ]
+          },
+          {
+            "name": "samtools",
+            "specs": []
+          },
+          {
+            "name": "toolshed",
+            "specs": [
+              [
+                ">=",
+                "0.3.9"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bwameth-0.2.1-py35_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "MIT",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "bwa",
+          "python 3.5*",
+          "samtools",
+          "toolshed >=0.3.9"
+        ],
+        "build": "py35_0",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2018-05-18 10:10:18.087000+00:00",
+      "md5": "9ccc908662290a839a2fef5bd2ea7d49",
+      "sha256": "",
+      "size": 20749,
+      "full_name": "bioconda/bwameth/0.2.1/linux-64/bwameth-0.2.1-py35_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwameth-0.2.1-py35_0.tar.bz2",
+      "type": "conda",
+      "version": "0.2.1",
+      "ndownloads": 453,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bwa",
+            "specs": []
+          },
+          {
+            "name": "python",
+            "specs": [
+              [
+                "==",
+                "3.6"
+              ]
+            ]
+          },
+          {
+            "name": "samtools",
+            "specs": []
+          },
+          {
+            "name": "toolshed",
+            "specs": [
+              [
+                ">=",
+                "0.3.9"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bwameth-0.2.1-py36_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "MIT",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "bwa",
+          "python 3.6*",
+          "samtools",
+          "toolshed >=0.3.9"
+        ],
+        "build": "py36_0",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2018-05-18 10:04:07.940000+00:00",
+      "md5": "4d7c6fec6d61043081a07bafb00f607c",
+      "sha256": "",
+      "size": 20693,
+      "full_name": "bioconda/bwameth/0.2.1/linux-64/bwameth-0.2.1-py36_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwameth-0.2.1-py36_0.tar.bz2",
+      "type": "conda",
+      "version": "0.2.1",
+      "ndownloads": 494,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bwa",
+            "specs": []
+          },
+          {
+            "name": "python",
+            "specs": [
+              [
+                "==",
+                "3.6"
+              ]
+            ]
+          },
+          {
+            "name": "samtools",
+            "specs": []
+          },
+          {
+            "name": "toolshed",
+            "specs": [
+              [
+                ">=",
+                "0.3.9"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bwameth-0.2.1-py36_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "MIT",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "bwa",
+          "python 3.6*",
+          "samtools",
+          "toolshed >=0.3.9"
+        ],
+        "build": "py36_0",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2018-05-18 10:01:41.648000+00:00",
+      "md5": "0919ca374ff7e2031c67bef86942c4a3",
+      "sha256": "",
+      "size": 20512,
+      "full_name": "bioconda/bwameth/0.2.1/osx-64/bwameth-0.2.1-py36_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwameth-0.2.1-py36_0.tar.bz2",
+      "type": "conda",
+      "version": "0.2.1",
+      "ndownloads": 2056,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bwa",
+            "specs": []
+          },
+          {
+            "name": "python",
+            "specs": [
+              [
+                "==",
+                "2.7"
+              ]
+            ]
+          },
+          {
+            "name": "samtools",
+            "specs": []
+          },
+          {
+            "name": "toolshed",
+            "specs": [
+              [
+                ">=",
+                "0.3.9"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/bwameth-0.2.1-py27_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "MIT",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "bwa",
+          "python 2.7*",
+          "samtools",
+          "toolshed >=0.3.9"
+        ],
+        "build": "py27_0",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2018-05-18 09:59:32.171000+00:00",
+      "md5": "862dde50a6706704059c0eebb4aa93a7",
+      "sha256": "",
+      "size": 21746,
+      "full_name": "bioconda/bwameth/0.2.1/osx-64/bwameth-0.2.1-py27_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/bwameth-0.2.1-py27_0.tar.bz2",
+      "type": "conda",
+      "version": "0.2.1",
+      "ndownloads": 129,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bwa",
+            "specs": []
+          },
+          {
+            "name": "python",
+            "specs": [
+              [
+                "==",
+                "2.7"
+              ]
+            ]
+          },
+          {
+            "name": "samtools",
+            "specs": []
+          },
+          {
+            "name": "toolshed",
+            "specs": [
+              [
+                ">=",
+                "0.3.9"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/bwameth-0.2.1-py27_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "MIT",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "bwa",
+          "python 2.7*",
+          "samtools",
+          "toolshed >=0.3.9"
+        ],
+        "build": "py27_0",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2018-05-18 10:15:25.254000+00:00",
+      "md5": "2eae64cc24036748a766cc77f1e3f0fe",
+      "sha256": "",
+      "size": 21929,
+      "full_name": "bioconda/bwameth/0.2.1/linux-64/bwameth-0.2.1-py27_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/bwameth-0.2.1-py27_0.tar.bz2",
+      "type": "conda",
+      "version": "0.2.1",
+      "ndownloads": 599,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bwa",
+            "specs": []
+          },
+          {
+            "name": "python",
+            "specs": []
+          },
+          {
+            "name": "samtools",
+            "specs": []
+          },
+          {
+            "name": "toolshed",
+            "specs": [
+              [
+                ">=",
+                "0.3.9"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "noarch/bwameth-0.2.1-py_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "MIT",
+        "has_prefix": false,
+        "noarch": "python",
+        "machine": null,
+        "platform": null,
+        "depends": [
+          "bwa",
+          "python",
+          "samtools",
+          "toolshed >=0.3.9"
+        ],
+        "build": "py_1",
+        "timestamp": 1530706820838,
+        "arch": null,
+        "operatingsystem": null,
+        "target-triplet": "None-any-None",
+        "subdir": "noarch"
+      },
+      "upload_time": "2018-07-04 12:21:58.029000+00:00",
+      "md5": "f7a59779f6639d2598ef88aa5fefeb9d",
+      "sha256": "",
+      "size": 13604,
+      "full_name": "bioconda/bwameth/0.2.1/noarch/bwameth-0.2.1-py_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/bwameth-0.2.1-py_1.tar.bz2",
+      "type": "conda",
+      "version": "0.2.1",
+      "ndownloads": 3423,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bwa",
+            "specs": []
+          },
+          {
+            "name": "python",
+            "specs": []
+          },
+          {
+            "name": "samtools",
+            "specs": []
+          },
+          {
+            "name": "toolshed",
+            "specs": [
+              [
+                ">=",
+                "0.3.9"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "noarch/bwameth-0.2.2-py_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "MIT",
+        "has_prefix": false,
+        "noarch": "python",
+        "machine": null,
+        "platform": null,
+        "depends": [
+          "bwa",
+          "python",
+          "samtools",
+          "toolshed >=0.3.9"
+        ],
+        "build": "py_1",
+        "timestamp": 1533661900878,
+        "arch": null,
+        "operatingsystem": null,
+        "target-triplet": "None-any-None",
+        "subdir": "noarch"
+      },
+      "upload_time": "2018-08-07 17:14:25.154000+00:00",
+      "md5": "e791083349a1316873848af1206e5f86",
+      "sha256": "",
+      "size": 14641,
+      "full_name": "bioconda/bwameth/0.2.2/noarch/bwameth-0.2.2-py_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/bwameth-0.2.2-py_1.tar.bz2",
+      "type": "conda",
+      "version": "0.2.2",
+      "ndownloads": 1851,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bwa",
+            "specs": []
+          },
+          {
+            "name": "python",
+            "specs": []
+          },
+          {
+            "name": "samtools",
+            "specs": []
+          },
+          {
+            "name": "toolshed",
+            "specs": [
+              [
+                ">=",
+                "0.3.9"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "noarch/bwameth-0.2.2-pyh864c0ab_2.tar.bz2",
+      "attrs": {
+        "build_number": 2,
+        "license": "MIT",
+        "has_prefix": false,
+        "noarch": "python",
+        "machine": null,
+        "platform": null,
+        "depends": [
+          "bwa",
+          "python",
+          "samtools",
+          "toolshed >=0.3.9"
+        ],
+        "build": "pyh864c0ab_2",
+        "timestamp": 1595734995281,
+        "arch": null,
+        "operatingsystem": null,
+        "target-triplet": "None-any-None",
+        "subdir": "noarch"
+      },
+      "upload_time": "2020-07-26 03:47:02.168000+00:00",
+      "md5": "e9bb659a8047cf72899b62a4b9b50a0c",
+      "sha256": "",
+      "size": 22161,
+      "full_name": "bioconda/bwameth/0.2.2/noarch/bwameth-0.2.2-pyh864c0ab_2.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/bwameth-0.2.2-pyh864c0ab_2.tar.bz2",
+      "type": "conda",
+      "version": "0.2.2",
+      "ndownloads": 372,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bwa",
+            "specs": []
+          },
+          {
+            "name": "python",
+            "specs": []
+          },
+          {
+            "name": "samtools",
+            "specs": []
+          },
+          {
+            "name": "toolshed",
+            "specs": [
+              [
+                ">=",
+                "0.3.9"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "noarch/bwameth-0.2.2-pyh864c0ab_3.tar.bz2",
+      "attrs": {
+        "build_number": 3,
+        "license": "MIT",
+        "has_prefix": false,
+        "noarch": "python",
+        "machine": null,
+        "platform": null,
+        "depends": [
+          "bwa",
+          "python",
+          "samtools",
+          "toolshed >=0.3.9"
+        ],
+        "build": "pyh864c0ab_3",
+        "timestamp": 1596021240304,
+        "arch": null,
+        "operatingsystem": null,
+        "target-triplet": "None-any-None",
+        "subdir": "noarch"
+      },
+      "upload_time": "2020-07-29 14:06:06.114000+00:00",
+      "md5": "3f932528993d3114cc16400309218697",
+      "sha256": "",
+      "size": 17322,
+      "full_name": "bioconda/bwameth/0.2.2/noarch/bwameth-0.2.2-pyh864c0ab_3.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/bwameth-0.2.2-pyh864c0ab_3.tar.bz2",
+      "type": "conda",
+      "version": "0.2.2",
+      "ndownloads": 3362,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bwa",
+            "specs": []
+          },
+          {
+            "name": "python",
+            "specs": []
+          },
+          {
+            "name": "samtools",
+            "specs": []
+          },
+          {
+            "name": "toolshed",
+            "specs": [
+              [
+                ">=",
+                "0.3.9"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "noarch/bwameth-0.2.2-pyh3252c3a_4.tar.bz2",
+      "attrs": {
+        "build_number": 4,
+        "license": "MIT",
+        "has_prefix": false,
+        "noarch": "python",
+        "machine": null,
+        "platform": null,
+        "depends": [
+          "bwa",
+          "python",
+          "samtools",
+          "toolshed >=0.3.9"
+        ],
+        "build": "pyh3252c3a_4",
+        "timestamp": 1600337046512,
+        "arch": null,
+        "operatingsystem": null,
+        "target-triplet": "None-any-None",
+        "subdir": "noarch"
+      },
+      "upload_time": "2020-09-17 11:54:39.444000+00:00",
+      "md5": "ab362a7e291139f4504a7b014aeb7616",
+      "sha256": "",
+      "size": 17631,
+      "full_name": "bioconda/bwameth/0.2.2/noarch/bwameth-0.2.2-pyh3252c3a_4.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/bwameth-0.2.2-pyh3252c3a_4.tar.bz2",
+      "type": "conda",
+      "version": "0.2.2",
+      "ndownloads": 3583,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bwa",
+            "specs": []
+          },
+          {
+            "name": "python",
+            "specs": []
+          },
+          {
+            "name": "samtools",
+            "specs": []
+          },
+          {
+            "name": "toolshed",
+            "specs": [
+              [
+                ">=",
+                "0.3.9"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "noarch/bwameth-0.2.3-pyh5e36f6f_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "MIT",
+        "has_prefix": true,
+        "noarch": "python",
+        "machine": null,
+        "platform": null,
+        "depends": [
+          "bwa",
+          "python",
+          "samtools",
+          "toolshed >=0.3.9"
+        ],
+        "build": "pyh5e36f6f_0",
+        "timestamp": 1640872102472,
+        "arch": null,
+        "operatingsystem": null,
+        "target-triplet": "None-any-None",
+        "subdir": "noarch"
+      },
+      "upload_time": "2021-12-30 13:53:23.515000+00:00",
+      "md5": "da1dcc96521deda0ee486dd2e88620a9",
+      "sha256": "",
+      "size": 18780,
+      "full_name": "bioconda/bwameth/0.2.3/noarch/bwameth-0.2.3-pyh5e36f6f_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/bwameth-0.2.3-pyh5e36f6f_0.tar.bz2",
+      "type": "conda",
+      "version": "0.2.3",
+      "ndownloads": 2994,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bwa",
+            "specs": []
+          },
+          {
+            "name": "python",
+            "specs": []
+          },
+          {
+            "name": "samtools",
+            "specs": []
+          },
+          {
+            "name": "toolshed",
+            "specs": [
+              [
+                ">=",
+                "0.3.9"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "noarch/bwameth-0.2.4-pyh5e36f6f_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "MIT",
+        "has_prefix": true,
+        "noarch": "python",
+        "machine": null,
+        "platform": null,
+        "depends": [
+          "bwa",
+          "python",
+          "samtools",
+          "toolshed >=0.3.9"
+        ],
+        "build": "pyh5e36f6f_0",
+        "timestamp": 1644308263947,
+        "arch": null,
+        "operatingsystem": null,
+        "target-triplet": "None-any-None",
+        "subdir": "noarch"
+      },
+      "upload_time": "2022-02-08 08:23:17.357000+00:00",
+      "md5": "cd71d9b83b6f40aea07f544edb3df7a3",
+      "sha256": "",
+      "size": 18802,
+      "full_name": "bioconda/bwameth/0.2.4/noarch/bwameth-0.2.4-pyh5e36f6f_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/bwameth-0.2.4-pyh5e36f6f_0.tar.bz2",
+      "type": "conda",
+      "version": "0.2.4",
+      "ndownloads": 3290,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "bwa",
+            "specs": []
+          },
+          {
+            "name": "python",
+            "specs": []
+          },
+          {
+            "name": "samtools",
+            "specs": []
+          },
+          {
+            "name": "toolshed",
+            "specs": [
+              [
+                ">=",
+                "0.3.9"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "noarch/bwameth-0.2.5-pyh5e36f6f_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "MIT",
+        "has_prefix": true,
+        "noarch": "python",
+        "machine": null,
+        "platform": null,
+        "depends": [
+          "bwa",
+          "python",
+          "samtools",
+          "toolshed >=0.3.9"
+        ],
+        "build": "pyh5e36f6f_0",
+        "timestamp": 1655775708589,
+        "arch": null,
+        "operatingsystem": null,
+        "target-triplet": "None-any-None",
+        "subdir": "noarch"
+      },
+      "upload_time": "2022-06-21 12:38:33.609000+00:00",
+      "md5": "cba21a582039e68fabb78e9457498978",
+      "sha256": "",
+      "size": 19126,
+      "full_name": "bioconda/bwameth/0.2.5/noarch/bwameth-0.2.5-pyh5e36f6f_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/bwameth-0.2.5-pyh5e36f6f_0.tar.bz2",
+      "type": "conda",
+      "version": "0.2.5",
+      "ndownloads": 8454,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "noarch/bwameth-0.2.6-pyh7cba7a3_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "MIT",
+        "has_prefix": true,
+        "noarch": "python",
+        "machine": null,
+        "platform": null,
+        "depends": [
+          "bwa",
+          "python",
+          "samtools",
+          "toolshed >=0.3.9"
+        ],
+        "build": "pyh7cba7a3_0",
+        "timestamp": 1678844662705,
+        "arch": null,
+        "operatingsystem": null,
+        "target-triplet": "None-any-None",
+        "subdir": "noarch"
+      },
+      "upload_time": "2023-03-15 03:52:12.014000+00:00",
+      "md5": "838fcc22ff4c9714209ee2296817c00c",
+      "sha256": "",
+      "size": 20061,
+      "full_name": "bioconda/bwameth/0.2.6/noarch/bwameth-0.2.6-pyh7cba7a3_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/bwameth-0.2.6-pyh7cba7a3_0.tar.bz2",
+      "type": "conda",
+      "version": "0.2.6",
+      "ndownloads": 2208,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "noarch/bwameth-0.2.7-pyh7cba7a3_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "MIT",
+        "has_prefix": true,
+        "noarch": "python",
+        "machine": null,
+        "platform": null,
+        "depends": [
+          "bwa",
+          "python",
+          "samtools",
+          "toolshed >=0.3.9"
+        ],
+        "build": "pyh7cba7a3_0",
+        "timestamp": 1680881220556,
+        "arch": null,
+        "operatingsystem": null,
+        "target-triplet": "None-any-None",
+        "subdir": "noarch"
+      },
+      "upload_time": "2023-04-07 15:48:03.917000+00:00",
+      "md5": "ab1318507241aab310382b26aaf429e2",
+      "sha256": "",
+      "size": 20120,
+      "full_name": "bioconda/bwameth/0.2.7/noarch/bwameth-0.2.7-pyh7cba7a3_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/bwameth-0.2.7-pyh7cba7a3_0.tar.bz2",
+      "type": "conda",
+      "version": "0.2.7",
+      "ndownloads": 5241,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "noarch/bwameth-0.2.7-pyh7e72e81_1.tar.bz2",
+      "attrs": {
+        "operatingsystem": null,
+        "machine": null,
+        "target-triplet": "None-any-None",
+        "has_prefix": true,
+        "subdir": "noarch",
+        "arch": null,
+        "build": "pyh7e72e81_1",
+        "build_number": 1,
+        "depends": [
+          "bwa",
+          "bwa-mem2",
+          "python",
+          "samtools",
+          "toolshed >=0.3.9"
+        ],
+        "license": "MIT",
+        "noarch": "python",
+        "platform": null,
+        "timestamp": 1746434018274
+      },
+      "upload_time": "2025-05-05 15:24:29.974000+00:00",
+      "md5": "7dd4e930a6a9bf1b71ddd8b1333ee7fe",
+      "sha256": "b148b38a2981f838082504442c010753c3f82a579b92b0d059fc3d2cb2d225bb",
+      "size": 20577,
+      "full_name": "bioconda/bwameth/0.2.7/noarch/bwameth-0.2.7-pyh7e72e81_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/bwameth-0.2.7-pyh7e72e81_1.tar.bz2",
+      "type": "conda",
+      "version": "0.2.7",
+      "ndownloads": 2231,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "noarch/bwameth-0.2.8-pyh7e72e81_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": null,
+        "machine": null,
+        "target-triplet": "None-any-None",
+        "has_prefix": true,
+        "subdir": "noarch",
+        "arch": null,
+        "build": "pyh7e72e81_0",
+        "build_number": 0,
+        "depends": [
+          "bwa",
+          "bwa-mem2",
+          "python",
+          "samtools",
+          "toolshed >=0.3.9"
+        ],
+        "license": "MIT",
+        "noarch": "python",
+        "platform": null,
+        "timestamp": 1753975176253
+      },
+      "upload_time": "2025-07-31 18:25:11.565000+00:00",
+      "md5": "a322d448c821a670bd181de74c5c934b",
+      "sha256": "599de4b455bf7c38831114f803a8d04d3242559f324670787e8e1d80b462ed5a",
+      "size": 20658,
+      "full_name": "bioconda/bwameth/0.2.8/noarch/bwameth-0.2.8-pyh7e72e81_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/bwameth-0.2.8-pyh7e72e81_0.tar.bz2",
+      "type": "conda",
+      "version": "0.2.8",
+      "ndownloads": 585,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "noarch/bwameth-0.2.9-pyh7e72e81_0.tar.bz2",
+      "attrs": {
+        "operatingsystem": null,
+        "machine": null,
+        "target-triplet": "None-any-None",
+        "has_prefix": true,
+        "subdir": "noarch",
+        "arch": null,
+        "build": "pyh7e72e81_0",
+        "build_number": 0,
+        "depends": [
+          "bwa",
+          "bwa-mem2",
+          "python",
+          "samtools",
+          "toolshed >=0.3.9"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "noarch": "python",
+        "platform": null,
+        "timestamp": 1754778541755
+      },
+      "upload_time": "2025-08-09 22:35:14.420000+00:00",
+      "md5": "6d414c2ddd4fb374f4da240d06d6dd7c",
+      "sha256": "318a9c3e83c68d910ac7f3de223d72207a01aadfd69b586289bb751b806a2fbf",
+      "size": 21151,
+      "full_name": "bioconda/bwameth/0.2.9/noarch/bwameth-0.2.9-pyh7e72e81_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/bwameth-0.2.9-pyh7e72e81_0.tar.bz2",
+      "type": "conda",
+      "version": "0.2.9",
+      "ndownloads": 6974,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "noarch/bwameth-0.2.10-pyh106432d_0.conda",
+      "attrs": {
+        "operatingsystem": null,
+        "machine": null,
+        "target-triplet": "None-any-None",
+        "has_prefix": true,
+        "subdir": "noarch",
+        "arch": null,
+        "build": "pyh106432d_0",
+        "build_number": 0,
+        "depends": [
+          "bwa",
+          "bwa-mem2",
+          "python",
+          "samtools",
+          "toolshed >=0.3.9"
+        ],
+        "license": "MIT",
+        "license_family": "MIT",
+        "noarch": "python",
+        "platform": null,
+        "timestamp": 1789336445014
+      },
+      "upload_time": "2026-09-13 22:05:58.120000+00:00",
+      "md5": "2f773320c0c51d0275af27238684f11e",
+      "sha256": "8d027e21538da8eeb987a4a83c0e81caacce012b9214aec53bfc8e97dcce3cd6",
+      "size": 21132,
+      "full_name": "bioconda/bwameth/0.2.10/noarch/bwameth-0.2.10-pyh106432d_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/bwameth-0.2.10-pyh106432d_0.conda",
+      "type": "conda",
+      "version": "0.2.10",
+      "ndownloads": 2807,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    }
+  ]
+}
