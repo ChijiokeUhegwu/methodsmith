@@ -1,0 +1,2780 @@
+{
+  "name": "fastqc",
+  "id": "55f4c6b4a2602e54736a8f39",
+  "package_types": [
+    "conda"
+  ],
+  "summary": "A quality control tool for high throughput sequence data.",
+  "description": "",
+  "home": "http://www.bioinformatics.babraham.ac.uk/projects/fastqc/",
+  "public": true,
+  "access": "public",
+  "owner": {
+    "company": "",
+    "location": "",
+    "login": "bioconda",
+    "name": "bioconda",
+    "url": "",
+    "description": "Bioconda is a distribution of bioinformatics software realized as a channel for the versatile Conda package manager.",
+    "created_at": "2015-09-11 22:59:20.880000+00:00",
+    "user_type": "org"
+  },
+  "full_name": "bioconda/fastqc",
+  "url": "http://api.anaconda.org/packages/bioconda/fastqc",
+  "html_url": "http://anaconda.org/bioconda/fastqc",
+  "versions": [
+    "0.11.2",
+    "0.11.4",
+    "0.11.5",
+    "0.10.1",
+    "0.11.3",
+    "0.11.6",
+    "0.11.7",
+    "0.11.8",
+    "0.11.9",
+    "0.12.1",
+    "0.13.0"
+  ],
+  "latest_version": "0.13.0",
+  "platforms": {
+    "linux-64": "0.11.8",
+    "osx-64": "0.11.8",
+    "noarch": "0.13.0"
+  },
+  "conda_platforms": [
+    "linux-64",
+    "noarch",
+    "osx-64"
+  ],
+  "revision": 26,
+  "license": "GPL >=3",
+  "license_url": null,
+  "dev_url": null,
+  "doc_url": null,
+  "source_git_url": null,
+  "source_git_tag": null,
+  "app_entry": {},
+  "app_type": {},
+  "app_summary": {},
+  "builds": [
+    "2",
+    "6",
+    "hdfd78af_5",
+    "0",
+    "pl5.22.0_2",
+    "hdfd78af_1",
+    "hdfd78af_0",
+    "4",
+    "1",
+    "pl5.22.0_3",
+    "pl5.22.0_0",
+    "5",
+    "hdfd78af_7",
+    "pl5.22.0_1"
+  ],
+  "ndownloads": 1680247,
+  "releases": [
+    {
+      "version": "0.11.2",
+      "distributions": [
+        "linux-64/fastqc-0.11.2-0.tar.bz2"
+      ],
+      "full_name": "bioconda/fastqc/0.11.2"
+    },
+    {
+      "version": "0.11.4",
+      "distributions": [
+        "linux-64/fastqc-0.11.4-0.tar.bz2",
+        "linux-64/fastqc-0.11.4-1.tar.bz2",
+        "osx-64/fastqc-0.11.4-1.tar.bz2",
+        "linux-64/fastqc-0.11.4-2.tar.bz2",
+        "osx-64/fastqc-0.11.4-2.tar.bz2"
+      ],
+      "full_name": "bioconda/fastqc/0.11.4"
+    },
+    {
+      "version": "0.11.5",
+      "distributions": [
+        "osx-64/fastqc-0.11.5-1.tar.bz2",
+        "linux-64/fastqc-0.11.5-1.tar.bz2"
+      ],
+      "full_name": "bioconda/fastqc/0.11.5"
+    },
+    {
+      "version": "0.10.1",
+      "distributions": [],
+      "full_name": "bioconda/fastqc/0.10.1"
+    },
+    {
+      "version": "0.11.3",
+      "distributions": [],
+      "full_name": "bioconda/fastqc/0.11.3"
+    },
+    {
+      "version": "0.11.6",
+      "distributions": [],
+      "full_name": "bioconda/fastqc/0.11.6"
+    },
+    {
+      "version": "0.11.7",
+      "distributions": [],
+      "full_name": "bioconda/fastqc/0.11.7"
+    },
+    {
+      "version": "0.11.8",
+      "distributions": [],
+      "full_name": "bioconda/fastqc/0.11.8"
+    },
+    {
+      "version": "0.11.9",
+      "distributions": [],
+      "full_name": "bioconda/fastqc/0.11.9"
+    },
+    {
+      "version": "0.12.1",
+      "distributions": [],
+      "full_name": "bioconda/fastqc/0.12.1"
+    },
+    {
+      "version": "0.13.0",
+      "distributions": [],
+      "full_name": "bioconda/fastqc/0.13.0"
+    }
+  ],
+  "watchers": 1,
+  "upvoted": 0,
+  "created_at": "2015-09-13 00:43:32.298000+00:00",
+  "modified_at": "2026-10-04 06:07:23.791000+00:00",
+  "files": [
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "openjdk",
+            "specs": [
+              [
+                ">=",
+                "8.0.122"
+              ]
+            ]
+          },
+          {
+            "name": "perl",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/fastqc-0.11.7-4.tar.bz2",
+      "attrs": {
+        "build_number": 4,
+        "license": "GPL >=3",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "openjdk >=8.0.122",
+          "perl"
+        ],
+        "build": "4",
+        "timestamp": 1530305218324,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2018-06-29 20:47:20.213000+00:00",
+      "md5": "9699ee24a573a16982883c20000b0564",
+      "sha256": "",
+      "size": 10041557,
+      "full_name": "bioconda/fastqc/0.11.7/osx-64/fastqc-0.11.7-4.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/fastqc-0.11.7-4.tar.bz2",
+      "type": "conda",
+      "version": "0.11.7",
+      "ndownloads": 624,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "openjdk",
+            "specs": [
+              [
+                ">",
+                "8.0.121"
+              ]
+            ]
+          },
+          {
+            "name": "perl",
+            "specs": [
+              [
+                "==",
+                "5.22.0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/fastqc-0.11.7-pl5.22.0_2.tar.bz2",
+      "attrs": {
+        "build_number": 2,
+        "license": "GPL >=3",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "openjdk >8.0.121",
+          "perl 5.22.0*"
+        ],
+        "build": "pl5.22.0_2",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2018-04-12 23:16:50.949000+00:00",
+      "md5": "51468aee88c1831fb0e5f0f80c847060",
+      "sha256": "",
+      "size": 10044386,
+      "full_name": "bioconda/fastqc/0.11.7/osx-64/fastqc-0.11.7-pl5.22.0_2.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/fastqc-0.11.7-pl5.22.0_2.tar.bz2",
+      "type": "conda",
+      "version": "0.11.7",
+      "ndownloads": 2060,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": []
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/fastqc-0.11.2-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL",
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [],
+        "build": "0",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2015-09-13 00:43:32.573000+00:00",
+      "md5": "a6a62c0172207a98e694701be6c1e8ed",
+      "sha256": "",
+      "size": 802339,
+      "full_name": "bioconda/fastqc/0.11.2/linux-64/fastqc-0.11.2-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/label/broken/linux-64/fastqc-0.11.2-0.tar.bz2",
+      "type": "conda",
+      "version": "0.11.2",
+      "ndownloads": 2856,
+      "owner": "bioconda",
+      "labels": [
+        "broken"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": []
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/fastqc-0.11.4-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL",
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [],
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "build": "0"
+      },
+      "upload_time": "2015-10-30 04:38:45.284000+00:00",
+      "md5": "d634a18ca203cf79cdf27aea2f6b120c",
+      "sha256": "",
+      "size": 9953532,
+      "full_name": "bioconda/fastqc/0.11.4/linux-64/fastqc-0.11.4-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/fastqc-0.11.4-0.tar.bz2",
+      "type": "conda",
+      "version": "0.11.4",
+      "ndownloads": 2080,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "specs": [],
+            "name": "java-jdk"
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/fastqc-0.11.4-1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "GPL",
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "java-jdk"
+        ],
+        "build": "1",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2015-11-02 21:31:20.350000+00:00",
+      "md5": "5147f292420d14ae3c624640c2f68abc",
+      "sha256": "",
+      "size": 9952996,
+      "full_name": "bioconda/fastqc/0.11.4/linux-64/fastqc-0.11.4-1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/fastqc-0.11.4-1.tar.bz2",
+      "type": "conda",
+      "version": "0.11.4",
+      "ndownloads": 1870,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "specs": [],
+            "name": "java-jdk"
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/fastqc-0.11.4-1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "GPL",
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "java-jdk"
+        ],
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "build": "1"
+      },
+      "upload_time": "2015-11-12 22:34:08.490000+00:00",
+      "md5": "26c9eb999a4295c78442addb9cc1da59",
+      "sha256": "",
+      "size": 9952318,
+      "full_name": "bioconda/fastqc/0.11.4/osx-64/fastqc-0.11.4-1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/fastqc-0.11.4-1.tar.bz2",
+      "type": "conda",
+      "version": "0.11.4",
+      "ndownloads": 190,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "java-jdk",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/fastqc-0.11.4-2.tar.bz2",
+      "attrs": {
+        "build_number": 2,
+        "license": "GPL",
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "java-jdk"
+        ],
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "build": "2"
+      },
+      "upload_time": "2015-12-16 19:36:19.594000+00:00",
+      "md5": "1ddc3bd3487e87b1c03852e650af3019",
+      "sha256": "",
+      "size": 9953246,
+      "full_name": "bioconda/fastqc/0.11.4/linux-64/fastqc-0.11.4-2.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/fastqc-0.11.4-2.tar.bz2",
+      "type": "conda",
+      "version": "0.11.4",
+      "ndownloads": 4583,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "specs": [],
+            "name": "java-jdk"
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/fastqc-0.11.4-2.tar.bz2",
+      "attrs": {
+        "build_number": 2,
+        "license": "GPL",
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "java-jdk"
+        ],
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "build": "2"
+      },
+      "upload_time": "2015-12-16 19:39:39.296000+00:00",
+      "md5": "3fcfc1841fa473f7c6c944d2ef2dea8b",
+      "sha256": "",
+      "size": 9953003,
+      "full_name": "bioconda/fastqc/0.11.4/osx-64/fastqc-0.11.4-2.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/fastqc-0.11.4-2.tar.bz2",
+      "type": "conda",
+      "version": "0.11.4",
+      "ndownloads": 4968,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "java-jdk",
+            "specs": []
+          },
+          {
+            "name": "perl-threaded",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/fastqc-0.11.3-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "java-jdk",
+          "perl-threaded"
+        ],
+        "build": "0",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2016-11-25 22:15:57.807000+00:00",
+      "md5": "217771f0b6c93eb9aacd6fb735290ec9",
+      "sha256": "",
+      "size": 9941274,
+      "full_name": "bioconda/fastqc/0.11.3/linux-64/fastqc-0.11.3-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/fastqc-0.11.3-0.tar.bz2",
+      "type": "conda",
+      "version": "0.11.3",
+      "ndownloads": 1087,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "font-ttf-dejavu-sans-mono",
+            "specs": []
+          },
+          {
+            "name": "openjdk",
+            "specs": []
+          },
+          {
+            "name": "perl",
+            "specs": [
+              [
+                "==",
+                "5.22.0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/fastqc-0.11.6-pl5.22.0_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "GPL >=3",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "font-ttf-dejavu-sans-mono",
+          "openjdk",
+          "perl 5.22.0*"
+        ],
+        "build": "pl5.22.0_1",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2018-01-20 17:36:31.814000+00:00",
+      "md5": "2a7e8967211e3fd751a74170ee2f4b0d",
+      "sha256": "",
+      "size": 10044845,
+      "full_name": "bioconda/fastqc/0.11.6/linux-64/fastqc-0.11.6-pl5.22.0_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/fastqc-0.11.6-pl5.22.0_1.tar.bz2",
+      "type": "conda",
+      "version": "0.11.6",
+      "ndownloads": 3360,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "openjdk",
+            "specs": []
+          },
+          {
+            "name": "perl",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "noarch/fastqc-0.11.2-1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "GPL",
+        "has_prefix": false,
+        "noarch": "generic",
+        "machine": null,
+        "platform": null,
+        "depends": [
+          "openjdk",
+          "perl"
+        ],
+        "build": "1",
+        "timestamp": 1530305513117,
+        "arch": null,
+        "operatingsystem": null,
+        "target-triplet": "None-any-None",
+        "subdir": "noarch"
+      },
+      "upload_time": "2018-06-29 20:53:23.161000+00:00",
+      "md5": "35c98766f89dd1ad762735d73f9a72e8",
+      "sha256": "",
+      "size": 821258,
+      "full_name": "bioconda/fastqc/0.11.2/noarch/fastqc-0.11.2-1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/fastqc-0.11.2-1.tar.bz2",
+      "type": "conda",
+      "version": "0.11.2",
+      "ndownloads": 5452,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "java-jdk",
+            "specs": []
+          },
+          {
+            "name": "perl",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/fastqc-0.10.1-1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "GPL",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "java-jdk",
+          "perl"
+        ],
+        "build": "1",
+        "timestamp": 1530486363917,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2018-07-01 23:06:18.546000+00:00",
+      "md5": "58a85745ff9b888b3a3e15c7373ae682",
+      "sha256": "",
+      "size": 520090,
+      "full_name": "bioconda/fastqc/0.10.1/osx-64/fastqc-0.10.1-1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/fastqc-0.10.1-1.tar.bz2",
+      "type": "conda",
+      "version": "0.10.1",
+      "ndownloads": 4696,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "java-jdk",
+            "specs": []
+          },
+          {
+            "name": "perl",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/fastqc-0.11.3-1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "GPL",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "java-jdk",
+          "perl"
+        ],
+        "build": "1",
+        "timestamp": 1530486403583,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2018-07-01 23:07:02.639000+00:00",
+      "md5": "aa06f4ac43041ce5e77e98a62de835ed",
+      "sha256": "",
+      "size": 9967680,
+      "full_name": "bioconda/fastqc/0.11.3/osx-64/fastqc-0.11.3-1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/fastqc-0.11.3-1.tar.bz2",
+      "type": "conda",
+      "version": "0.11.3",
+      "ndownloads": 4901,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "java-jdk",
+            "specs": []
+          },
+          {
+            "name": "perl",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/fastqc-0.11.3-1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "GPL",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "java-jdk",
+          "perl"
+        ],
+        "build": "1",
+        "timestamp": 1530911241397,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2018-07-06 21:09:01.038000+00:00",
+      "md5": "28c7f357accd0e88d686ccd777792b41",
+      "sha256": "",
+      "size": 9965871,
+      "full_name": "bioconda/fastqc/0.11.3/linux-64/fastqc-0.11.3-1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/fastqc-0.11.3-1.tar.bz2",
+      "type": "conda",
+      "version": "0.11.3",
+      "ndownloads": 1133,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "java-jdk",
+            "specs": []
+          },
+          {
+            "name": "perl",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/fastqc-0.10.1-1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "GPL",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "java-jdk",
+          "perl"
+        ],
+        "build": "1",
+        "timestamp": 1530911431484,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2018-07-06 21:12:04.770000+00:00",
+      "md5": "13dc7b8ad7aff3b54d575ff379d27a93",
+      "sha256": "",
+      "size": 519841,
+      "full_name": "bioconda/fastqc/0.10.1/linux-64/fastqc-0.10.1-1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/fastqc-0.10.1-1.tar.bz2",
+      "type": "conda",
+      "version": "0.10.1",
+      "ndownloads": 981,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "java-jdk",
+            "specs": []
+          },
+          {
+            "name": "perl-threaded",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/fastqc-0.10.1-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "java-jdk",
+          "perl-threaded"
+        ],
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "build": "0"
+      },
+      "upload_time": "2016-11-25 22:14:14.513000+00:00",
+      "md5": "e561bdd1ef27188971d56d154ea4f80c",
+      "sha256": "",
+      "size": 510543,
+      "full_name": "bioconda/fastqc/0.10.1/linux-64/fastqc-0.10.1-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/fastqc-0.10.1-0.tar.bz2",
+      "type": "conda",
+      "version": "0.10.1",
+      "ndownloads": 1145,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "java-jdk",
+            "specs": []
+          },
+          {
+            "name": "perl-threaded",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/fastqc-0.10.1-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "java-jdk",
+          "perl-threaded"
+        ],
+        "build": "0",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2016-11-25 22:25:00.942000+00:00",
+      "md5": "c47002682a734839cd5562d0968c4947",
+      "sha256": "",
+      "size": 510627,
+      "full_name": "bioconda/fastqc/0.10.1/osx-64/fastqc-0.10.1-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/fastqc-0.10.1-0.tar.bz2",
+      "type": "conda",
+      "version": "0.10.1",
+      "ndownloads": 408,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "java-jdk",
+            "specs": []
+          },
+          {
+            "name": "perl-threaded",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/fastqc-0.11.3-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "java-jdk",
+          "perl-threaded"
+        ],
+        "build": "0",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2016-11-25 22:41:32.309000+00:00",
+      "md5": "193ee5367e913214b6208700f427f578",
+      "sha256": "",
+      "size": 9940480,
+      "full_name": "bioconda/fastqc/0.11.3/osx-64/fastqc-0.11.3-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/fastqc-0.11.3-0.tar.bz2",
+      "type": "conda",
+      "version": "0.11.3",
+      "ndownloads": 184,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "specs": [],
+            "name": "java-jdk"
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/fastqc-0.11.5-1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "GPL",
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "java-jdk"
+        ],
+        "build": "1",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2016-04-15 17:40:01.955000+00:00",
+      "md5": "f63d2b6139d381faa910a430c5c34be0",
+      "sha256": "",
+      "size": 9953327,
+      "full_name": "bioconda/fastqc/0.11.5/linux-64/fastqc-0.11.5-1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/fastqc-0.11.5-1.tar.bz2",
+      "type": "conda",
+      "version": "0.11.5",
+      "ndownloads": 37712,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "java-jdk",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/fastqc-0.11.5-1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "GPL",
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "java-jdk"
+        ],
+        "build": "1",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2016-04-15 17:18:53.451000+00:00",
+      "md5": "56247114c73d5c8c37b84c1407836289",
+      "sha256": "",
+      "size": 9953267,
+      "full_name": "bioconda/fastqc/0.11.5/osx-64/fastqc-0.11.5-1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/fastqc-0.11.5-1.tar.bz2",
+      "type": "conda",
+      "version": "0.11.5",
+      "ndownloads": 2872,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "openjdk",
+            "specs": []
+          },
+          {
+            "name": "perl",
+            "specs": [
+              [
+                "==",
+                "5.22.0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/fastqc-0.11.5-pl5.22.0_2.tar.bz2",
+      "attrs": {
+        "build_number": 2,
+        "license": "GPL",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "openjdk",
+          "perl 5.22.0*"
+        ],
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "build": "pl5.22.0_2"
+      },
+      "upload_time": "2017-05-15 22:59:56.162000+00:00",
+      "md5": "6f2bbe3122fc8850e1949c7e727f1a53",
+      "sha256": "",
+      "size": 9946799,
+      "full_name": "bioconda/fastqc/0.11.5/linux-64/fastqc-0.11.5-pl5.22.0_2.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/fastqc-0.11.5-pl5.22.0_2.tar.bz2",
+      "type": "conda",
+      "version": "0.11.5",
+      "ndownloads": 10859,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "openjdk",
+            "specs": []
+          },
+          {
+            "name": "perl",
+            "specs": [
+              [
+                "==",
+                "5.22.0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/fastqc-0.11.5-pl5.22.0_2.tar.bz2",
+      "attrs": {
+        "build_number": 2,
+        "license": "GPL",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "openjdk",
+          "perl 5.22.0*"
+        ],
+        "build": "pl5.22.0_2",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2017-05-15 23:03:39.478000+00:00",
+      "md5": "b3927d4fb411b4dadd2680a5ad143bd6",
+      "sha256": "",
+      "size": 9946584,
+      "full_name": "bioconda/fastqc/0.11.5/osx-64/fastqc-0.11.5-pl5.22.0_2.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/fastqc-0.11.5-pl5.22.0_2.tar.bz2",
+      "type": "conda",
+      "version": "0.11.5",
+      "ndownloads": 842,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "specs": [],
+            "name": "openjdk"
+          },
+          {
+            "specs": [
+              [
+                "==",
+                "5.22.0"
+              ]
+            ],
+            "name": "perl"
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/fastqc-0.11.5-pl5.22.0_3.tar.bz2",
+      "attrs": {
+        "build_number": 3,
+        "license": "GPL",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "openjdk",
+          "perl 5.22.0*"
+        ],
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "build": "pl5.22.0_3"
+      },
+      "upload_time": "2017-10-28 07:22:04.455000+00:00",
+      "md5": "260a1988a0559d8e464356913355ac5d",
+      "sha256": "",
+      "size": 9967239,
+      "full_name": "bioconda/fastqc/0.11.5/osx-64/fastqc-0.11.5-pl5.22.0_3.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/fastqc-0.11.5-pl5.22.0_3.tar.bz2",
+      "type": "conda",
+      "version": "0.11.5",
+      "ndownloads": 2464,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "specs": [],
+            "name": "openjdk"
+          },
+          {
+            "specs": [
+              [
+                "==",
+                "5.22.0"
+              ]
+            ],
+            "name": "perl"
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/fastqc-0.11.5-pl5.22.0_3.tar.bz2",
+      "attrs": {
+        "build_number": 3,
+        "license": "GPL",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "openjdk",
+          "perl 5.22.0*"
+        ],
+        "build": "pl5.22.0_3",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2017-10-28 07:26:36.637000+00:00",
+      "md5": "ab48164b7de96e089b6e5a1a38f01948",
+      "sha256": "",
+      "size": 9968971,
+      "full_name": "bioconda/fastqc/0.11.5/linux-64/fastqc-0.11.5-pl5.22.0_3.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/fastqc-0.11.5-pl5.22.0_3.tar.bz2",
+      "type": "conda",
+      "version": "0.11.5",
+      "ndownloads": 11601,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "specs": [],
+            "name": "openjdk"
+          },
+          {
+            "specs": [
+              [
+                "==",
+                "5.22.0"
+              ]
+            ],
+            "name": "perl"
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/fastqc-0.11.2-pl5.22.0_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "openjdk",
+          "perl 5.22.0*"
+        ],
+        "build": "pl5.22.0_0",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2017-12-07 07:40:31.961000+00:00",
+      "md5": "c8869002e0107be2d4ac41550c5d3821",
+      "sha256": "",
+      "size": 820538,
+      "full_name": "bioconda/fastqc/0.11.2/linux-64/fastqc-0.11.2-pl5.22.0_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/fastqc-0.11.2-pl5.22.0_0.tar.bz2",
+      "type": "conda",
+      "version": "0.11.2",
+      "ndownloads": 1076,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "openjdk",
+            "specs": []
+          },
+          {
+            "name": "perl",
+            "specs": [
+              [
+                "==",
+                "5.22.0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/fastqc-0.11.2-pl5.22.0_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "openjdk",
+          "perl 5.22.0*"
+        ],
+        "subdir": "osx-64",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "build": "pl5.22.0_0"
+      },
+      "upload_time": "2017-12-07 07:44:53.451000+00:00",
+      "md5": "e0f7dd8398b26eb7649bebeecc3a200a",
+      "sha256": "",
+      "size": 819973,
+      "full_name": "bioconda/fastqc/0.11.2/osx-64/fastqc-0.11.2-pl5.22.0_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/fastqc-0.11.2-pl5.22.0_0.tar.bz2",
+      "type": "conda",
+      "version": "0.11.2",
+      "ndownloads": 2119,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "openjdk",
+            "specs": []
+          },
+          {
+            "name": "perl",
+            "specs": [
+              [
+                "==",
+                "5.22.0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/fastqc-0.11.6-pl5.22.0_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL >=3",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "openjdk",
+          "perl 5.22.0*"
+        ],
+        "build": "pl5.22.0_0",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2017-12-23 10:21:15.261000+00:00",
+      "md5": "f55922d3ea7315f60b14aee7e11e5d33",
+      "sha256": "",
+      "size": 10040978,
+      "full_name": "bioconda/fastqc/0.11.6/osx-64/fastqc-0.11.6-pl5.22.0_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/fastqc-0.11.6-pl5.22.0_0.tar.bz2",
+      "type": "conda",
+      "version": "0.11.6",
+      "ndownloads": 329,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "font-ttf-dejavu-sans-mono",
+            "specs": []
+          },
+          {
+            "name": "openjdk",
+            "specs": []
+          },
+          {
+            "name": "perl",
+            "specs": [
+              [
+                "==",
+                "5.22.0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/fastqc-0.11.7-pl5.22.0_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL >=3",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "font-ttf-dejavu-sans-mono",
+          "openjdk",
+          "perl 5.22.0*"
+        ],
+        "build": "pl5.22.0_0",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2018-01-30 20:03:18.113000+00:00",
+      "md5": "c8489f0d7baf61942f69da78f159cbb9",
+      "sha256": "",
+      "size": 10040954,
+      "full_name": "bioconda/fastqc/0.11.7/linux-64/fastqc-0.11.7-pl5.22.0_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/fastqc-0.11.7-pl5.22.0_0.tar.bz2",
+      "type": "conda",
+      "version": "0.11.7",
+      "ndownloads": 12603,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "font-ttf-dejavu-sans-mono",
+            "specs": []
+          },
+          {
+            "name": "openjdk",
+            "specs": []
+          },
+          {
+            "name": "perl",
+            "specs": [
+              [
+                "==",
+                "5.22.0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/fastqc-0.11.7-pl5.22.0_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL >=3",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "font-ttf-dejavu-sans-mono",
+          "openjdk",
+          "perl 5.22.0*"
+        ],
+        "build": "pl5.22.0_0",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2018-01-30 20:04:21.847000+00:00",
+      "md5": "43909053c3ad6a7928acba456df3549f",
+      "sha256": "",
+      "size": 10040742,
+      "full_name": "bioconda/fastqc/0.11.7/osx-64/fastqc-0.11.7-pl5.22.0_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/fastqc-0.11.7-pl5.22.0_0.tar.bz2",
+      "type": "conda",
+      "version": "0.11.7",
+      "ndownloads": 985,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "openjdk",
+            "specs": []
+          },
+          {
+            "name": "perl",
+            "specs": [
+              [
+                "==",
+                "5.22.0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/fastqc-0.11.7-pl5.22.0_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "GPL >=3",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "openjdk",
+          "perl 5.22.0*"
+        ],
+        "build": "pl5.22.0_1",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2018-04-11 17:20:09.296000+00:00",
+      "md5": "9ff6193794c6f9b63426f6e3912ef018",
+      "sha256": "",
+      "size": 10044098,
+      "full_name": "bioconda/fastqc/0.11.7/linux-64/fastqc-0.11.7-pl5.22.0_1.tar.bz2",
+      "download_url": "//api.anaconda.org/download/bioconda/fastqc/0.11.7/linux-64/fastqc-0.11.7-pl5.22.0_1.tar.bz2",
+      "type": "conda",
+      "version": "0.11.7",
+      "ndownloads": 4367,
+      "owner": "bioconda",
+      "labels": []
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "openjdk",
+            "specs": [
+              [
+                ">",
+                "8.0.121"
+              ]
+            ]
+          },
+          {
+            "name": "perl",
+            "specs": [
+              [
+                "==",
+                "5.22.0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/fastqc-0.11.7-pl5.22.0_2.tar.bz2",
+      "attrs": {
+        "build_number": 2,
+        "license": "GPL >=3",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "openjdk >8.0.121",
+          "perl 5.22.0*"
+        ],
+        "build": "pl5.22.0_2",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2018-04-12 23:19:57.175000+00:00",
+      "md5": "8863026ef0e247c1bfc8265d985027f5",
+      "sha256": "",
+      "size": 10045034,
+      "full_name": "bioconda/fastqc/0.11.7/linux-64/fastqc-0.11.7-pl5.22.0_2.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/fastqc-0.11.7-pl5.22.0_2.tar.bz2",
+      "type": "conda",
+      "version": "0.11.7",
+      "ndownloads": 1526,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "openjdk",
+            "specs": []
+          },
+          {
+            "name": "perl",
+            "specs": [
+              [
+                "==",
+                "5.22.0"
+              ]
+            ]
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/fastqc-0.11.7-pl5.22.0_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "GPL >=3",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "openjdk",
+          "perl 5.22.0*"
+        ],
+        "build": "pl5.22.0_1",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2018-04-11 17:16:48.049000+00:00",
+      "md5": "12ff05ca320cd89c851cbe3b50b8626f",
+      "sha256": "",
+      "size": 10045535,
+      "full_name": "bioconda/fastqc/0.11.7/osx-64/fastqc-0.11.7-pl5.22.0_1.tar.bz2",
+      "download_url": "//api.anaconda.org/download/bioconda/fastqc/0.11.7/osx-64/fastqc-0.11.7-pl5.22.0_1.tar.bz2",
+      "type": "conda",
+      "version": "0.11.7",
+      "ndownloads": 493,
+      "owner": "bioconda",
+      "labels": []
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "specs": [],
+            "name": "openjdk"
+          },
+          {
+            "specs": [
+              [
+                "==",
+                "5.22.0"
+              ]
+            ],
+            "name": "perl"
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/fastqc-0.11.6-pl5.22.0_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL >=3",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "openjdk",
+          "perl 5.22.0*"
+        ],
+        "subdir": "linux-64",
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "build": "pl5.22.0_0"
+      },
+      "upload_time": "2017-12-23 10:26:23.999000+00:00",
+      "md5": "ec1a038ce2376974d9f1573dffbbbfea",
+      "sha256": "",
+      "size": 10044021,
+      "full_name": "bioconda/fastqc/0.11.6/linux-64/fastqc-0.11.6-pl5.22.0_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/fastqc-0.11.6-pl5.22.0_0.tar.bz2",
+      "type": "conda",
+      "version": "0.11.6",
+      "ndownloads": 2167,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "font-ttf-dejavu-sans-mono",
+            "specs": []
+          },
+          {
+            "name": "openjdk",
+            "specs": []
+          },
+          {
+            "name": "perl",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/fastqc-0.11.6-2.tar.bz2",
+      "attrs": {
+        "build_number": 2,
+        "license": "GPL >=3",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "font-ttf-dejavu-sans-mono",
+          "openjdk",
+          "perl"
+        ],
+        "build": "2",
+        "timestamp": 1530305321979,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2018-06-29 20:50:22.398000+00:00",
+      "md5": "c95bec3a8a33022ff9ea97e01c8ffdcf",
+      "sha256": "",
+      "size": 10041239,
+      "full_name": "bioconda/fastqc/0.11.6/linux-64/fastqc-0.11.6-2.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/fastqc-0.11.6-2.tar.bz2",
+      "type": "conda",
+      "version": "0.11.6",
+      "ndownloads": 41301,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "openjdk",
+            "specs": [
+              [
+                ">=",
+                "8.0.122"
+              ]
+            ]
+          },
+          {
+            "name": "perl",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/fastqc-0.11.7-4.tar.bz2",
+      "attrs": {
+        "build_number": 4,
+        "license": "GPL >=3",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "openjdk >=8.0.122",
+          "perl"
+        ],
+        "build": "4",
+        "timestamp": 1530305698477,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2018-06-29 20:56:34.672000+00:00",
+      "md5": "46205fca94cd4ed3f5b479f2af838223",
+      "sha256": "",
+      "size": 10041722,
+      "full_name": "bioconda/fastqc/0.11.7/linux-64/fastqc-0.11.7-4.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/fastqc-0.11.7-4.tar.bz2",
+      "type": "conda",
+      "version": "0.11.7",
+      "ndownloads": 2856,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "font-ttf-dejavu-sans-mono",
+            "specs": []
+          },
+          {
+            "name": "openjdk",
+            "specs": []
+          },
+          {
+            "name": "perl",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/fastqc-0.11.6-2.tar.bz2",
+      "attrs": {
+        "build_number": 2,
+        "license": "GPL >=3",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "font-ttf-dejavu-sans-mono",
+          "openjdk",
+          "perl"
+        ],
+        "build": "2",
+        "timestamp": 1530305138653,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2018-06-29 20:46:26.424000+00:00",
+      "md5": "ec729e4208b3363137dad6df0c8209ad",
+      "sha256": "",
+      "size": 10042943,
+      "full_name": "bioconda/fastqc/0.11.6/osx-64/fastqc-0.11.6-2.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/fastqc-0.11.6-2.tar.bz2",
+      "type": "conda",
+      "version": "0.11.6",
+      "ndownloads": 832,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "openjdk",
+            "specs": [
+              [
+                ">=",
+                "8.0.144"
+              ]
+            ]
+          },
+          {
+            "name": "perl",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/fastqc-0.11.7-5.tar.bz2",
+      "attrs": {
+        "build_number": 5,
+        "license": "GPL >=3",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "openjdk >=8.0.144",
+          "perl"
+        ],
+        "build": "5",
+        "timestamp": 1535565879697,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2018-08-29 18:07:41.448000+00:00",
+      "md5": "64df11b72b327b8fd04b043403f7b13f",
+      "sha256": "",
+      "size": 10043061,
+      "full_name": "bioconda/fastqc/0.11.7/linux-64/fastqc-0.11.7-5.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/fastqc-0.11.7-5.tar.bz2",
+      "type": "conda",
+      "version": "0.11.7",
+      "ndownloads": 12386,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "openjdk",
+            "specs": [
+              [
+                ">=",
+                "8.0.144"
+              ]
+            ]
+          },
+          {
+            "name": "perl",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/fastqc-0.11.7-5.tar.bz2",
+      "attrs": {
+        "build_number": 5,
+        "license": "GPL >=3",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "openjdk >=8.0.144",
+          "perl"
+        ],
+        "build": "5",
+        "timestamp": 1535565834290,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2018-08-29 18:04:38.726000+00:00",
+      "md5": "655b257c89bf5de569517e6c82c20c28",
+      "sha256": "",
+      "size": 10042018,
+      "full_name": "bioconda/fastqc/0.11.7/osx-64/fastqc-0.11.7-5.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/fastqc-0.11.7-5.tar.bz2",
+      "type": "conda",
+      "version": "0.11.7",
+      "ndownloads": 759,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "openjdk",
+            "specs": [
+              [
+                ">=",
+                "8.0.144"
+              ]
+            ]
+          },
+          {
+            "name": "perl",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/fastqc-0.11.8-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL >=3",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "openjdk >=8.0.144",
+          "perl"
+        ],
+        "build": "0",
+        "timestamp": 1538734070869,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2018-10-05 10:10:31.825000+00:00",
+      "md5": "5d0048d9045fb8d379861f746faa5e78",
+      "sha256": "",
+      "size": 10042273,
+      "full_name": "bioconda/fastqc/0.11.8/linux-64/fastqc-0.11.8-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/fastqc-0.11.8-0.tar.bz2",
+      "type": "conda",
+      "version": "0.11.8",
+      "ndownloads": 31386,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "openjdk",
+            "specs": [
+              [
+                ">=",
+                "8.0.144"
+              ]
+            ]
+          },
+          {
+            "name": "perl",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/fastqc-0.11.8-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL >=3",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "openjdk >=8.0.144",
+          "perl"
+        ],
+        "build": "0",
+        "timestamp": 1538734154072,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2018-10-05 10:09:34.656000+00:00",
+      "md5": "3b19c75e97d070441f1d284ac43b9168",
+      "sha256": "",
+      "size": 10044152,
+      "full_name": "bioconda/fastqc/0.11.8/osx-64/fastqc-0.11.8-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/fastqc-0.11.8-0.tar.bz2",
+      "type": "conda",
+      "version": "0.11.8",
+      "ndownloads": 12416,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "font-ttf-dejavu-sans-mono",
+            "specs": []
+          },
+          {
+            "name": "fontconfig",
+            "specs": []
+          },
+          {
+            "name": "openjdk",
+            "specs": [
+              [
+                ">=",
+                "8.0.144"
+              ]
+            ]
+          },
+          {
+            "name": "perl",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "linux-64/fastqc-0.11.8-1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "GPL >=3",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "linux",
+        "depends": [
+          "font-ttf-dejavu-sans-mono",
+          "fontconfig",
+          "openjdk >=8.0.144",
+          "perl"
+        ],
+        "build": "1",
+        "timestamp": 1544708496108,
+        "arch": "x86_64",
+        "operatingsystem": "linux",
+        "target-triplet": "x86_64-any-linux",
+        "subdir": "linux-64"
+      },
+      "upload_time": "2018-12-13 13:45:10.287000+00:00",
+      "md5": "48d97761c795eeb10f4eb3962f187601",
+      "sha256": "",
+      "size": 10043493,
+      "full_name": "bioconda/fastqc/0.11.8/linux-64/fastqc-0.11.8-1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/linux-64/fastqc-0.11.8-1.tar.bz2",
+      "type": "conda",
+      "version": "0.11.8",
+      "ndownloads": 56386,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "font-ttf-dejavu-sans-mono",
+            "specs": []
+          },
+          {
+            "name": "fontconfig",
+            "specs": []
+          },
+          {
+            "name": "openjdk",
+            "specs": [
+              [
+                ">=",
+                "8.0.144"
+              ]
+            ]
+          },
+          {
+            "name": "perl",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/fastqc-0.11.8-1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "GPL >=3",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "font-ttf-dejavu-sans-mono",
+          "fontconfig",
+          "openjdk >=8.0.144",
+          "perl"
+        ],
+        "build": "1",
+        "timestamp": 1544723122151,
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2018-12-13 17:46:19.009000+00:00",
+      "md5": "d6097e58b5481a5321e183757f71f691",
+      "sha256": "",
+      "size": 10044315,
+      "full_name": "bioconda/fastqc/0.11.8/osx-64/fastqc-0.11.8-1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/fastqc-0.11.8-1.tar.bz2",
+      "type": "conda",
+      "version": "0.11.8",
+      "ndownloads": 15899,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "specs": [],
+            "name": "font-ttf-dejavu-sans-mono"
+          },
+          {
+            "specs": [],
+            "name": "openjdk"
+          },
+          {
+            "specs": [
+              [
+                "==",
+                "5.22.0"
+              ]
+            ],
+            "name": "perl"
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "osx-64/fastqc-0.11.6-pl5.22.0_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "GPL >=3",
+        "has_prefix": true,
+        "machine": "x86_64",
+        "platform": "osx",
+        "depends": [
+          "font-ttf-dejavu-sans-mono",
+          "openjdk",
+          "perl 5.22.0*"
+        ],
+        "build": "pl5.22.0_1",
+        "arch": "x86_64",
+        "operatingsystem": "darwin",
+        "target-triplet": "x86_64-any-darwin",
+        "subdir": "osx-64"
+      },
+      "upload_time": "2018-01-23 05:20:54.262000+00:00",
+      "md5": "ccde3cafc79a8215dee05438b14e7baa",
+      "sha256": "",
+      "size": 10041150,
+      "full_name": "bioconda/fastqc/0.11.6/osx-64/fastqc-0.11.6-pl5.22.0_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/osx-64/fastqc-0.11.6-pl5.22.0_1.tar.bz2",
+      "type": "conda",
+      "version": "0.11.6",
+      "ndownloads": 4761,
+      "owner": "bioconda",
+      "labels": [
+        "main",
+        "cf201901"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "openjdk",
+            "specs": [
+              [
+                ">=",
+                "8.0.144"
+              ]
+            ]
+          },
+          {
+            "name": "perl",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "noarch/fastqc-0.11.5-4.tar.bz2",
+      "attrs": {
+        "build_number": 4,
+        "license": "GPL >=3",
+        "has_prefix": false,
+        "noarch": "generic",
+        "machine": null,
+        "platform": null,
+        "depends": [
+          "openjdk >=8.0.144",
+          "perl"
+        ],
+        "build": "4",
+        "timestamp": 1571379127560,
+        "arch": null,
+        "operatingsystem": null,
+        "target-triplet": "None-any-None",
+        "subdir": "noarch"
+      },
+      "upload_time": "2019-10-18 06:15:50.024000+00:00",
+      "md5": "b6dc6943c2dfa60f8013f4d9ad91d2ed",
+      "sha256": "",
+      "size": 9972211,
+      "full_name": "bioconda/fastqc/0.11.5/noarch/fastqc-0.11.5-4.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/fastqc-0.11.5-4.tar.bz2",
+      "type": "conda",
+      "version": "0.11.5",
+      "ndownloads": 2271,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "font-ttf-dejavu-sans-mono",
+            "specs": []
+          },
+          {
+            "name": "fontconfig",
+            "specs": []
+          },
+          {
+            "name": "openjdk",
+            "specs": [
+              [
+                ">=",
+                "8.0.144"
+              ]
+            ]
+          },
+          {
+            "name": "perl",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "noarch/fastqc-0.11.8-2.tar.bz2",
+      "attrs": {
+        "build_number": 2,
+        "license": "GPL >=3",
+        "has_prefix": false,
+        "noarch": "generic",
+        "machine": null,
+        "platform": null,
+        "depends": [
+          "font-ttf-dejavu-sans-mono",
+          "fontconfig",
+          "openjdk >=8.0.144",
+          "perl"
+        ],
+        "build": "2",
+        "timestamp": 1572127803384,
+        "arch": null,
+        "operatingsystem": null,
+        "target-triplet": "None-any-None",
+        "subdir": "noarch"
+      },
+      "upload_time": "2019-10-26 22:15:15.919000+00:00",
+      "md5": "b898a9abc5ce3c45d51de0554fee4ffc",
+      "sha256": "",
+      "size": 10021668,
+      "full_name": "bioconda/fastqc/0.11.8/noarch/fastqc-0.11.8-2.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/fastqc-0.11.8-2.tar.bz2",
+      "type": "conda",
+      "version": "0.11.8",
+      "ndownloads": 83732,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "openjdk",
+            "specs": [
+              [
+                ">=",
+                "8.0.144"
+              ]
+            ]
+          },
+          {
+            "name": "perl",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "noarch/fastqc-0.11.7-6.tar.bz2",
+      "attrs": {
+        "build_number": 6,
+        "license": "GPL >=3",
+        "has_prefix": false,
+        "noarch": "generic",
+        "machine": null,
+        "platform": null,
+        "depends": [
+          "openjdk >=8.0.144",
+          "perl"
+        ],
+        "build": "6",
+        "timestamp": 1572128231525,
+        "arch": null,
+        "operatingsystem": null,
+        "target-triplet": "None-any-None",
+        "subdir": "noarch"
+      },
+      "upload_time": "2019-10-26 22:22:26.207000+00:00",
+      "md5": "e3133523ae3b8e774ee43de00e1304b3",
+      "sha256": "",
+      "size": 10040218,
+      "full_name": "bioconda/fastqc/0.11.7/noarch/fastqc-0.11.7-6.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/fastqc-0.11.7-6.tar.bz2",
+      "type": "conda",
+      "version": "0.11.7",
+      "ndownloads": 4067,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "font-ttf-dejavu-sans-mono",
+            "specs": []
+          },
+          {
+            "name": "fontconfig",
+            "specs": []
+          },
+          {
+            "name": "openjdk",
+            "specs": [
+              [
+                ">=",
+                "8.0.144"
+              ]
+            ]
+          },
+          {
+            "name": "perl",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "noarch/fastqc-0.11.9-0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL >=3",
+        "has_prefix": false,
+        "noarch": "generic",
+        "machine": null,
+        "platform": null,
+        "depends": [
+          "font-ttf-dejavu-sans-mono",
+          "fontconfig",
+          "openjdk >=8.0.144",
+          "perl"
+        ],
+        "build": "0",
+        "timestamp": 1579880148908,
+        "arch": null,
+        "operatingsystem": null,
+        "target-triplet": "None-any-None",
+        "subdir": "noarch"
+      },
+      "upload_time": "2020-01-24 15:40:34.860000+00:00",
+      "md5": "4728751963f861f7d18a824e585a384c",
+      "sha256": "",
+      "size": 10176285,
+      "full_name": "bioconda/fastqc/0.11.9/noarch/fastqc-0.11.9-0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/fastqc-0.11.9-0.tar.bz2",
+      "type": "conda",
+      "version": "0.11.9",
+      "ndownloads": 105714,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "openjdk",
+            "specs": [
+              [
+                ">=",
+                "8.0.144"
+              ]
+            ]
+          },
+          {
+            "name": "perl",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "noarch/fastqc-0.11.5-hdfd78af_5.tar.bz2",
+      "attrs": {
+        "build_number": 5,
+        "license": "GPL >=3",
+        "has_prefix": true,
+        "noarch": "generic",
+        "machine": null,
+        "platform": null,
+        "depends": [
+          "openjdk >=8.0.144",
+          "perl"
+        ],
+        "build": "hdfd78af_5",
+        "timestamp": 1616635653123,
+        "arch": null,
+        "operatingsystem": null,
+        "target-triplet": "None-any-None",
+        "subdir": "noarch"
+      },
+      "upload_time": "2021-03-25 01:31:33.663000+00:00",
+      "md5": "fc9acfa368602281f4d1cc8b1ddc9de4",
+      "sha256": "",
+      "size": 9993293,
+      "full_name": "bioconda/fastqc/0.11.5/noarch/fastqc-0.11.5-hdfd78af_5.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/fastqc-0.11.5-hdfd78af_5.tar.bz2",
+      "type": "conda",
+      "version": "0.11.5",
+      "ndownloads": 6028,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "openjdk",
+            "specs": [
+              [
+                ">=",
+                "8.0.144"
+              ]
+            ]
+          },
+          {
+            "name": "perl",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "noarch/fastqc-0.11.7-hdfd78af_7.tar.bz2",
+      "attrs": {
+        "build_number": 7,
+        "license": "GPL >=3",
+        "has_prefix": true,
+        "noarch": "generic",
+        "machine": null,
+        "platform": null,
+        "depends": [
+          "openjdk >=8.0.144",
+          "perl"
+        ],
+        "build": "hdfd78af_7",
+        "timestamp": 1616636049658,
+        "arch": null,
+        "operatingsystem": null,
+        "target-triplet": "None-any-None",
+        "subdir": "noarch"
+      },
+      "upload_time": "2021-03-25 01:38:08.483000+00:00",
+      "md5": "554f06258ba75dba0d40fe0a261baa80",
+      "sha256": "",
+      "size": 10014583,
+      "full_name": "bioconda/fastqc/0.11.7/noarch/fastqc-0.11.7-hdfd78af_7.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/fastqc-0.11.7-hdfd78af_7.tar.bz2",
+      "type": "conda",
+      "version": "0.11.7",
+      "ndownloads": 7824,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": {
+        "depends": [
+          {
+            "name": "font-ttf-dejavu-sans-mono",
+            "specs": []
+          },
+          {
+            "name": "fontconfig",
+            "specs": []
+          },
+          {
+            "name": "openjdk",
+            "specs": [
+              [
+                ">=",
+                "8.0.144"
+              ]
+            ]
+          },
+          {
+            "name": "perl",
+            "specs": []
+          }
+        ]
+      },
+      "distribution_type": "conda",
+      "basename": "noarch/fastqc-0.11.9-hdfd78af_1.tar.bz2",
+      "attrs": {
+        "build_number": 1,
+        "license": "GPL >=3",
+        "has_prefix": true,
+        "noarch": "generic",
+        "machine": null,
+        "platform": null,
+        "depends": [
+          "font-ttf-dejavu-sans-mono",
+          "fontconfig",
+          "openjdk >=8.0.144",
+          "perl"
+        ],
+        "build": "hdfd78af_1",
+        "timestamp": 1616636442855,
+        "arch": null,
+        "operatingsystem": null,
+        "target-triplet": "None-any-None",
+        "subdir": "noarch"
+      },
+      "upload_time": "2021-03-25 01:44:42.488000+00:00",
+      "md5": "abd0a12b10022d480c5c508e9170b1ed",
+      "sha256": "",
+      "size": 10170491,
+      "full_name": "bioconda/fastqc/0.11.9/noarch/fastqc-0.11.9-hdfd78af_1.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/fastqc-0.11.9-hdfd78af_1.tar.bz2",
+      "type": "conda",
+      "version": "0.11.9",
+      "ndownloads": 328341,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [],
+      "distribution_type": "conda",
+      "basename": "noarch/fastqc-0.12.1-hdfd78af_0.tar.bz2",
+      "attrs": {
+        "build_number": 0,
+        "license": "GPL >=3",
+        "has_prefix": true,
+        "noarch": "generic",
+        "machine": null,
+        "platform": null,
+        "depends": [
+          "font-ttf-dejavu-sans-mono",
+          "fontconfig",
+          "openjdk >=8.0.144",
+          "perl"
+        ],
+        "build": "hdfd78af_0",
+        "timestamp": 1677946722445,
+        "arch": null,
+        "operatingsystem": null,
+        "target-triplet": "None-any-None",
+        "subdir": "noarch"
+      },
+      "upload_time": "2023-03-04 16:21:57.061000+00:00",
+      "md5": "c9f6a4b12229f7331f79c9a00dd6e240",
+      "sha256": "",
+      "size": 11664291,
+      "full_name": "bioconda/fastqc/0.12.1/noarch/fastqc-0.12.1-hdfd78af_0.tar.bz2",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/fastqc-0.12.1-hdfd78af_0.tar.bz2",
+      "type": "conda",
+      "version": "0.12.1",
+      "ndownloads": 727320,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    },
+    {
+      "description": null,
+      "dependencies": [
+        "depends"
+      ],
+      "distribution_type": "conda",
+      "basename": "noarch/fastqc-0.13.0-hdfd78af_0.conda",
+      "attrs": {
+        "operatingsystem": null,
+        "machine": null,
+        "target-triplet": "None-any-None",
+        "has_prefix": true,
+        "subdir": "noarch",
+        "arch": null,
+        "build": "hdfd78af_0",
+        "build_number": 0,
+        "depends": [
+          "font-ttf-dejavu-sans-mono",
+          "fontconfig",
+          "openjdk >=8.0.144",
+          "python >=3",
+          "xz 5.*"
+        ],
+        "license": "GPL >=3",
+        "noarch": "generic",
+        "platform": null,
+        "timestamp": 1791046936812
+      },
+      "upload_time": "2026-10-04 06:07:22.208000+00:00",
+      "md5": "174cc3aad0ac0fa338a2e1e7aa3154bb",
+      "sha256": "05bf7ea1136779a76e8b547e73b54a89a5fbe17372552603f5736a2a03b344fa",
+      "size": 12968521,
+      "full_name": "bioconda/fastqc/0.13.0/noarch/fastqc-0.13.0-hdfd78af_0.conda",
+      "download_url": "//conda.anaconda.org/bioconda/noarch/fastqc-0.13.0-hdfd78af_0.conda",
+      "type": "conda",
+      "version": "0.13.0",
+      "ndownloads": 101409,
+      "owner": "bioconda",
+      "labels": [
+        "main"
+      ]
+    }
+  ]
+}

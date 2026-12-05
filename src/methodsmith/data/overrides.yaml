@@ -1,0 +1,90 @@
+# Curated preferred citation overrides for popular bioinformatics tools.
+# Every entry MUST specify: tool, doi, reason, reviewer, source, reviewed_on.
+# Optional bibliographic fields (title, authors, journal, year, volume, issue,
+# pages, url) are copied verbatim from verified Crossref / CFF / bio.tools
+# responses so offline mode works without inventing any metadata.
+
+overrides:
+  - tool: samtools
+    canonical_name: SAMtools
+    homepage: "http://www.htslib.org/"
+    biotools_id: samtools
+    licence: MIT
+    doi: "10.1093/gigascience/giab008"
+    reason: >
+      bio.tools lists both the 2009 format paper and the 2021 Twelve years of
+      SAMtools and BCFtools paper as Primary; nf-core/modules and current
+      SAMtools documentation recommend citing giab008.
+    reviewer: methodsmith-maintainers
+    source: "https://api.crossref.org/works/10.1093/gigascience/giab008"
+    reviewed_on: "2026-12-04"
+    citation:
+      title: "Twelve years of SAMtools and BCFtools"
+      authors:
+        - "Danecek, Petr"
+        - "Bonfield, James K"
+        - "Liddle, Jennifer"
+        - "Marshall, John"
+        - "Ohan, Valeriu"
+        - "Pollard, Martin O"
+        - "Whitwham, Andrew"
+        - "Keane, Thomas"
+        - "McCarthy, Shane A"
+        - "Davies, Robert M"
+        - "Li, Heng"
+      journal: "GigaScience"
+      year: 2021
+      volume: "10"
+      issue: "2"
+      pages: null
+      url: "https://doi.org/10.1093/gigascience/giab008"
+
+  - tool: multiqc
+    canonical_name: MultiQC
+    homepage: "https://github.com/MultiQC/MultiQC"
+    biotools_id: multiqc
+    licence: GPL-3.0
+    doi: "10.1093/bioinformatics/btw354"
+    reason: >
+      Preferred citation declared in MultiQC CITATION.cff and verified against
+      Crossref metadata.
+    reviewer: methodsmith-maintainers
+    source: "https://raw.githubusercontent.com/MultiQC/MultiQC/main/CITATION.cff"
+    reviewed_on: "2026-12-04"
+    citation:
+      title: "MultiQC: summarize analysis results for multiple tools and samples in a single report"
+      authors:
+        - "Ewels, Philip"
+        - "Magnusson, Måns"
+        - "Lundin, Sverker"
+        - "Käller, Max"
+      journal: "Bioinformatics"
+      year: 2016
+      volume: "32"
+      issue: "19"
+      pages: "3047-3048"
+      url: "https://doi.org/10.1093/bioinformatics/btw354"
+
+  - tool: bwa
+    canonical_name: BWA
+    homepage: "https://github.com/lh3/bwa"
+    biotools_id: bwa
+    licence: GPL-3.0-or-later
+    doi: "10.1093/bioinformatics/btp324"
+    reason: >
+      Bioconda meta.yaml lists three DOIs; Li & Durbin (2009) is the primary
+      BWA publication verified in Crossref and bio.tools.
+    reviewer: methodsmith-maintainers
+    source: "https://api.crossref.org/works/10.1093/bioinformatics/btp324"
+    reviewed_on: "2026-12-04"
+    citation:
+      title: "Fast and accurate short read alignment with Burrows–Wheeler transform"
+      authors:
+        - "Li, Heng"
+        - "Durbin, Richard"
+      journal: "Bioinformatics"
+      year: 2009
+      volume: "25"
+      issue: "14"
+      pages: "1754-1760"
+      url: "https://doi.org/10.1093/bioinformatics/btp324"

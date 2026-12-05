@@ -1,0 +1,315 @@
+{
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          4
+        ]
+      ],
+      "date-time": "2026-12-04T11:56:27Z",
+      "timestamp": 1796385387213,
+      "version": "4.11.3"
+    },
+    "reference-count": 6,
+    "publisher": "Oxford University Press (OUP)",
+    "issue": "19",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2016,
+              10,
+              26
+            ]
+          ],
+          "date-time": "2016-10-26T00:00:00Z",
+          "timestamp": 1477440000000
+        },
+        "content-version": "vor",
+        "delay-in-days": 132,
+        "URL": "http://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [],
+    "published-print": {
+      "date-parts": [
+        [
+          2016,
+          10,
+          1
+        ]
+      ]
+    },
+    "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>Motivation: Fast and accurate quality control is essential for studies involving next-generation sequencing data. Whilst numerous tools exist to quantify QC metrics, there is no common approach to flexibly integrate these across tools and large sample sets. Assessing analysis results across an entire project can be time consuming and error prone; batch effects and outlier samples can easily be missed in the early stages of analysis.</jats:p>\n                  <jats:p>Results: We present MultiQC, a tool to create a single report visualising output from multiple tools across many samples, enabling global trends and biases to be quickly identified. MultiQC can plot data from many common bioinformatics tools and is built to allow easy extension and customization.</jats:p>\n                  <jats:p>Availability and implementation: MultiQC is available with an GNU GPLv3 license on GitHub, the Python Package Index and Bioconda. Documentation and example reports are available at http://multiqc.info</jats:p>\n                  <jats:p>Contact: \u00a0phil.ewels@scilifelab.se</jats:p>",
+    "DOI": "10.1093/bioinformatics/btw354",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2016,
+          6,
+          16
+        ]
+      ],
+      "date-time": "2016-06-16T21:28:17Z",
+      "timestamp": 1466112497000
+    },
+    "page": "3047-3048",
+    "source": "Crossref",
+    "is-referenced-by-count": 11037,
+    "title": [
+      "MultiQC: summarize analysis results for multiple tools and samples in a single report"
+    ],
+    "prefix": "10.1093",
+    "volume": "32",
+    "author": [
+      {
+        "given": "Philip",
+        "family": "Ewels",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "1 Department of Biochemistry and Biophysics, Science for Life Laboratory, Stockholm University, Stockholm 106 91, Sweden,"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "M\u00e5ns",
+        "family": "Magnusson",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "2 Department of Molecular Medicine and Surgery, Science for Life Laboratory, Center for Molecular Medicine, Karolinska Institutet, Stockholm, Sweden"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Sverker",
+        "family": "Lundin",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "3 Science for Life Laboratory, School of Biotechnology, Division of Gene Technology, Royal Institute of Technology, Stockholm, Sweden"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Max",
+        "family": "K\u00e4ller",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "3 Science for Life Laboratory, School of Biotechnology, Division of Gene Technology, Royal Institute of Technology, Stockholm, Sweden"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "286",
+    "published-online": {
+      "date-parts": [
+        [
+          2016,
+          6,
+          16
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "2023020113463488400_btw354-B1",
+        "doi-asserted-by": "crossref",
+        "first-page": "9095",
+        "DOI": "10.1109/MCSE.2007.55",
+        "article-title": "Matplotlib: A 2D Graphics Environment",
+        "volume": "9",
+        "author": "Hunter",
+        "year": "2007",
+        "journal-title": "Comput. Sci. Eng"
+      },
+      {
+        "key": "2023020113463488400_btw354-B2",
+        "doi-asserted-by": "crossref",
+        "first-page": "733739",
+        "DOI": "10.1038/nrg2825",
+        "article-title": "Tackling the widespread and critical impact of batch effects in high-throughput data",
+        "volume": "11",
+        "author": "Leek",
+        "year": "2010",
+        "journal-title": "Nat. Rev. Genet"
+      },
+      {
+        "key": "2023020113463488400_btw354-B3",
+        "doi-asserted-by": "crossref",
+        "first-page": "709721",
+        "DOI": "10.1038/nrg3788",
+        "article-title": "Identifying and mitigating bias in next-generation sequencing methods for chromatin biology",
+        "volume": "15",
+        "author": "Meyer",
+        "year": "2014",
+        "journal-title": "Nat. Rev. Genet"
+      },
+      {
+        "key": "2023020113463488400_btw354-B4",
+        "doi-asserted-by": "crossref",
+        "first-page": "292",
+        "DOI": "10.1093/bioinformatics/btv566",
+        "article-title": "Qualimap 2: advanced multi-sample quality control for high-throughput sequencing data",
+        "volume": "32",
+        "author": "Okonechnikov",
+        "year": "2015",
+        "journal-title": "Bioinformatics"
+      },
+      {
+        "key": "2023020113463488400_btw354-B5",
+        "doi-asserted-by": "crossref",
+        "first-page": "87",
+        "DOI": "10.1186/gm208",
+        "article-title": "Overcoming bias and systematic errors in next generation sequencing data",
+        "volume": "2",
+        "author": "Taub",
+        "year": "2010",
+        "journal-title": "Genome Med"
+      },
+      {
+        "key": "2023020113463488400_btw354-B6",
+        "doi-asserted-by": "crossref",
+        "first-page": "21845",
+        "DOI": "10.1093/bioinformatics/bts356",
+        "article-title": "RSeQC: quality control of RNA-seq experiments",
+        "volume": "28",
+        "author": "Wang",
+        "year": "2012",
+        "journal-title": "Bioinformatics"
+      }
+    ],
+    "container-title": [
+      "Bioinformatics"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://academic.oup.com/bioinformatics/article-pdf/32/19/3047/49021359/bioinformatics_32_19_3047.pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "syndication"
+      },
+      {
+        "URL": "https://academic.oup.com/bioinformatics/article-pdf/32/19/3047/49021359/bioinformatics_32_19_3047.pdf",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2023,
+          2,
+          1
+        ]
+      ],
+      "date-time": "2023-02-01T18:50:10Z",
+      "timestamp": 1675277410000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://academic.oup.com/bioinformatics/article/32/19/3047/2196507"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2016,
+          6,
+          16
+        ]
+      ]
+    },
+    "references-count": 6,
+    "journal-issue": {
+      "issue": "19",
+      "published-print": {
+        "date-parts": [
+          [
+            2016,
+            10,
+            1
+          ]
+        ]
+      }
+    },
+    "URL": "https://doi.org/10.1093/bioinformatics/btw354",
+    "relation": {},
+    "ISSN": [
+      "1367-4811",
+      "1367-4803"
+    ],
+    "issn-type": [
+      {
+        "value": "1367-4811",
+        "type": "electronic"
+      },
+      {
+        "value": "1367-4803",
+        "type": "print"
+      }
+    ],
+    "subject": [],
+    "published-other": {
+      "date-parts": [
+        [
+          2016,
+          10,
+          1
+        ]
+      ]
+    },
+    "published": {
+      "date-parts": [
+        [
+          2016,
+          6,
+          16
+        ]
+      ]
+    }
+  }
+}
