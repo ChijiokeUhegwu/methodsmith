@@ -1,0 +1,15 @@
+name: amplicon-env
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - _libgcc_mutex=0.1=conda_forge
+  - bwa=0.7.17=he4a0461_11
+  - fastp=0.23.4=hadf994f_3
+  - python=3.11.8=hab00c5b_0_cpython
+  - samtools=1.19.2=h50ea8bc_1
+  - pip=24.0=pyhd8ed1ab_0
+  - pip:
+      - multiqc==1.21
+prefix: /home/researcher/miniforge3/envs/amplicon-env

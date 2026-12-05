@@ -1,0 +1,6 @@
+tool,version
+fastqc,0.12.1
+samtools,v1.19.2
+bwa,
+multiqc,latest
+This is not a valid CSV line with extra prose

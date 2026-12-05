@@ -1,0 +1,11 @@
+"NFCORE_RNASEQ:RNASEQ:FASTQC":
+  fastqc: 0.12.1
+"NFCORE_RNASEQ:RNASEQ:TRIMGALORE":
+  cutadapt: "4.6"
+  trimgalore: 0.6.10
+"NFCORE_RNASEQ:RNASEQ:STAR_ALIGN":
+  star: 2.7.11b
+  samtools: 1.19.2
+"Workflow":
+  nf-core/rnaseq: 3.14.0
+  Nextflow: 24.10.0

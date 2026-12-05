@@ -1,0 +1,16 @@
+{
+  "processes": [
+    {
+      "name": "NFCORE_PIPE:FASTQC",
+      "container": "quay.io/biocontainers/fastqc:0.12.1--hdfd78af_0"
+    },
+    {
+      "name": "NFCORE_PIPE:SAMTOOLS_SORT",
+      "container": "quay.io/biocontainers/samtools:1.19.2--h50ea8bc_1"
+    },
+    {
+      "name": "NFCORE_PIPE:CUSTOM",
+      "container": "ubuntu:latest"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+# This file may be used to create an environment using:
+# $ conda create --name <env> --file <this file>
+# platform: linux-64
+# created-by: conda 24.1.2
+bcftools=1.19=h8b25389_1
+bwa=0.7.17=he4a0461_11
+minimap2=2.26=he4a0461_2
+python=3.11.6=hab00c5b_0_cpython
+multiqc=1.21=pypi_0

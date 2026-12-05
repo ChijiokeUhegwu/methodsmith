@@ -1,0 +1,16 @@
+name: rnaseq-qc
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python=3.11.6
+  - bioconda::fastqc=0.12.1
+  - bioconda::star=2.7.11b
+  - samtools=1.19.2
+  - subread=2.0.6
+  - multiqc>=1.19
+  - trim-galore
+  - pip:
+      - cutadapt==4.6
+      - rseqc>=5.0

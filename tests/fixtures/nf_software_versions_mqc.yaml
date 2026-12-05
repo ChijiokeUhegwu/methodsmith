@@ -1,0 +1,10 @@
+# id: 'software_versions'
+# section_name: 'nf-core Software Versions'
+# plot_type: 'html'
+data:
+  "FASTQC":
+    fastqc: 0.12.1
+  "MULTIQC":
+    multiqc: 1.21
+  "SAMTOOLS_SORT":
+    samtools: 1.19.2

@@ -1,0 +1,8 @@
+# Bioinformatics containers used in pipeline
+quay.io/biocontainers/fastqc:0.12.1--hdfd78af_0
+docker://quay.io/biocontainers/samtools:1.19.2--h50ea8bc_1
+community.wave.seqera.io/library/fastp:1.0.1--c8b87fe62dcc103c
+ghcr.io/ewels/multiqc:v1.21
+ubuntu:latest
+quay.io/biocontainers/bwa
+fastqc-0.12.1--hdfd78af_0.sif

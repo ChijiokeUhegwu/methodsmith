@@ -1,0 +1,6 @@
+# Tools used in analysis
+- fastqc 0.12.1
+- samtools==1.19.2
+- bwa>=0.7.17
+- trimmomatic
+Please remember to run QC before alignment!
