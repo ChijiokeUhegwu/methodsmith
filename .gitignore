@@ -1,0 +1,28 @@
+# Python & environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# Tool caches
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local caches & secrets
+.env
+.env.*
+*.local
+cache/
+.cache/
+
+# Project-specific files
+AGENTS.md
+PRD.md

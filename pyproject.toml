@@ -1,0 +1,81 @@
+[build-system]
+requires = ["hatchling>=1.27.0,<2.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "methodsmith"
+version = "0.1.0"
+description = "From pipeline environment to verified methods text, with citations you can trust."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+authors = [
+  { name = "Chijioke Uhegwu" },
+]
+keywords = ["bioinformatics", "mcp", "citations", "methods", "reproducibility", "conda", "nextflow"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+dependencies = [
+  "fastmcp>=4.2.6,<5.0",
+  "httpx>=0.28.1,<1.0",
+  "platformdirs>=4.14.9,<5.0",
+  "pydantic>=2.14.4,<3.0",
+  "PyYAML>=6.0.4,<7.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/ChijiokeUhegwu/methodsmith"
+Repository = "https://github.com/ChijiokeUhegwu/methodsmith"
+Issues = "https://github.com/ChijiokeUhegwu/methodsmith/issues"
+Changelog = "https://github.com/ChijiokeUhegwu/methodsmith/blob/main/CHANGELOG.md"
+
+[project.scripts]
+methodsmith = "methodsmith.server:main"
+
+[dependency-groups]
+dev = [
+  "mypy>=2.4.1,<3.0",
+  "pytest>=9.2.0,<10.0",
+  "pytest-asyncio>=1.5.0,<2.0",
+  "respx>=0.22.0,<1.0",
+  "ruff>=0.15.0,<1.0",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/methodsmith"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+  "live: live API tests excluded from the default offline test run",
+]
+addopts = "-m 'not live'"
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+
+[tool.ruff]
+target-version = "py311"
+line-length = 88
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "RUF"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+warn_return_any = true
+warn_unused_configs = true
+mypy_path = "src"
+
+[[tool.mypy.overrides]]
+module = "yaml"
+ignore_missing_imports = true
