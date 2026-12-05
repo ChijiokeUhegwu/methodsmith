@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use methodsmith in your research, please cite it using the metadata below."
+title: "methodsmith: From pipeline environment to verified methods text, with citations you can trust"
+version: 0.1.0
+date-released: 2026-12-05
+license: MIT
+repository-code: "https://github.com/ChijiokeUhegwu/methodsmith"
+authors:
+  - family-names: "Uhegwu"
+    given-names: "Chijioke"
+    alias: "ChijiokeUhegwu"
+keywords:
+  - bioinformatics
+  - reproducibility
+  - mcp
+  - citations
+  - methods
+  - conda
+  - nextflow
