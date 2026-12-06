@@ -4,6 +4,8 @@
 
 `methodsmith` is a local, read-only Python MCP (Model Context Protocol) server built with FastMCP over `stdio` transport. It reads bioinformatics pipeline environment definitions, resolves canonical tool identities and citations with explicit provenance, detects reference database versions, and drafts reproducible methods paragraphs with a gaps report.
 
+![Tool Demo](methodsmith-demo-video.mp4)
+
 ## Non-negotiable principles
 
 - **Never invent a citation:** Every DOI, author, title, and year comes from verified metadata registries (`Bioconda`, `bio.tools`, `nf-core/modules`, repository `CITATION.cff`/`README`, `Crossref`) or `data/overrides.yaml`, with provenance (`source`, `identifier`, `url`, `retrieved_on`).
@@ -12,7 +14,7 @@
 
 ## Installation and running
 
-Run with `uvx` (zero-install once published to PyPI):
+Run with `uvx`:
 
 ```bash
 uvx methodsmith
@@ -72,6 +74,10 @@ Data processing was performed using fastqc v0.12.1 [andrews2016] and samtools v1
 
 ## Example prompts
 
+### Parse & resolve
+
+> Use `methodsmith` to parse `conda_environment.yml`, resolve the tools, and fetch BibTeX citations with provenance.
+
 ### Conda environment parsing
 
 > Parse `environment.yml` using `parse_environment` and list any unpinned or conflicting packages.
@@ -80,17 +86,9 @@ Data processing was performed using fastqc v0.12.1 [andrews2016] and samtools v1
 
 > Resolve `fastqc` and `samtools` with `resolve_tool`, fetch their BibTeX citations via `get_citation`, and check `nextflow.config` with `detect_databases`.
 
-### Methods generation & report export
-
-> Draft a concise passive-voice methods paragraph from this inventory using `generate_methods` and export a Markdown report with the gaps report via `export_report`.
-
 ### Manuscript methods audit
 
 > Audit this manuscript paragraph against my pipeline inventory using `check_methods_text`.
-
-### Parse & resolve
-
-> Use `methodsmith` to parse `conda_environment.yml`, resolve the tools, and fetch BibTeX citations with provenance.
 
 ### Database detection & methods draft
 
