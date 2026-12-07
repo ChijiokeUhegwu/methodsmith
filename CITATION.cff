@@ -7,8 +7,9 @@ license: MIT
 repository-code: "https://github.com/ChijiokeUhegwu/methodsmith"
 authors:
   - family-names: "Uhegwu"
-    given-names: "Chijioke"
+    given-names: "Chijioke Christopher"
     alias: "ChijiokeUhegwu"
+    orcid: "https://orcid.org/0000-0001-8711-4438"
 keywords:
   - bioinformatics
   - reproducibility
