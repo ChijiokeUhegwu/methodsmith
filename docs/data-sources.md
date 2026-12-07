@@ -1,6 +1,6 @@
 # External data sources, licences, and terms of use
 
-This document records the upstream registries and metadata sources queried by `methodsmith`, along with their licences, terms, and privacy constraints (`AGENTS.md` section 9, `PRD.md` section 13).
+This document records the upstream registries and metadata sources queried by `methodsmith`, along with their licences, terms, and privacy safeguards.
 
 | Source | Endpoint / Origin | Licence / Terms | Data sent outbound | Notes |
 |---|---|---|---|---|
@@ -9,7 +9,7 @@ This document records the upstream registries and metadata sources queried by `m
 | **conda-forge feedstocks** | `https://raw.githubusercontent.com/conda-forge/{tool}-feedstock/main/recipe/meta.yaml` | BSD-3-Clause (`conda-forge`) | Package name only | Queried when ecosystem is `conda-forge` or Bioconda lookup misses. |
 | **bio.tools** | `https://bio.tools/api/tool/` | CC-BY 4.0 (ELIXIR bio.tools registry metadata) | Tool name or bio.tools ID only | Used for canonical metadata, publications, and primary/alternate citation roles. |
 | **nf-core/modules** | `https://raw.githubusercontent.com/nf-core/modules/master/modules/nf-core/.../meta.yml` | MIT Licence (`nf-core/modules`) | Tool name only | Used for `doi`, `biotools` identifiers, homepage, and licence metadata. |
-| **Upstream GitHub repositories (`CITATION.cff` / `README.md`)** | `https://raw.githubusercontent.com/{owner}/{repo}/...` | Per-repository open-source licence | Repository `owner/repo` derived from resolved homepage/dev URL only | Fetched only when sources 1–3 fail to yield a citation (`PRD.md` section 10). |
+| **Upstream GitHub repositories (`CITATION.cff` / `README.md`)** | `https://raw.githubusercontent.com/{owner}/{repo}/...` | Per-repository open-source licence | Repository `owner/repo` derived from resolved homepage/dev URL only | Fetched only when sources 1–3 fail to yield a citation. |
 | **Crossref REST API** | `https://api.crossref.org/works/{doi}` | Public API; metadata records are public domain / CC0 facts; polite pool requested via `User-Agent` (and optional `METHODSMITH_CONTACT_EMAIL`) | DOI string only | Used to retrieve bibliographic fields for formatting DOIs into BibTeX, RIS, and plain text. Never used for discovery. |
 | **Curated overrides** | Packaged `src/methodsmith/data/overrides.yaml` | MIT Licence (`methodsmith`) | None (local) | Offline-capable curated overrides with explicit source, reason, and reviewer fields. |
 

@@ -170,8 +170,6 @@ def export_inventory_report(
 ) -> ToolResponse:
     """Bundle inventory, citations, methods draft, and gaps report for export.
 
-    Implements ``FR-027``, ``FR-028``, ``FR-029``, and ``FR-030``.
-
     Args:
         inventory: Verified inventory dictionary.
         format: Requested output format (``markdown``, ``bibtex``, ``json``, or

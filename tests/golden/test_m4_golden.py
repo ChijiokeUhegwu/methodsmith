@@ -9,8 +9,8 @@ from methodsmith.databases import detect_databases_input
 FIXTURES_DIR = Path(__file__).resolve().parent.parent / "fixtures"
 
 
-def test_golden_prd_kraken2_path_example() -> None:
-    """Matches PRD section 9.4 path-pattern database detection behaviour."""
+def test_golden_kraken2_path_example() -> None:
+    """Matches expected path-pattern database detection behaviour."""
     res = detect_databases_input(
         content="params.kraken2_db = '/data/dbs/exampledb_20240101'"
     )

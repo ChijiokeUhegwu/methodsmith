@@ -218,7 +218,7 @@ def resolve_repo_citation(
 ) -> RepoCitationResult | None:
     """Resolve citations from ``CITATION.cff`` or README in upstream GitHub repos.
 
-    Called only when sources 1-3 fail to return a citation (PRD section 10).
+    Called only when sources 1-3 fail to return a citation.
 
     Args:
         repo_urls: Candidate URLs discovered from package metadata.

@@ -268,8 +268,8 @@ def build_gap_report(
 ) -> GapReport:
     """Build a complete ``GapReport`` from normalised inventory records.
 
-    Implements ``FR-028`` (tools without citations, databases without versions,
-    ambiguous matches, unpinned versions, and unparsed lines).
+    Covers tools without citations, databases without versions, ambiguous
+    matches, unpinned versions, and unparsed lines.
 
     Args:
         tools: Normalised tools list.
@@ -364,7 +364,7 @@ def build_gap_report(
 def normalize_inventory(raw_inventory: Any) -> NormalizedInventory:
     """Validate and normalise a raw inventory dictionary from MCP callers.
 
-    Accepts PRD section 15 ``Inventory`` structures as well as bundles
+    Accepts ``Inventory`` structures as well as bundles
     containing ``unresolved`` databases or ``get_citation`` shapes.
 
     Args:

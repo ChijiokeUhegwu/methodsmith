@@ -1,6 +1,6 @@
 # Accuracy and Performance Benchmark (M6)
 
-This document records the reproducible offline benchmark evaluating `methodsmith` across **10 real, open-source bioinformatics pipelines** from `nf-core` (`PRD.md` section 16 & section 13).
+This document records the reproducible offline benchmark evaluating `methodsmith` across **10 real, open-source bioinformatics pipelines** from `nf-core`.
 
 **Run date:** 2026-12-04  
 **Harness:** [tests/unit/test_benchmark.py](file:///c:/Users/Chijioke%20Uhegwu/Desktop/Product%20Folder/methodsmith/tests/unit/test_benchmark.py)  
@@ -11,7 +11,7 @@ This document records the reproducible offline benchmark evaluating `methodsmith
 
 ## 1. Pre-benchmark target thresholds
 
-Set prior to running the benchmark (`PRD.md` sections 13 & 16):
+Targets were set before running the benchmark:
 
 | Metric | Target threshold | Measured result | Status |
 |---|---|---|---|

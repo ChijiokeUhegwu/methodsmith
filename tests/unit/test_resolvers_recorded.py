@@ -148,7 +148,8 @@ def test_source_conflict_returns_both_citations_at_low_confidence(
     tmp_path: Path,
 ) -> None:
     """Disagreeing sources return preferred + alternate and set confidence to low."""
-    # STUB: synthetic conflicting tool combining two real Crossref DOIs to test FR-014.
+    # STUB: synthetic conflict combining two real Crossref DOIs to test
+    # citation conflict handling.
     stub_tool = "stubconflicttool"
     respx.get(f"https://api.anaconda.org/package/bioconda/{stub_tool}").mock(
         return_value=httpx.Response(404)

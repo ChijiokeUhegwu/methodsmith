@@ -84,9 +84,6 @@ def resolve_tool_entry(
 ) -> ToolResponse:
     """Resolve a tool name to a canonical tool record with confidence and provenance.
 
-    Implements ``FR-011``, ``FR-015``, ``FR-030``, ``FR-032``, ``FR-033``, and
-    ``FR-035``.
-
     Args:
         name: Tool or package name to resolve.
         version: Optional version string from environment parsing.
@@ -391,10 +388,6 @@ def get_citation_entry(
     client: httpx.Client | None = None,
 ) -> ToolResponse:
     """Resolve and format the preferred and alternate citations for a tool.
-
-    Implements PRD section 10 source priority order, Q4 multi-citation policy,
-    Q7 curated override precedence, and ``FR-012`` through ``FR-019``,
-    ``FR-030``, ``FR-032``, ``FR-033``, and ``FR-035``.
 
     Args:
         tool: Tool name string or a resolved tool record dictionary.

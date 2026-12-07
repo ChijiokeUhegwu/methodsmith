@@ -25,7 +25,7 @@ class CitationRole(StrEnum):
 
 
 class ErrorCode(StrEnum):
-    """Standard error codes defined in PRD section 9."""
+    """Standard error codes returned by MCP tools."""
 
     INVALID_INPUT = "INVALID_INPUT"
     UNSUPPORTED_FORMAT = "UNSUPPORTED_FORMAT"
@@ -41,7 +41,7 @@ class ErrorDetail(BaseModel):
     """Detailed structured error payload returned to MCP clients.
 
     Attributes:
-        code: Machine-readable error code from PRD section 9.
+        code: Machine-readable error code.
         message: Clear description of what failed.
         hint: Actionable guidance for resolving the error.
     """
@@ -66,7 +66,7 @@ class ErrorResponse(BaseModel):
 
 
 class MethodsmithError(Exception):
-    """Domain exception carrying a structured PRD section 9 error payload.
+    """Domain exception carrying a structured error payload.
 
     Args:
         code: Machine-readable error code.
@@ -98,7 +98,7 @@ class MethodsmithError(Exception):
         """Serialise this exception as a JSON-compatible dictionary.
 
         Returns:
-            Dictionary matching the PRD section 9 error shape.
+            Dictionary matching the standard error shape.
         """
         return self.to_response().model_dump(mode="json")
 
@@ -140,7 +140,7 @@ class ParseEnvironmentData(BaseModel):
 
 
 class ToolResponse(BaseModel):
-    """Standard MCP tool success envelope defined in PRD section 9.
+    """Standard MCP tool success envelope.
 
     Attributes:
         summary: Human-readable overview of the tool result.
@@ -154,7 +154,7 @@ class ToolResponse(BaseModel):
 
 
 class ToolRecord(BaseModel):
-    """Canonical resolved tool record defined in PRD section 15.
+    """Canonical resolved tool record.
 
     Attributes:
         name: Tool name as found in the input.
@@ -185,7 +185,7 @@ class ToolRecord(BaseModel):
 
 
 class DatabaseRecord(BaseModel):
-    """Detected reference database record defined in PRD section 15.
+    """Detected reference database record.
 
     Attributes:
         name: Canonical or detected database name.
@@ -206,7 +206,7 @@ class DatabaseRecord(BaseModel):
 
 
 class ProvenanceRecord(BaseModel):
-    """Provenance metadata required on every citation in PRD section 10.
+    """Provenance metadata required on every citation.
 
     Attributes:
         source: Registry or metadata source name.
@@ -222,7 +222,7 @@ class ProvenanceRecord(BaseModel):
 
 
 class CitationRecord(BaseModel):
-    """Resolved citation record defined in PRD section 15.
+    """Resolved citation record.
 
     Attributes:
         key: Citation key used in generated methods text.
@@ -242,7 +242,7 @@ class CitationRecord(BaseModel):
 
 
 class GapReport(BaseModel):
-    """Unresolved items and reproducibility gaps defined in PRD section 15.
+    """Unresolved items and reproducibility gaps.
 
     Attributes:
         tools_without_citation: Tools for which no citation could be resolved.
@@ -260,7 +260,7 @@ class GapReport(BaseModel):
 
 
 class Inventory(BaseModel):
-    """Complete environment inventory bundle defined in PRD section 15.
+    """Complete environment inventory bundle.
 
     Attributes:
         tools: Normalised and/or resolved tool records.

@@ -1,4 +1,4 @@
-"""Unit tests for Pydantic models and PRD section 9 error envelopes."""
+"""Unit tests for Pydantic models and error envelopes."""
 
 from __future__ import annotations
 
@@ -23,7 +23,7 @@ from methodsmith.models import (
 
 
 def test_methodsmith_error_envelope_shape() -> None:
-    """MethodsmithError serialises to the PRD section 9 error envelope."""
+    """MethodsmithError serialises to the standard error envelope."""
     err = MethodsmithError(
         code=ErrorCode.UNSUPPORTED_FORMAT,
         message="Could not detect the input format.",
@@ -64,8 +64,8 @@ def test_parse_environment_response_models() -> None:
     assert dumped["warnings"] == []
 
 
-def test_prd_section_15_inventory_models() -> None:
-    """Section 15 models instantiate with expected defaults and enums."""
+def test_inventory_models() -> None:
+    """Inventory models instantiate with expected defaults and enums."""
     today = date(2026, 12, 4)
     tool = ToolRecord(
         name="samtools",

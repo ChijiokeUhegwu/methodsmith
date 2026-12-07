@@ -48,8 +48,8 @@ def build_user_agent() -> str:
 def validate_tool_identifier(name: str) -> str:
     """Validate that a tool identifier is safe to send to external APIs.
 
-    Enforces ``FR-035`` by rejecting paths, file contents, whitespace, and
-    control characters before any outbound request is constructed.
+    Rejects paths, file contents, whitespace, and control characters before
+    any outbound request is constructed.
 
     Args:
         name: Raw tool name or bio.tools identifier.

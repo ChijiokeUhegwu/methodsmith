@@ -1,4 +1,4 @@
-"""Deterministic template-based methods paragraph generator (PRD section 12)."""
+"""Deterministic template-based methods paragraph generator."""
 
 from __future__ import annotations
 
@@ -187,8 +187,9 @@ def generate_methods_draft(
 ) -> ToolResponse:
     """Draft a deterministic methods paragraph from a verified inventory.
 
-    Implements ``FR-025``, ``FR-026``, ``FR-028``, ``FR-029``, and PRD
-    section 12 rules. Never invents tools, versions, parameters, or citations.
+    Uses deterministic templates and never invents tools, versions,
+    parameters, or citations.
+
     When ``max_words`` is supplied, dynamically steps down template verbosity
     without altering or dropping verified tools, versions, databases, or
     citation keys; if the minimum factual enumeration still exceeds

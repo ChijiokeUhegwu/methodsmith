@@ -19,7 +19,7 @@ from methodsmith.parsers.containers import is_container_list, parse_containers
 from methodsmith.parsers.nextflow import is_nextflow_input, parse_nextflow
 from methodsmith.parsers.tools import is_plain_tool_list, parse_plain_tools
 
-MAX_INPUT_BYTES = 1_048_576  # 1 MiB (FR-036)
+MAX_INPUT_BYTES = 1_048_576  # 1 MiB
 SUPPORTED_FORMATS = frozenset({"conda", "nextflow", "containers", "tools"})
 IMPLEMENTED_FORMATS = frozenset({"conda", "nextflow", "containers", "tools"})
 
@@ -38,8 +38,8 @@ def resolve_input_text(
 ) -> str:
     """Load and validate raw input text from pasted ``content`` or a local ``path``.
 
-    Enforces ``FR-010`` (content or path), ``FR-036`` (input size limit), and
-    ``FR-037`` (readable regular file check).
+    Enforces the content-or-path requirement, the input size limit, and the
+    readable-regular-file check.
 
     Args:
         content: Raw pasted environment text.

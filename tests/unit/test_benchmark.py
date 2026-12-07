@@ -23,7 +23,7 @@ BENCH_RECORDED_DIR = Path(__file__).resolve().parent.parent / "recorded" / "benc
 
 _DOI_IN_TEXT_RE = re.compile(r"10\.\d{4,9}/[^\s\)\]>\"']+")
 
-# Pre-benchmark target thresholds (PRD section 16 & section 13)
+# Pre-benchmark target thresholds
 TARGET_TOOL_RECALL = 0.95
 TARGET_VERSION_ACCURACY = 1.00
 TARGET_CITATION_PRECISION = 0.90

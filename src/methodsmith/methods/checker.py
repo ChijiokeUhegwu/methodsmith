@@ -86,8 +86,8 @@ def check_methods_against_inventory(
 ) -> ToolResponse:
     """Compare an existing methods paragraph against a verified inventory.
 
-    Implements ``FR-031`` and PRD section 9.7: reports missing tools,
-    version mismatches, uncited tools, and unrecognised versioned mentions.
+    Reports missing tools, version mismatches, uncited tools, and
+    unrecognised versioned mentions.
 
     Args:
         text: Draft or submitted methods paragraph text.

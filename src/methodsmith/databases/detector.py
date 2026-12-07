@@ -151,9 +151,6 @@ def detect_databases_input(
 ) -> ToolResponse:
     """Detect reference databases and versions from configs, paths, and hints.
 
-    Implements ``FR-020``, ``FR-021``, ``FR-022``, ``FR-023``, ``FR-024``,
-    ``FR-029``, ``FR-030``, ``FR-034``, ``FR-036``, and ``FR-037``.
-
     Args:
         content: Raw configuration, path list, or log content.
         path: Local filesystem path to a readable regular file.
