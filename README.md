@@ -6,6 +6,8 @@
 
 Project documents: [CONTRIBUTING.md](CONTRIBUTING.md) (overrides and database registry) · [CITATION.cff](CITATION.cff) (citation metadata).
 
+<!-- mcp-name: io.github.ChijiokeUhegwu/methodsmith -->
+
 ## Demo
 
 [![Watch the MethodSmith Demo](https://img.youtube.com/vi/tYFtFjbSxLk/maxresdefault.jpg)](https://youtu.be/tYFtFjbSxLk)
