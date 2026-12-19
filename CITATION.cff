@@ -1,10 +1,14 @@
 cff-version: 1.2.0
 message: "If you use methodsmith in your research, please cite it using the metadata below."
 title: "methodsmith: From pipeline environment to verified methods text, with citations you can trust"
-version: 0.1.0
-date-released: 2026-12-05
+version: 0.1.1
+date-released: 2026-12-19
 license: MIT
 repository-code: "https://github.com/ChijiokeUhegwu/methodsmith"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24946577"
+    description: "Concept DOI representing all versions of methodsmith on Zenodo."
 authors:
   - family-names: "Uhegwu"
     given-names: "Chijioke Christopher"

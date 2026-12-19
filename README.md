@@ -1,5 +1,10 @@
 # methodsmith
 
+[![PyPI version](https://img.shields.io/pypi/v/methodsmith)](https://pypi.org/project/methodsmith/)
+[![MCP Registry](https://img.shields.io/badge/MCP_Registry-io.github.ChijiokeUhegwu%2Fmethodsmith-blue)](https://registry.modelcontextprotocol.io/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24946577.svg)](https://doi.org/10.5281/zenodo.24946577)
+[![Licence: MIT](https://img.shields.io/badge/Licence-MIT-green.svg)](LICENSE)
+
 > From pipeline environment to verified methods text, with citations you can trust.
 
 `methodsmith` is a local, read-only Python MCP (Model Context Protocol) server built with FastMCP over `stdio` transport. It reads bioinformatics pipeline environment definitions, resolves canonical tool identities and citations with explicit provenance, detects reference database versions, and drafts reproducible methods paragraphs with a gaps report.
@@ -105,7 +110,7 @@ Data processing was performed using fastqc v0.12.1 [andrews2016] and samtools v1
 
 - Missing parameters appear as `[PARAMETERS NOT SUPPLIED]`; a data and code availability placeholder is added only when `include_availability_placeholder` is true.
 - If a requested `max_words` limit would require dropping verified facts, all facts are kept and a warning is returned instead.
-- The gaps report accompanies the draft: review `tools_without_citation`, `databases_without_version`, `ambiguous_matches`, `unpinned_versions` and `unparsed_lines` before submission.
+- The gaps report accompanies the draft: review `tools_without_citation`, `databases_without_version`, `ambiguous_matches`, `unpinned_versions`, `versions_without_executed_evidence` and `unparsed_lines` before submission.
 - An AI assistant may polish the wording, but must keep tools, versions and citation keys unchanged.
 - The draft covers software and reference databases only; it is not a complete methods section.
 
@@ -122,8 +127,13 @@ Data processing was performed using fastqc v0.12.1 [andrews2016] and samtools v1
 
 General behaviour:
 
-- Output is a normalised `{name, version, source, pinned}` list with a `summary` and `warnings`.
-- Duplicates are merged, and conflicting versions are reported as warnings.
+- Output is a normalised `{name, version, source, pinned, evidence}` list with a `summary` and `warnings`.
+- Every tool carries an `evidence` level (`executed-report` > `environment-pin` > `static-directive` > `inferred`):
+  - `executed-report`: `versions.yml`, `nextflow inspect` JSON, or MultiQC software versions.
+  - `environment-pin`: explicit pin in a conda file, container tag list, or plain list.
+  - `static-directive`: `conda` or `container` directive in `nextflow.config` or a `.nf` module.
+  - `inferred`: derived from a container tag (such as a BioContainers tag or `.sif` filename).
+- Duplicates are merged keeping the strongest `evidence` level, and conflicting versions are reported as warnings.
 - Unknown formats return `UNSUPPORTED_FORMAT` with a hint listing the supported formats.
 
 **Not supported:** Snakemake, WDL, Galaxy workflow files, standalone `pip freeze`, R `sessionInfo()` and arbitrary prose.
@@ -224,7 +234,7 @@ Where possible, partial results are returned with warnings (for example, one met
 
 | Tool | Purpose |
 |---|---|
-| `parse_environment` | Auto-detect and statically parse conda, Nextflow, container lists, and plain tool lists (`content` or `path`); flags unpinned/`latest` versions. |
+| `parse_environment` | Auto-detect and statically parse conda, Nextflow, container lists, and plain tool lists (`content` or `path`); sets version `evidence` and flags unpinned/`latest` versions. |
 | `resolve_tool` | Resolve a tool name to `canonical_name`, `homepage`, `biotools_id`, `licence`, `confidence`, `alternatives`, and `provenance`. |
 | `get_citation` | Resolve preferred and alternate citations (`bibtex`, `ris`, `text`) in source priority order with provenance and conflict detection. |
 | `detect_databases` | Detect reference databases and versions from explicit config fields, path/filename patterns, and supplied command-output `hints`; flags unresolved databases. |

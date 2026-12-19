@@ -1,18 +1,19 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.ChijiokeUhegwu/methodsmith",
+  "title": "methodsmith",
   "description": "Verified tool versions, citations and draft methods text from conda, Nextflow or container lists.",
   "repository": {
     "url": "https://github.com/ChijiokeUhegwu/methodsmith",
     "source": "github"
   },
-  "version": "0.1.0",
+  "version": "0.1.1",
   "packages": [
     {
       "registryType": "pypi",
       "registryBaseUrl": "https://pypi.org",
       "identifier": "methodsmith",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "runtimeHint": "uvx",
       "transport": {
         "type": "stdio"

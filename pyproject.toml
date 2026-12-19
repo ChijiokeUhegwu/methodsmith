@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "methodsmith"
-version = "0.1.0"
+version = "0.1.1"
 description = "From pipeline environment to verified methods text, with citations you can trust."
 readme = "README.md"
 license = { text = "MIT" }

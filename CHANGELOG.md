@@ -2,6 +2,15 @@
 
 All notable changes to `methodsmith` are documented in this file.
 
+## [0.1.1] - 2026-12-19
+
+### Added
+
+- **Version evidence provenance (`evidence`):** Every parsed tool entry (`ParsedTool`, `ToolRecord`) now carries an `evidence` field (`executed-report`, `environment-pin`, `static-directive`, or `inferred`) while keeping `pinned` unchanged for backward compatibility.
+- **Evidence-aware duplicate merging:** Duplicate tool merges preserve the strongest evidence in order (`executed-report > environment-pin > static-directive > inferred`) and warn when sources disagree on version.
+- **Gaps report & exports:** Added `versions_without_executed_evidence` to `GapReport` for tools whose versions are not confirmed by an `executed-report`, surfaced `evidence` in `parse_environment` outputs, exported JSON inventories, and Markdown reports (leaving generated methods prose unchanged).
+- **MCP Registry & documentation updates:** Added `"title": "methodsmith"` to `server.json`, added PyPI, MCP Registry, and MIT licence badges plus output-contract documentation in `README.md`, and documented the `evidence` and `versions_without_executed_evidence` schema additions in `PRD.md`.
+
 ## [0.1.0] - 2026-12-04
 
 ### Added
