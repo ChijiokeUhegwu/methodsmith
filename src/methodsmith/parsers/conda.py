@@ -9,7 +9,7 @@ from urllib.parse import urlparse
 
 import yaml
 
-from methodsmith.models import ErrorCode, MethodsmithError, ParsedTool
+from methodsmith.models import ErrorCode, MethodsmithError, ParsedTool, VersionEvidence
 from methodsmith.parsers._common import (
     collect_unpinned_warnings,
     merge_parsed_tools,
@@ -80,6 +80,7 @@ def _parse_conda_dep_string(raw_spec: str) -> tuple[ParsedTool | None, str | Non
                 version=None,
                 source=source,
                 pinned=False,
+                evidence=VersionEvidence.ENVIRONMENT_PIN,
                 build_string=None,
                 channel=channel,
             ),
@@ -94,6 +95,7 @@ def _parse_conda_dep_string(raw_spec: str) -> tuple[ParsedTool | None, str | Non
                 version=rest,
                 source=source,
                 pinned=False,
+                evidence=VersionEvidence.ENVIRONMENT_PIN,
                 build_string=None,
                 channel=channel,
             ),
@@ -115,6 +117,7 @@ def _parse_conda_dep_string(raw_spec: str) -> tuple[ParsedTool | None, str | Non
                 version=rest,
                 source=source,
                 pinned=False,
+                evidence=VersionEvidence.ENVIRONMENT_PIN,
                 build_string=None,
                 channel=channel,
             ),
@@ -130,6 +133,7 @@ def _parse_conda_dep_string(raw_spec: str) -> tuple[ParsedTool | None, str | Non
                 version=parts[0],
                 source=source,
                 pinned=True,
+                evidence=VersionEvidence.ENVIRONMENT_PIN,
                 build_string=None,
                 channel=channel,
             ),
@@ -146,6 +150,7 @@ def _parse_conda_dep_string(raw_spec: str) -> tuple[ParsedTool | None, str | Non
                 version=parts[0],
                 source=source,
                 pinned=True,
+                evidence=VersionEvidence.ENVIRONMENT_PIN,
                 build_string=parts[1],
                 channel=channel,
             ),
@@ -158,6 +163,7 @@ def _parse_conda_dep_string(raw_spec: str) -> tuple[ParsedTool | None, str | Non
             version=rest,
             source=source,
             pinned=False,
+            evidence=VersionEvidence.ENVIRONMENT_PIN,
             build_string=None,
             channel=channel,
         ),
@@ -190,6 +196,7 @@ def _split_conda_ver_build(
             version=ver_part if ver_part else None,
             source=source,
             pinned=pinned,
+            evidence=VersionEvidence.ENVIRONMENT_PIN,
             build_string=build_part,
             channel=channel,
         ),
@@ -225,6 +232,7 @@ def _parse_pip_dep_string(raw_spec: str) -> tuple[ParsedTool | None, str | None]
                     version=None,
                     source="pip",
                     pinned=False,
+                    evidence=VersionEvidence.ENVIRONMENT_PIN,
                 ),
                 None,
             )
@@ -239,6 +247,7 @@ def _parse_pip_dep_string(raw_spec: str) -> tuple[ParsedTool | None, str | None]
                     version=None,
                     source="pip",
                     pinned=False,
+                    evidence=VersionEvidence.ENVIRONMENT_PIN,
                 ),
                 None,
             )
@@ -250,7 +259,16 @@ def _parse_pip_dep_string(raw_spec: str) -> tuple[ParsedTool | None, str | None]
     name = match.group(1)
     rest = match.group(2).strip()
     if not rest:
-        return ParsedTool(name=name, version=None, source="pip", pinned=False), None
+        return (
+            ParsedTool(
+                name=name,
+                version=None,
+                source="pip",
+                pinned=False,
+                evidence=VersionEvidence.ENVIRONMENT_PIN,
+            ),
+            None,
+        )
 
     if rest.startswith("==="):
         ver = rest[3:].strip()
@@ -261,6 +279,7 @@ def _parse_pip_dep_string(raw_spec: str) -> tuple[ParsedTool | None, str | None]
                 version=ver if pinned else rest,
                 source="pip",
                 pinned=pinned,
+                evidence=VersionEvidence.ENVIRONMENT_PIN,
             ),
             None,
         )
@@ -274,11 +293,21 @@ def _parse_pip_dep_string(raw_spec: str) -> tuple[ParsedTool | None, str | None]
                 version=ver if pinned else rest,
                 source="pip",
                 pinned=pinned,
+                evidence=VersionEvidence.ENVIRONMENT_PIN,
             ),
             None,
         )
 
-    return ParsedTool(name=name, version=rest, source="pip", pinned=False), None
+    return (
+        ParsedTool(
+            name=name,
+            version=rest,
+            source="pip",
+            pinned=False,
+            evidence=VersionEvidence.ENVIRONMENT_PIN,
+        ),
+        None,
+    )
 
 
 def _parse_explicit_url(line: str) -> tuple[ParsedTool | None, str | None]:
@@ -314,6 +343,7 @@ def _parse_explicit_url(line: str) -> tuple[ParsedTool | None, str | None]:
             version=version,
             source=source,
             pinned=not _is_unpinned_spec(version),
+            evidence=VersionEvidence.ENVIRONMENT_PIN,
             build_string=build,
             channel=channel,
         ),
@@ -443,6 +473,7 @@ def parse_conda_export(text: str) -> tuple[list[ParsedTool], list[str]]:
                     version=version or None,
                     source=source,
                     pinned=not _is_unpinned_spec(version or None),
+                    evidence=VersionEvidence.ENVIRONMENT_PIN,
                     build_string=build or None,
                 )
             )
@@ -457,6 +488,7 @@ def parse_conda_export(text: str) -> tuple[list[ParsedTool], list[str]]:
                     version=version or None,
                     source="conda",
                     pinned=not _is_unpinned_spec(version or None),
+                    evidence=VersionEvidence.ENVIRONMENT_PIN,
                 )
             )
         else:

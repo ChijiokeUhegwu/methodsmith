@@ -17,6 +17,7 @@ from methodsmith.models import (
     MethodsmithError,
     ProvenanceRecord,
     ToolRecord,
+    VersionEvidence,
 )
 
 
@@ -65,6 +66,14 @@ def _coerce_tool_record(raw: Any) -> NormalizedTool:
         version_str = None
 
     pinned = bool(raw.get("pinned", version_str is not None))
+    raw_evidence = raw.get("evidence")
+    evidence: VersionEvidence | None = None
+    if isinstance(raw_evidence, str) and raw_evidence.strip():
+        try:
+            evidence = VersionEvidence(raw_evidence.strip().lower())
+        except ValueError:
+            evidence = None
+
     record = ToolRecord(
         name=name.strip(),
         canonical_name=(
@@ -75,6 +84,7 @@ def _coerce_tool_record(raw: Any) -> NormalizedTool:
         ),
         version=version_str,
         pinned=pinned,
+        evidence=evidence,
         source=str(raw.get("source") or "unknown").strip(),
         homepage=(
             str(raw["homepage"]).strip()
@@ -287,6 +297,7 @@ def build_gap_report(
 
     tools_without_citation: list[str] = []
     unpinned_versions: list[str] = []
+    versions_without_executed_evidence: list[str] = []
     ambiguous_matches: list[dict[str, Any]] = []
     databases_without_version: list[str] = []
     unparsed_lines: list[str] = []
@@ -302,6 +313,9 @@ def build_gap_report(
     for item in gaps_dict.get("unpinned_versions", []):
         if isinstance(item, str):
             _add_unique_str(unpinned_versions, item)
+    for item in gaps_dict.get("versions_without_executed_evidence", []):
+        if isinstance(item, str):
+            _add_unique_str(versions_without_executed_evidence, item)
     for item in gaps_dict.get("databases_without_version", []):
         if isinstance(item, str):
             _add_unique_str(databases_without_version, item)
@@ -328,6 +342,8 @@ def build_gap_report(
             _add_unique_str(tools_without_citation, t.name)
         if not t.pinned:
             _add_unique_str(unpinned_versions, t.name)
+        if t.evidence != VersionEvidence.EXECUTED_REPORT or not t.pinned:
+            _add_unique_str(versions_without_executed_evidence, t.name)
         is_ambiguous = (
             t.confidence == ConfidenceLevel.LOW
             or bool(t.alternatives)
@@ -357,6 +373,7 @@ def build_gap_report(
         databases_without_version=databases_without_version,
         ambiguous_matches=ambiguous_matches,
         unpinned_versions=unpinned_versions,
+        versions_without_executed_evidence=versions_without_executed_evidence,
         unparsed_lines=unparsed_lines,
     )
 

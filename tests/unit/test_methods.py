@@ -24,6 +24,7 @@ def _sample_inventory() -> dict[str, Any]:
                 "canonical_name": "FastQC",
                 "version": "0.12.1",
                 "pinned": True,
+                "evidence": "executed-report",
                 "source": "bioconda",
                 "biotools_id": "fastqc",
                 "confidence": "high",
@@ -34,6 +35,7 @@ def _sample_inventory() -> dict[str, Any]:
                 "canonical_name": "SAMtools",
                 "version": "1.19.2",
                 "pinned": True,
+                "evidence": "environment-pin",
                 "source": "bioconda",
                 "biotools_id": "samtools",
                 "confidence": "high",
@@ -43,6 +45,7 @@ def _sample_inventory() -> dict[str, Any]:
                 "name": "trim-galore",
                 "version": None,
                 "pinned": False,
+                "evidence": "static-directive",
                 "source": "conda",
                 "confidence": "low",
                 "matched_via": "unmatched",
@@ -122,6 +125,13 @@ def test_generate_methods_uses_only_inventory_facts_and_placeholders() -> None:
     assert "Bakta" not in paragraph
     assert "[PARAMETERS NOT SUPPLIED]" in paragraph
     assert "[DATA AND CODE AVAILABILITY STATEMENT NOT SUPPLIED]" in paragraph
+    for ev_label in (
+        "executed-report",
+        "environment-pin",
+        "static-directive",
+        "inferred",
+    ):
+        assert ev_label not in paragraph
     assert res.data["citation_keys"] == ["andrews2016", "danecek2021"]
     assert res.data["placeholders"] == [
         "[PARAMETERS NOT SUPPLIED]",
@@ -181,6 +191,13 @@ def test_export_report_markdown_bibtex_and_json() -> None:
     assert parsed_json["gaps"]["tools_without_citation"] == ["trim-galore"]
     assert parsed_json["gaps"]["databases_without_version"] == ["Bakta"]
     assert parsed_json["gaps"]["unpinned_versions"] == ["trim-galore"]
+    assert parsed_json["gaps"]["versions_without_executed_evidence"] == [
+        "samtools",
+        "trim-galore",
+    ]
+    assert parsed_json["tools"][0]["evidence"] == "executed-report"
+    assert parsed_json["tools"][1]["evidence"] == "environment-pin"
+    assert parsed_json["tools"][2]["evidence"] == "static-directive"
     assert parsed_json["gaps"]["unparsed_lines"] == ["unparsed raw line"]
     assert len(parsed_json["gaps"]["ambiguous_matches"]) == 1
     assert "methods_draft" in parsed_json
@@ -247,6 +264,64 @@ def test_methods_validation_errors_and_offline_safety(
     with pytest.raises(MethodsmithError) as bad_fmt:
         export_inventory_report(_sample_inventory(), format="docx")
     assert bad_fmt.value.code == ErrorCode.INVALID_INPUT
+
+
+def test_gap_report_flags_unconfirmed_executed_evidence() -> None:
+    """Only pinned executed-report tools are omitted from the new gap list."""
+    inv = {
+        "tools": [
+            {
+                "name": "fastqc",
+                "version": "0.12.1",
+                "pinned": True,
+                "evidence": "executed-report",
+                "source": "nextflow",
+            },
+            {
+                "name": "samtools",
+                "version": "1.19.2",
+                "pinned": True,
+                "evidence": "environment-pin",
+                "source": "bioconda",
+            },
+            {
+                "name": "bwa",
+                "version": "0.7.17",
+                "pinned": True,
+                "evidence": "static-directive",
+                "source": "nextflow",
+            },
+            {
+                "name": "fastp",
+                "version": "0.23.4",
+                "pinned": True,
+                "evidence": "inferred",
+                "source": "container",
+            },
+            {
+                "name": "multiqc",
+                "version": None,
+                "pinned": False,
+                "evidence": "executed-report",
+                "source": "nextflow",
+            },
+        ],
+        "databases": [],
+        "citations": [],
+    }
+    exported = export_inventory_report(inv, format="all")
+    md = exported.data["files"][0]["content"]
+    parsed = json.loads(exported.data["files"][2]["content"])
+
+    assert parsed["gaps"]["versions_without_executed_evidence"] == [
+        "samtools",
+        "bwa",
+        "fastp",
+        "multiqc",
+    ]
+    assert "Versions without executed evidence:" in md
+    assert "executed-report" in md
+    assert "inferred" in md
 
     with pytest.raises(MethodsmithError) as empty_text:
         check_methods_against_inventory("   ", _sample_inventory())

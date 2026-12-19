@@ -24,9 +24,11 @@ quay.io/biocontainers/mulled-v2-abc123:1.0--0
     assert tools["samtools"]["build_string"] == "h50ea8bc_1"
     assert tools["samtools"]["pinned"] is True
     assert tools["samtools"]["source"] == "container"
+    assert tools["samtools"]["evidence"] == "inferred"
 
     assert tools["bwa"]["version"] == "0.7.17"
     assert tools["bwa"]["pinned"] is True
+    assert tools["bwa"]["evidence"] == "environment-pin"
 
     assert tools["fastp"]["version"] == "latest"
     assert tools["fastp"]["pinned"] is False

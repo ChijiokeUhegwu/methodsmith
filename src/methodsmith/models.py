@@ -24,6 +24,15 @@ class CitationRole(StrEnum):
     ALTERNATE = "alternate"
 
 
+class VersionEvidence(StrEnum):
+    """Evidence level describing how a tool version was established."""
+
+    EXECUTED_REPORT = "executed-report"
+    ENVIRONMENT_PIN = "environment-pin"
+    STATIC_DIRECTIVE = "static-directive"
+    INFERRED = "inferred"
+
+
 class ErrorCode(StrEnum):
     """Standard error codes returned by MCP tools."""
 
@@ -112,6 +121,8 @@ class ParsedTool(BaseModel):
         source: Origin ecosystem or channel (for example ``conda``,
             ``bioconda``, ``conda-forge``, or ``pip``).
         pinned: Whether the version is pinned to an exact release.
+        evidence: How the version was established (``executed-report``,
+            ``environment-pin``, ``static-directive``, or ``inferred``).
         build_string: Conda build string if present in the input.
         channel: Conda channel prefix if explicitly specified.
     """
@@ -120,6 +131,7 @@ class ParsedTool(BaseModel):
     version: str | None = None
     source: str
     pinned: bool
+    evidence: VersionEvidence = VersionEvidence.ENVIRONMENT_PIN
     build_string: str | None = None
     channel: str | None = None
 
@@ -161,6 +173,7 @@ class ToolRecord(BaseModel):
         canonical_name: Canonical tool name after resolution, or None.
         version: Exact version string as found, or None.
         pinned: False when missing, ranged, or marked as ``latest``.
+        evidence: How the version was established, if known from parsing.
         source: Origin ecosystem (``conda``, ``conda-forge``, ``bioconda``,
             ``container``, ``nextflow``, ``plain``, or ``pip``).
         homepage: Upstream homepage URL, if resolved.
@@ -175,6 +188,7 @@ class ToolRecord(BaseModel):
     canonical_name: str | None = None
     version: str | None = None
     pinned: bool = False
+    evidence: VersionEvidence | None = None
     source: str
     homepage: str | None = None
     biotools_id: str | None = None
@@ -249,6 +263,8 @@ class GapReport(BaseModel):
         databases_without_version: Databases detected without a version.
         ambiguous_matches: Tools with multiple candidate matches.
         unpinned_versions: Tools with missing, ranged, or ``latest`` versions.
+        versions_without_executed_evidence: Tools whose version is not
+            confirmed by an executed report.
         unparsed_lines: Input lines that could not be understood.
     """
 
@@ -256,6 +272,7 @@ class GapReport(BaseModel):
     databases_without_version: list[str] = Field(default_factory=list)
     ambiguous_matches: list[dict[str, Any]] = Field(default_factory=list)
     unpinned_versions: list[str] = Field(default_factory=list)
+    versions_without_executed_evidence: list[str] = Field(default_factory=list)
     unparsed_lines: list[str] = Field(default_factory=list)
 
 

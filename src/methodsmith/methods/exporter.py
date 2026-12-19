@@ -39,16 +39,17 @@ def _render_markdown(inv: NormalizedInventory, methods_paragraph: str | None) ->
     if inv.tools:
         lines.extend(
             [
-                "| Tool | Canonical | Version | Pinned | Source | "
+                "| Tool | Canonical | Version | Pinned | Evidence | Source | "
                 "bio.tools ID | Confidence | Matched Via |",
-                "|---|---|---|---|---|---|---|---|",
+                "|---|---|---|---|---|---|---|---|---|",
             ]
         )
         for item in inv.tools:
             t = item.record
+            ev_label = t.evidence.value if t.evidence is not None else "-"
             lines.append(
                 f"| {t.name} | {t.canonical_name or '-'} | {t.version or 'unpinned'} "
-                f"| {'yes' if t.pinned else 'no'} | {t.source} "
+                f"| {'yes' if t.pinned else 'no'} | {ev_label} | {t.source} "
                 f"| {t.biotools_id or '-'} | {t.confidence.value} | {t.matched_via} |"
             )
     else:
@@ -90,6 +91,7 @@ def _render_markdown(inv: NormalizedInventory, methods_paragraph: str | None) ->
     missing_cits = ", ".join(gaps.tools_without_citation) or "None"
     missing_dbs = ", ".join(gaps.databases_without_version) or "None"
     unpinned = ", ".join(gaps.unpinned_versions) or "None"
+    no_exec = ", ".join(gaps.versions_without_executed_evidence) or "None"
     lines.extend(
         [
             "## Gaps Report",
@@ -97,6 +99,7 @@ def _render_markdown(inv: NormalizedInventory, methods_paragraph: str | None) ->
             f"- **Tools without citation:** {missing_cits}",
             f"- **Databases without version:** {missing_dbs}",
             f"- **Unpinned versions:** {unpinned}",
+            f"- **Versions without executed evidence:** {no_exec}",
             f"- **Ambiguous matches:** {len(gaps.ambiguous_matches)}",
             f"- **Unparsed lines:** {len(gaps.unparsed_lines)}",
             "",

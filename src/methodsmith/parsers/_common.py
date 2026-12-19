@@ -2,10 +2,25 @@
 
 from __future__ import annotations
 
-from methodsmith.models import ParsedTool
+from methodsmith.models import ParsedTool, VersionEvidence
 
 _RANGE_CHARS = frozenset({"<", ">", "!", "~", ",", "|", "*"})
 _UNPINNED_TAGS = frozenset({"latest", "stable", "main", "master", "dev", "edge"})
+_EVIDENCE_PRIORITY = {
+    VersionEvidence.EXECUTED_REPORT: 4,
+    VersionEvidence.ENVIRONMENT_PIN: 3,
+    VersionEvidence.STATIC_DIRECTIVE: 2,
+    VersionEvidence.INFERRED: 1,
+}
+
+
+def strongest_evidence(
+    first: VersionEvidence, second: VersionEvidence
+) -> VersionEvidence:
+    """Return the stronger version-evidence level."""
+    if _EVIDENCE_PRIORITY[second] > _EVIDENCE_PRIORITY[first]:
+        return second
+    return first
 
 
 def is_unpinned_version(version_spec: str | None) -> bool:
@@ -64,6 +79,7 @@ def merge_parsed_tools(
                 version=existing.version,
                 source=prefer_source(existing.source, tool.source),
                 pinned=existing.pinned or tool.pinned,
+                evidence=strongest_evidence(existing.evidence, tool.evidence),
                 build_string=existing.build_string or tool.build_string,
                 channel=existing.channel or tool.channel,
             )
@@ -75,6 +91,7 @@ def merge_parsed_tools(
                 version=tool.version,
                 source=prefer_source(existing.source, tool.source),
                 pinned=tool.pinned,
+                evidence=tool.evidence,
                 build_string=tool.build_string or existing.build_string,
                 channel=tool.channel or existing.channel,
             )
@@ -91,9 +108,20 @@ def merge_parsed_tools(
             )
             continue
 
+        if _EVIDENCE_PRIORITY[tool.evidence] > _EVIDENCE_PRIORITY[existing.evidence]:
+            merged[key] = ParsedTool(
+                name=existing.name,
+                version=tool.version,
+                source=prefer_source(tool.source, existing.source),
+                pinned=tool.pinned,
+                evidence=tool.evidence,
+                build_string=tool.build_string or existing.build_string,
+                channel=tool.channel or existing.channel,
+            )
         warnings.append(
             f"Duplicate tool '{existing.name}' found with conflicting versions: "
-            f"'{existing.version}' and '{tool.version}'."
+            f"'{existing.version}' ({existing.evidence.value}) and "
+            f"'{tool.version}' ({tool.evidence.value})."
         )
 
     return [merged[key] for key in order], warnings

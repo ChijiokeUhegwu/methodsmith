@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import re
 
-from methodsmith.models import ParsedTool
+from methodsmith.models import ParsedTool, VersionEvidence
 from methodsmith.parsers._common import (
     collect_unpinned_warnings,
     is_unpinned_version,
@@ -33,6 +33,7 @@ _IMAGE_REF_RE = re.compile(
 def parse_container_reference(
     raw_ref: str,
     source_override: str | None = None,
+    evidence_override: VersionEvidence | None = None,
 ) -> tuple[ParsedTool | None, str | None, str | None]:
     """Parse a single Docker/Apptainer image reference into a ``ParsedTool``.
 
@@ -40,6 +41,8 @@ def parse_container_reference(
         raw_ref: Raw container reference line or URI.
         source_override: Optional source label (for example ``nextflow`` when
             extracted from a Nextflow directive).
+        evidence_override: Optional evidence level override (for example
+            ``static-directive`` or ``executed-report`` from Nextflow).
 
     Returns:
         Tuple of ``(ParsedTool or None, optional warning, unparsed line or None)``.
@@ -64,6 +67,7 @@ def parse_container_reference(
                     version=ver,
                     source=source_override or "container",
                     pinned=not is_unpinned_version(ver),
+                    evidence=evidence_override or VersionEvidence.INFERRED,
                     build_string=build,
                 ),
                 None,
@@ -76,6 +80,7 @@ def parse_container_reference(
                 version=None,
                 source=source_override or "container",
                 pinned=False,
+                evidence=evidence_override or VersionEvidence.ENVIRONMENT_PIN,
             ),
             None,
             None,
@@ -127,6 +132,12 @@ def parse_container_reference(
                 version=raw_tag,
                 source=source_override or "container",
                 pinned=False,
+                evidence=evidence_override
+                or (
+                    VersionEvidence.INFERRED
+                    if raw_tag and "--" in raw_tag
+                    else VersionEvidence.ENVIRONMENT_PIN
+                ),
             ),
             (
                 f"Multi-tool BioContainers image '{image_name}' cannot be "
@@ -148,6 +159,7 @@ def parse_container_reference(
                 version=None,
                 source=source_override or "container",
                 pinned=False,
+                evidence=evidence_override or VersionEvidence.ENVIRONMENT_PIN,
             ),
             warning,
             None,
@@ -160,6 +172,7 @@ def parse_container_reference(
                 version="latest",
                 source=source_override or "container",
                 pinned=False,
+                evidence=evidence_override or VersionEvidence.ENVIRONMENT_PIN,
             ),
             None,
             None,
@@ -168,17 +181,26 @@ def parse_container_reference(
     build_string: str | None = None
     version_str = raw_tag
     bio_match = _BIOCONTAINERS_TAG_RE.match(raw_tag)
-    if bio_match and (is_biocontainers or "--" in raw_tag):
+    derived_from_biocontainers = bool(
+        bio_match and (is_biocontainers or "--" in raw_tag)
+    )
+    if bio_match and derived_from_biocontainers:
         version_str = bio_match.group("ver")
         build_string = bio_match.group("build")
 
     pinned = not is_unpinned_version(version_str)
+    default_evidence = (
+        VersionEvidence.INFERRED
+        if derived_from_biocontainers
+        else VersionEvidence.ENVIRONMENT_PIN
+    )
     return (
         ParsedTool(
             name=image_name,
             version=version_str,
             source=source_override or "container",
             pinned=pinned,
+            evidence=evidence_override or default_evidence,
             build_string=build_string,
         ),
         None,

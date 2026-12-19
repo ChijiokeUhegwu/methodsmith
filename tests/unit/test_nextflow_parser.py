@@ -23,6 +23,7 @@ def test_parse_real_nfcore_fastqc_main_nf() -> None:
     assert tools["fastqc"]["build_string"] == "b342db7b694c9af4"
     assert tools["fastqc"]["pinned"] is True
     assert tools["fastqc"]["source"] == "nextflow"
+    assert tools["fastqc"]["evidence"] == "static-directive"
     assert any("external file" in w and "environment.yml" in w for w in res.warnings)
 
 
@@ -64,6 +65,8 @@ def test_parse_multiqc_json_software_versions() -> None:
     tools = {t["name"]: t for t in res.data["tools"]}
     assert tools["fastqc"]["version"] == "0.12.1"
     assert tools["samtools"]["version"] == "1.19.2"
+    assert tools["fastqc"]["evidence"] == "executed-report"
+    assert tools["samtools"]["evidence"] == "executed-report"
     assert any("MultiQC software versions" in w for w in res.warnings)
 
 

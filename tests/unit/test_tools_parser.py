@@ -26,6 +26,7 @@ trimmomatic
     assert tools["fastqc"]["version"] == "0.12.1"
     assert tools["fastqc"]["pinned"] is True
     assert tools["fastqc"]["source"] == "plain"
+    assert tools["fastqc"]["evidence"] == "environment-pin"
     assert tools["samtools"]["version"] == "1.19.2"
     assert tools["samtools"]["pinned"] is True
     assert tools["bwa"]["version"] == "0.7.17"

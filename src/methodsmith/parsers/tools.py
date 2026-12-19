@@ -6,7 +6,7 @@ import csv
 import io
 import re
 
-from methodsmith.models import ParsedTool
+from methodsmith.models import ParsedTool, VersionEvidence
 from methodsmith.parsers._common import (
     collect_unpinned_warnings,
     is_unpinned_version,
@@ -69,6 +69,7 @@ def _parse_single_tool_line(
                         version=ver_val,
                         source="plain",
                         pinned=not is_unpinned_version(ver_val),
+                        evidence=VersionEvidence.ENVIRONMENT_PIN,
                     ),
                     None,
                 )
@@ -83,6 +84,7 @@ def _parse_single_tool_line(
                 version=ver,
                 source="plain",
                 pinned=not is_unpinned_version(ver),
+                evidence=VersionEvidence.ENVIRONMENT_PIN,
             ),
             None,
         )
@@ -96,6 +98,7 @@ def _parse_single_tool_line(
                 version=f"{op}{ver}",
                 source="plain",
                 pinned=False,
+                evidence=VersionEvidence.ENVIRONMENT_PIN,
             ),
             None,
         )
@@ -109,6 +112,7 @@ def _parse_single_tool_line(
                 version=ver,
                 source="plain",
                 pinned=not is_unpinned_version(ver),
+                evidence=VersionEvidence.ENVIRONMENT_PIN,
             ),
             None,
         )
@@ -122,6 +126,7 @@ def _parse_single_tool_line(
                 version=ver,
                 source="plain",
                 pinned=not is_unpinned_version(ver),
+                evidence=VersionEvidence.ENVIRONMENT_PIN,
             ),
             None,
         )
@@ -133,6 +138,7 @@ def _parse_single_tool_line(
                 version=None,
                 source="plain",
                 pinned=False,
+                evidence=VersionEvidence.ENVIRONMENT_PIN,
             ),
             None,
         )

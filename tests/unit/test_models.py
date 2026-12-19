@@ -19,6 +19,7 @@ from methodsmith.models import (
     ProvenanceRecord,
     ToolRecord,
     ToolResponse,
+    VersionEvidence,
 )
 
 
@@ -48,6 +49,7 @@ def test_parse_environment_response_models() -> None:
         version="1.19.2",
         source="bioconda",
         pinned=True,
+        evidence=VersionEvidence.ENVIRONMENT_PIN,
         build_string="h50ea8bc_1",
         channel="bioconda",
     )
@@ -61,6 +63,7 @@ def test_parse_environment_response_models() -> None:
     assert dumped["summary"] == "Parsed 1 tool from a conda environment."
     assert dumped["data"]["detected_format"] == "conda"
     assert dumped["data"]["tools"][0]["pinned"] is True
+    assert dumped["data"]["tools"][0]["evidence"] == "environment-pin"
     assert dumped["warnings"] == []
 
 
@@ -97,7 +100,10 @@ def test_inventory_models() -> None:
         ),
         confidence=ConfidenceLevel.HIGH,
     )
-    gaps = GapReport(unpinned_versions=["trim-galore"])
+    gaps = GapReport(
+        unpinned_versions=["trim-galore"],
+        versions_without_executed_evidence=["samtools"],
+    )
     inventory = Inventory(
         tools=[tool],
         databases=[db],
@@ -108,3 +114,4 @@ def test_inventory_models() -> None:
     assert inventory.tools[0].confidence == ConfidenceLevel.HIGH
     assert inventory.citations[0].provenance.retrieved_on == today
     assert inventory.gaps.unpinned_versions == ["trim-galore"]
+    assert inventory.gaps.versions_without_executed_evidence == ["samtools"]

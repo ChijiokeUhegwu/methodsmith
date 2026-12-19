@@ -8,7 +8,7 @@ from typing import Any
 
 import yaml
 
-from methodsmith.models import ErrorCode, MethodsmithError, ParsedTool
+from methodsmith.models import ErrorCode, MethodsmithError, ParsedTool, VersionEvidence
 from methodsmith.parsers._common import (
     collect_unpinned_warnings,
     is_unpinned_version,
@@ -118,6 +118,7 @@ def _extract_nested_versions_mapping(
                         version=None,
                         source=source_label,
                         pinned=False,
+                        evidence=VersionEvidence.EXECUTED_REPORT,
                     )
                 )
             elif isinstance(version_val, (str, int, float)):
@@ -128,6 +129,7 @@ def _extract_nested_versions_mapping(
                         version=ver_str or None,
                         source=source_label,
                         pinned=not is_unpinned_version(ver_str or None),
+                        evidence=VersionEvidence.EXECUTED_REPORT,
                     )
                 )
             else:
@@ -228,7 +230,9 @@ def _parse_nextflow_inspect_json(
         container = proc.get("container")
         if isinstance(container, str) and container.strip():
             tool, warn, _ = parse_container_reference(
-                container.strip(), source_override="nextflow"
+                container.strip(),
+                source_override="nextflow",
+                evidence_override=VersionEvidence.EXECUTED_REPORT,
             )
             if warn:
                 warnings.append(warn)
@@ -247,7 +251,14 @@ def _parse_nextflow_inspect_json(
                 if warn:
                     warnings.append(warn)
                 if tool:
-                    tools.append(tool.model_copy(update={"source": "nextflow"}))
+                    tools.append(
+                        tool.model_copy(
+                            update={
+                                "source": "nextflow",
+                                "evidence": VersionEvidence.EXECUTED_REPORT,
+                            }
+                        )
+                    )
     return tools, warnings
 
 
@@ -284,7 +295,11 @@ def _parse_container_expression(
                 f"Skipped unresolved Nextflow container expression: {candidate!r}."
             )
             continue
-        tool, warn, _ = parse_container_reference(candidate, source_override="nextflow")
+        tool, warn, _ = parse_container_reference(
+            candidate,
+            source_override="nextflow",
+            evidence_override=VersionEvidence.STATIC_DIRECTIVE,
+        )
         if warn:
             warnings.append(warn)
         if tool:
@@ -317,7 +332,14 @@ def _parse_conda_expression(expr: str) -> tuple[list[ParsedTool], list[str]]:
             if warn:
                 warnings.append(warn)
             if tool:
-                tools.append(tool.model_copy(update={"source": "nextflow"}))
+                tools.append(
+                    tool.model_copy(
+                        update={
+                            "source": "nextflow",
+                            "evidence": VersionEvidence.STATIC_DIRECTIVE,
+                        }
+                    )
+                )
     return tools, warnings
 
 

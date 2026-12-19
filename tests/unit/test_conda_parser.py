@@ -9,12 +9,13 @@ from unittest.mock import patch
 
 import pytest
 
-from methodsmith.models import ErrorCode, MethodsmithError
+from methodsmith.models import ErrorCode, MethodsmithError, ParsedTool, VersionEvidence
 from methodsmith.parsers import (
     MAX_INPUT_BYTES,
     parse_environment_input,
     resolve_input_text,
 )
+from methodsmith.parsers._common import merge_parsed_tools
 
 
 def test_parse_environment_yml_conda_and_pip() -> None:
@@ -47,6 +48,7 @@ dependencies:
         "version": "3.11.6",
         "source": "conda",
         "pinned": True,
+        "evidence": "environment-pin",
         "build_string": None,
         "channel": None,
     }
@@ -55,6 +57,7 @@ dependencies:
         "version": "1.19.2",
         "source": "bioconda",
         "pinned": True,
+        "evidence": "environment-pin",
         "build_string": "h50ea8bc_1",
         "channel": "bioconda",
     }
@@ -63,6 +66,7 @@ dependencies:
         "version": "1.2.13",
         "source": "conda-forge",
         "pinned": True,
+        "evidence": "environment-pin",
         "build_string": None,
         "channel": "conda-forge",
     }
@@ -78,6 +82,7 @@ dependencies:
         "version": "4.6",
         "source": "pip",
         "pinned": True,
+        "evidence": "environment-pin",
         "build_string": None,
         "channel": None,
     }
@@ -237,3 +242,82 @@ def test_path_restrictions(tmp_path: Path) -> None:
     ):
         resolve_input_text(path=str(big_file))
     assert fifo_exc.value.code == ErrorCode.PATH_NOT_ALLOWED
+
+
+def test_merge_evidence_precedence_and_version_conflict() -> None:
+    """Merging keeps strongest evidence and warns on conflicting versions."""
+    merged_same, warn_same = merge_parsed_tools(
+        [
+            ParsedTool(
+                name="fastqc",
+                version="0.12.1",
+                source="container",
+                pinned=True,
+                evidence=VersionEvidence.INFERRED,
+            ),
+            ParsedTool(
+                name="fastqc",
+                version="0.12.1",
+                source="nextflow",
+                pinned=True,
+                evidence=VersionEvidence.STATIC_DIRECTIVE,
+            ),
+            ParsedTool(
+                name="fastqc",
+                version="0.12.1",
+                source="bioconda",
+                pinned=True,
+                evidence=VersionEvidence.ENVIRONMENT_PIN,
+            ),
+            ParsedTool(
+                name="fastqc",
+                version="0.12.1",
+                source="nextflow",
+                pinned=True,
+                evidence=VersionEvidence.EXECUTED_REPORT,
+            ),
+        ]
+    )
+    assert warn_same == []
+    assert merged_same[0].evidence == VersionEvidence.EXECUTED_REPORT
+
+    # Conflicting versions warn and prefer stronger evidence
+    merged_diff, warn_diff = merge_parsed_tools(
+        [
+            ParsedTool(
+                name="samtools",
+                version="1.19.0",
+                source="nextflow",
+                pinned=True,
+                evidence=VersionEvidence.STATIC_DIRECTIVE,
+            ),
+            ParsedTool(
+                name="samtools",
+                version="1.19.2",
+                source="nextflow",
+                pinned=True,
+                evidence=VersionEvidence.EXECUTED_REPORT,
+            ),
+            ParsedTool(
+                name="bwa",
+                version="0.7.17",
+                source="bioconda",
+                pinned=True,
+                evidence=VersionEvidence.ENVIRONMENT_PIN,
+            ),
+            ParsedTool(
+                name="bwa",
+                version="0.7.16",
+                source="container",
+                pinned=True,
+                evidence=VersionEvidence.INFERRED,
+            ),
+        ]
+    )
+    by_name = {t.name: t for t in merged_diff}
+    assert by_name["samtools"].version == "1.19.2"
+    assert by_name["samtools"].evidence == VersionEvidence.EXECUTED_REPORT
+    assert by_name["bwa"].version == "0.7.17"
+    assert by_name["bwa"].evidence == VersionEvidence.ENVIRONMENT_PIN
+    assert any("samtools" in w and "conflicting versions" in w for w in warn_diff)
+    assert any("bwa" in w and "conflicting versions" in w for w in warn_diff)
